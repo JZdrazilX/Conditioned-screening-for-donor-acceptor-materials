@@ -4,7 +4,7 @@ Code for the paper **"An auditable decision framework for donor–acceptor mater
 
 The workflow predicts 13 optical, electronic, redox and aggregation properties of a donor–acceptor pair, attaches uncertainty, local and global explanations, latent-neighbour support and retrieved literature to every prediction, and turns this fixed evidence record into a report and a ranked shortlist.
 
-The data, trained checkpoints and results are archived at Zenodo: https://doi.org/10.5281/zenodo.21105225
+The data, trained checkpoints and results are archived at Zenodo: https://doi.org/10.5281/zenodo.25578082
 
 ## Layout
 
