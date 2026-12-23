@@ -1,0 +1,4 @@
+mode: indices
+donor_idx: 3
+acceptor_idx: 5
+request_notes: test-split evaluation

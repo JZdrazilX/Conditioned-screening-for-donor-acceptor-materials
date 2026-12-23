@@ -1,0 +1,28 @@
+mode: payload
+request_notes: |
+  Raw payload mode expects exact training-order vectors.
+  Replace the placeholder arrays below with your real descriptor and graph tensors.
+
+donor:
+  name: donor_A
+  molinfo_features: [0.0, 0.0]
+  atom_x:
+    - [0.0, 0.0]
+    - [0.0, 0.0]
+  edge_index:
+    - [0]
+    - [1]
+  edge_attr:
+    - [0.0]
+
+acceptor:
+  name: acceptor_B
+  molinfo_features: [0.0, 0.0]
+  atom_x:
+    - [0.0, 0.0]
+    - [0.0, 0.0]
+  edge_index:
+    - [0]
+    - [1]
+  edge_attr:
+    - [0.0]

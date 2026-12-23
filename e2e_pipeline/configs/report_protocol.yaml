@@ -1,0 +1,38 @@
+version: 1
+report_title: Donor/Acceptor Multimodal Scientific Assessment
+style: scientific_reviewer
+
+global_rules:
+  - Never change or reinterpret surrogate outputs.
+  - Never invent numerical values.
+  - Never cite literature that is not present in the provided evidence bundle.
+  - Separate model prediction from literature-informed hypothesis.
+  - If evidence is weak, missing, or contradictory, say so explicitly.
+  - Mention donor-versus-acceptor asymmetry when side responsibility is imbalanced.
+  - Mention OOD risk whenever neighbor support is weak.
+  - Treat confidence as a pipeline confidence estimate, not as a calibrated probability unless stated otherwise.
+
+sections:
+  executive_summary:
+    min_items: 3
+    max_items: 6
+  per_target_discussion:
+    required_fields:
+      - result
+      - confidence
+      - local_xai
+      - global_xai_alignment
+      - literature_alignment
+      - caveat
+  multimodal_diagnostics:
+    include:
+      - branch_reliance
+      - graph_signal
+      - neighbor_support
+      - ood
+  recommended_actions:
+    min_items: 3
+    max_items: 5
+  limitations:
+    min_items: 2
+    max_items: 5

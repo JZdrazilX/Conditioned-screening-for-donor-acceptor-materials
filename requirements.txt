@@ -1,0 +1,19 @@
+# versions used for the results in the paper: numpy 1.26.4, pandas 2.2.3, torch 2.11.0, scikit-learn 1.7.1, scipy 1.13.0, rdkit 2025.3.5
+numpy>=1.26
+pandas>=2.2
+torch>=2.2
+pyyaml>=6.0
+pydantic>=2.7
+scikit-learn>=1.5
+scipy>=1.13
+matplotlib>=3.9
+ipython
+rdkit
+# literature retrieval
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+# reporting model (language-model mode only)
+transformers>=4.57
+peft>=0.18
+accelerate>=1.0
+safetensors>=0.5

@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+# from Zenodo
+/data/
+/checkpoints/
+/results/
+/corpus/
+/analyses/**/*.csv
+/analyses/**/*.npz
+/analyses/**/*.json
+/analyses/**/*.txt
+# local model files, article text and outputs
+e2e_pipeline/llm/LLM_state_dict/
+e2e_pipeline/llm/data/*.jsonl
+e2e_pipeline/llm/cache/
+*.safetensors
+*.pth
+/runs/
+/out/

@@ -1,0 +1,73 @@
+bootstrap:
+  python_paths:
+    - ../surrogate
+    - ../surrogate/codes
+    - ../llm/src
+
+surrogate:
+  project_root: ../surrogate
+  codes_dir: ../surrogate/codes
+  monomer_dir: ../../data/Monomer_Inputs
+  output_path: ../../data/Output-data-v2.dat
+  ckpt_path: ../../checkpoints/DFT_N/best_reg.pt
+  split: monomer_disjoint
+  analysis_split: holdout
+  seed: 123
+  val_frac: 0.23
+  test_frac: 0.02
+  batch_size: 128
+  num_workers: 0
+  device: cpu
+  mc_dropout_passes: 16
+
+xai:
+  local_ig_steps: 64
+  local_top_k_features: 3
+  local_top_k_nodes: 4
+  local_top_k_edges: 4
+  neighbor_k: 5
+
+global_context:
+  background_json_path: ../../results/global_xai/global_xai_background.json
+  max_global_features_per_target: 3
+  max_audit_rows_per_target: 2
+  max_ale_rows_per_target: 2
+
+literature:
+  enabled: false
+  corpus_jsonl: ../llm/data/corpus_chunks.jsonl
+  backend: local_hybrid
+  cache_dir: ../llm/cache/retrieval
+  dense_model_name: sentence-transformers/all-MiniLM-L6-v2
+  reranker_model_name: ""
+  top_k_lexical: 8
+  top_k_dense: 8
+  top_k_final: 2
+  use_dense: true
+  use_lexical: true
+  use_reranker: false
+  llm_summary_chunks: 1
+
+llm:
+  backend: hf_transformers
+  model_name: olmo3-domain
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 256
+  system_prompt_style: reviewer
+  vllm:
+    base_url: http://127.0.0.1:8000/v1
+    api_key: dummy
+    guided_decoding_backend: xgrammar
+  hf:
+    model_path: ../llm/LLM_state_dict
+    base_model: null
+    device: cuda
+
+report:
+  protocol_yaml: report_protocol.yaml
+  output_format: markdown
+  include_raw_payload: false
+  confidence_thresholds:
+    high: 0.75
+    medium: 0.50

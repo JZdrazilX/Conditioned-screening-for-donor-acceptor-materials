@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Conditioned screening for donor–acceptor materials"
+message: "If you use this code or data, please cite the paper and the Zenodo record."
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/JZdrazilX/Conditioned-screening-for-donor-acceptor-materials"
+doi: 10.5281/zenodo.21105225
+authors:
+  - {family-names: Zdražil, given-names: Jan}
+  - {family-names: Hrivnák, given-names: Tomáš}
+  - {family-names: Medveď, given-names: Miroslav}
+  - {family-names: Snášel, given-names: Václav}
+  - {family-names: Otyepka, given-names: Michal}
