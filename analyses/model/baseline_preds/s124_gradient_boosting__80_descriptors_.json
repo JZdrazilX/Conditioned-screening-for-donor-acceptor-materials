@@ -1,0 +1,55 @@
+{
+ "model": "gradient boosting (80 descriptors)",
+ "seed": 124,
+ "config": {
+  "regression": [
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20
+   },
+   0.4405
+  ],
+  "S1_Character": [
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 20
+   },
+   0.5072
+  ],
+  "BS_Character": [
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20
+   },
+   0.4579
+  ],
+  "AB+AB_AA+BB": [
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 20
+   },
+   0.6301
+  ],
+  "AB+AB+A_AB+AA+B": [
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 20
+   },
+   0.7987
+  ],
+  "AB+AB+B_AB+BB+A": [
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 20
+   },
+   0.7917
+  ]
+ },
+ "seconds": 57.9
+}

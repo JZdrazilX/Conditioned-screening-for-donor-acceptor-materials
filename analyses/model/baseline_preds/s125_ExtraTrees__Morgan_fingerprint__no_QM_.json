@@ -1,0 +1,49 @@
+{
+ "model": "ExtraTrees (Morgan fingerprint, no QM)",
+ "seed": 125,
+ "config": {
+  "regression": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   },
+   0.5681
+  ],
+  "S1_Character": [
+   {
+    "max_features": "sqrt",
+    "min_samples_leaf": 3
+   },
+   0.4648
+  ],
+  "BS_Character": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.3924
+  ],
+  "AB+AB_AA+BB": [
+   {
+    "max_features": "sqrt",
+    "min_samples_leaf": 3
+   },
+   0.6445
+  ],
+  "AB+AB+A_AB+AA+B": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.7474
+  ],
+  "AB+AB+B_AB+BB+A": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.7558
+  ]
+ },
+ "seconds": 30.3
+}

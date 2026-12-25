@@ -1,0 +1,21 @@
+d3_a5 reference: f = 0.055 class 2: True percentile of f 0.51 | cutoff lowest quarter 0.0253
+published d3_a5: f 0.048 (rank 52) P2 1.00 core 0.662 (rank 1) low 0.0
+full_s124 d3_a5: f 0.031 (rank 19) P2 1.00 core 0.533 (rank 88) low 3.1
+full_s125 d3_a5: f 0.037 (rank 42) P2 0.99 core 0.524 (rank 95) low 1.7
+full_s126 d3_a5: f 0.034 (rank 20) P2 1.00 core 0.549 (rank 65) low 1.9
+full_s127 d3_a5: f 0.035 (rank 19) P2 1.00 core 0.662 (rank 2) low 1.0
+oscillator strength rho between seeds 0.66
+class-2 score rho between seeds 0.77
+core confidence rho between seeds 0.18
+low count rho between seeds 0.24
+test consensus of five: front 19 hit20 0.30 class2 1.00 f 0.038 | random hit 0.222 top5 ['d3_a75', 'd3_a74', 'd3_a23', 'd48_a15', 'd3_a15'] d3_a5 rank 24
+   top-20 shared between consensus sets of four (they share three seeds): 14.5
+val consensus of five: front 64 hit20 0.55 class2 1.00 f 0.035 | random hit 0.214 top5 ['d39_a75', 'd62_a75', 'd4_a75', 'd16_a75', 'd70_a75'] d3_a5 rank 
+   top-20 shared between consensus sets of four (they share three seeds): 9.9
+framework better than random: hit 18 class2 18 osc 18 of 18
+framework hit > / = / < class 2, then oscillator strength 10 0 8
+framework hit > / = / < oscillator strength only 12 0 6
+framework hit > / = / < weighted geometric mean 9 0 9
+chance Jaccard 0.087 chance shared top 20 3.2
+on shortlist of >=3 of 5: {'d3_a34': 5, 'd3_a75': 4, 'd3_a60': 4, 'd3_a26': 4, 'd3_a32': 4, 'd3_a21': 3, 'd3_a58': 3, 'd3_a49': 3, 'd3_a14': 3, 'd3_a25': 3, 'd3_a51': 3, 'd3_a74': 3, 'd48_a58': 3, 'd48_a75': 3, 'd48_a32': 3}
+their hits: 0.4 6 | d3 share 0.5384615384615384

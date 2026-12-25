@@ -1,0 +1,14 @@
+{
+ "model": "kernel ridge RBF (80 descriptors)",
+ "seed": 127,
+ "config": {
+  "regression": [
+   {
+    "alpha": 0.1,
+    "gamma": 0.003
+   },
+   0.4845
+  ]
+ },
+ "seconds": 0.8
+}

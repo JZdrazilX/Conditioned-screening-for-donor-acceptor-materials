@@ -1,0 +1,14 @@
+full_s124 --variant full --split-seed 123 --seed 124
+full_s125 --variant full --split-seed 123 --seed 125
+full_s126 --variant full --split-seed 123 --seed 126
+full_s127 --variant full --split-seed 123 --seed 127
+split_124 --variant full --split-seed 124 --seed 123
+split_125 --variant full --split-seed 125 --seed 123
+split_126 --variant full --split-seed 126 --seed 123
+split_127 --variant full --split-seed 127 --seed 123
+graph_s123 --variant graph --split-seed 123 --seed 123
+graph_s124 --variant graph --split-seed 123 --seed 124
+graph_s125 --variant graph --split-seed 123 --seed 125
+desc_s123 --variant descriptor --split-seed 123 --seed 123
+desc_s124 --variant descriptor --split-seed 123 --seed 124
+desc_s125 --variant descriptor --split-seed 123 --seed 125

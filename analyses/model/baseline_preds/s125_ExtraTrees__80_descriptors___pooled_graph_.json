@@ -1,0 +1,49 @@
+{
+ "model": "ExtraTrees (80 descriptors + pooled graph)",
+ "seed": 125,
+ "config": {
+  "regression": [
+   {
+    "max_features": 1.0,
+    "min_samples_leaf": 1
+   },
+   0.4361
+  ],
+  "S1_Character": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   },
+   0.5463
+  ],
+  "BS_Character": [
+   {
+    "max_features": 1.0,
+    "min_samples_leaf": 3
+   },
+   0.4685
+  ],
+  "AB+AB_AA+BB": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.6496
+  ],
+  "AB+AB+A_AB+AA+B": [
+   {
+    "max_features": 1.0,
+    "min_samples_leaf": 3
+   },
+   0.7451
+  ],
+  "AB+AB+B_AB+BB+A": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.7561
+  ]
+ },
+ "seconds": 46.5
+}

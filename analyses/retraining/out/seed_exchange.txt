@@ -1,0 +1,4 @@
+reference 0.241
+same confidence (from model c), own properties [0.375, 0.395, 0.344, 0.302, 0.392]
+same properties (from model c), own confidence [0.462, 0.457, 0.448, 0.535, 0.548]
+d3_a5 on shortlist, own properties + confidence of the published model [True, True, True, True, True] | published properties + own confidence [True, False, False, False, True]

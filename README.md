@@ -19,6 +19,8 @@ The data, trained checkpoints and results are archived at Zenodo: https://doi.or
 | `scripts/` | launch scripts for training, explanations, screening, reports and figure panels |
 | `analyses/model/` | splits, endpoint metrics, baselines, role exchange, descriptor–target relations |
 | `analyses/confidence/` | validity of the confidence score, stability and decision value of the screen |
+| `analyses/retraining/` | surrogates retrained with other seeds, on other data splits and with one input branch: code, training logs, evaluation files and tables |
+| `analyses/model_choice/` | average of five surrogates and rankings with extra-trees predictions |
 | `analyses/reporting/` | number and label check of the reports, retrieval test |
 | `notebooks/` | plotting notebooks for Figs 2 and 3 |
 
@@ -68,6 +70,26 @@ python scripts/fig4_panels.py results/screen results/reports/d3_a5.json out/figu
 ```
 
 The analysis scripts are run from their own folder, in numerical order, for example `cd analyses/model && python 01_predict.py`. For the confidence analyses, run `python features.py det` and `python features.py mc 0 50` first.
+
+## Retrained surrogates
+
+`analyses/retraining/eval/` holds the predictions and confidence terms of nine surrogates (five training seeds and four further data splits), and `runs/` holds the training logs of all 14 additional runs. With the Zenodo data unpacked, the tables are rebuilt with:
+
+```bash
+cd analyses/retraining && python summary.py && python seed_differences.py && python seed_exchange.py && python problem_size.py
+cd ../model_choice && python compare_screen_properties.py && python ensemble.py
+for s in 123 124 125 126 127; do python decision_extra_trees.py $s; done
+```
+
+To repeat a training run and its evaluation (settings of all runs in `jobs.txt`):
+
+```bash
+cd analyses/retraining
+python train.py --variant full --split-seed 123 --seed 124 --run-name full_s124
+python evaluate.py full_s124 runs/full_s124/best_reg.pt 123
+```
+
+The additional trained models are available from the corresponding author on request.
 
 ## Reports for single pairs
 

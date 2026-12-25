@@ -12,6 +12,12 @@ __pycache__/
 /analyses/**/*.npz
 /analyses/**/*.json
 /analyses/**/*.txt
+# results added after the Zenodo record
+!/analyses/retraining/**
+!/analyses/model_choice/**
+!/analyses/model/baseline_preds/s12[4-7]_*
+/analyses/retraining/**/*.pt
+/analyses/retraining/**/*.npy
 # local model files, article text and outputs
 e2e_pipeline/llm/LLM_state_dict/
 e2e_pipeline/llm/data/*.jsonl

@@ -1,0 +1,49 @@
+{
+ "model": "ExtraTrees (pooled graph incl. QM atom/bond columns)",
+ "seed": 127,
+ "config": {
+  "regression": [
+   {
+    "max_features": 1.0,
+    "min_samples_leaf": 3
+   },
+   0.5581
+  ],
+  "S1_Character": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.4294
+  ],
+  "BS_Character": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.4239
+  ],
+  "AB+AB_AA+BB": [
+   {
+    "max_features": 1.0,
+    "min_samples_leaf": 3
+   },
+   0.6563
+  ],
+  "AB+AB+A_AB+AA+B": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+   },
+   0.7284
+  ],
+  "AB+AB+B_AB+BB+A": [
+   {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   },
+   0.724
+  ]
+ },
+ "seconds": 32.6
+}

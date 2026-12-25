@@ -1,0 +1,43 @@
+{
+ "model": "ridge/logistic (80 descriptors)",
+ "seed": 125,
+ "config": {
+  "regression": [
+   {
+    "alpha": 100
+   },
+   0.4989
+  ],
+  "S1_Character": [
+   {
+    "alpha": 1
+   },
+   0.552
+  ],
+  "BS_Character": [
+   {
+    "alpha": 10
+   },
+   0.4312
+  ],
+  "AB+AB_AA+BB": [
+   {
+    "alpha": 100
+   },
+   0.5878
+  ],
+  "AB+AB+A_AB+AA+B": [
+   {
+    "alpha": 10
+   },
+   0.7221
+  ],
+  "AB+AB+B_AB+BB+A": [
+   {
+    "alpha": 100
+   },
+   0.6921
+  ]
+ },
+ "seconds": 1.1
+}

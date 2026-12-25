@@ -1,0 +1,61 @@
+{
+ "model": "MLP on concatenated pair (80 descriptors)",
+ "seed": 124,
+ "config": {
+  "regression": [
+   {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 30
+   },
+   0.4651
+  ],
+  "S1_Character": [
+   {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 3
+   },
+   0.5298
+  ],
+  "BS_Character": [
+   {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 0.1
+   },
+   0.4679
+  ],
+  "AB+AB_AA+BB": [
+   {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 3
+   },
+   0.6262
+  ],
+  "AB+AB+A_AB+AA+B": [
+   {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 3
+   },
+   0.7616
+  ],
+  "AB+AB+B_AB+BB+A": [
+   {
+    "hidden_layer_sizes": [
+     64
+    ],
+    "alpha": 3
+   },
+   0.7903
+  ]
+ },
+ "seconds": 38.0
+}
