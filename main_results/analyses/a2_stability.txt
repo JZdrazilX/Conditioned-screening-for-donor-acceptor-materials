@@ -1,0 +1,34 @@
+dropout seeds: 10 most frequent top five ['d3_a5', 'd3_a6', 'd3_a23', 'd3_a7', 'd3_a75']
+reference                                            front  28.4  J 1.00  same top5 shared 5.0  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 1.0, 1.0] in top5 [1.0, 1.0, 1.0, 0.9, 0.5]
+pairwise Jaccard between seeds 0.74
+background from validation and test pairs            front  26.7  J 0.89  same top5 shared 5.0  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 1.0, 1.0] in top5 [1.0, 1.0, 1.0, 0.9, 0.5]
+-- objectives
+no oscillator strength                               front  11.8  J 0.42  same top5 shared 2.7  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 0.0, 0.0] in top5 [1.0, 0.0, 0.0, 1.0, 0.9]
+no S1 class probability                              front   7.0  J 0.25  same top5 shared 4.4  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 1.0, 1.0] in top5 [1.0, 1.0, 1.0, 0.6, 0.5]
+no confidence                                        front  15.9  J 0.56  same top5 shared 2.2  first [('d3_a23', 0.7), ('d48_a17', 0.1), ('d55_a3', 0.1), ('d48_a26', 0.1)]  a5/a6/a23 on front [0.2, 0.2, 0.8] in top5 [0.2, 0.2, 0.8, 0.7, 0.0]
+no low-confidence count                              front  25.0  J 0.88  same top5 shared 4.2  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 0.9, 1.0] in top5 [1.0, 0.9, 0.7, 0.5, 0.9]
+properties only                                      front   8.0  J 0.28  same top5 shared 0.3  first [('d48_a26', 1.0)]  a5/a6/a23 on front [0.0, 0.0, 0.0] in top5 [0.0, 0.0, 0.0, 0.0, 0.0]
+-- low-confidence threshold
+threshold 0.45                                       front  27.0  J 0.87  same top5 shared 4.3  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 0.9, 1.0] in top5 [1.0, 0.9, 0.8, 0.9, 0.9]
+threshold 0.55                                       front  28.0  J 0.88  same top5 shared 4.3  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 1.0, 1.0] in top5 [1.0, 1.0, 1.0, 0.3, 1.0]
+threshold 0.6                                        front  29.1  J 0.83  same top5 shared 3.6  first [('d3_a5', 0.6), ('d3_a6', 0.2), ('d3_a13', 0.2)]  a5/a6/a23 on front [1.0, 0.9, 1.0] in top5 [1.0, 0.9, 0.8, 0.1, 0.6]
+-- confidence formula
+base term only                                       front  29.0  J 0.52  same top5 shared 2.0  first [('d3_a5', 0.5), ('d48_a5', 0.3), ('d3_a6', 0.1), ('d3_a15', 0.1)]  a5/a6/a23 on front [1.0, 0.5, 0.8] in top5 [0.9, 0.5, 0.1, 0.4, 0.1]
+base + latent (no overlap)                           front  27.7  J 0.53  same top5 shared 2.1  first [('d3_a5', 0.5), ('d3_a6', 0.3), ('d3_a15', 0.2)]  a5/a6/a23 on front [0.9, 0.6, 0.7] in top5 [0.8, 0.5, 0.1, 0.6, 0.1]
+equal weights                                        front  27.9  J 0.83  same top5 shared 3.9  first [('d3_a5', 1.0)]  a5/a6/a23 on front [1.0, 1.0, 1.0] in top5 [1.0, 1.0, 1.0, 0.1, 1.0]
+random confidence weights (300)                      front  28.3  J 0.76  same top5 shared 3.4  first [('d3_a5', 0.73), ('d55_a3', 0.15), ('d3_a6', 0.09), ('d3_a13', 0.02), ('d3_a15', 0.01)]  a5/a6/a23 on front [0.99, 0.96, 0.99] in top5 [0.99, 0.96, 0.56, 0.3, 0.48]
+random compromise weights (300)                      front  28.4  J 1.00  same top5 shared 4.4  first [('d3_a5', 0.89), ('d3_a23', 0.05), ('d3_a6', 0.03), ('d55_a3', 0.02), ('d48_a17', 0.0)]  a5/a6/a23 on front [1.0, 1.0, 1.0] in top5 [0.99, 1.0, 0.96, 0.86, 0.39]
+-- prediction error carried into the screen (300 draws)
+oscillator strength: dropout SD                      front  24.7  J 0.60  same top5 shared 4.0  first [('d3_a5', 0.98), ('d3_a6', 0.01), ('d3_a13', 0.01)]  a5/a6/a23 on front [1.0, 0.76, 0.61] in top5 [1.0, 0.76, 0.59, 0.89, 0.59]
+oscillator strength: validation residuals            front  19.4  J 0.48  same top5 shared 2.8  first [('d3_a5', 0.58), ('d3_a6', 0.17), ('d3_a13', 0.17), ('d3_a23', 0.03), ('d3_a74', 0.01)]  a5/a6/a23 on front [1.0, 0.59, 0.27] in top5 [0.91, 0.57, 0.25, 0.61, 0.53]
+-- latent-neighbour term: constant 0.25
+without the term, thresholds lowered by 0.25: identical fronts and top five in all repeats: True
+bands identical: True
+without the term, thresholds kept at 0.50 and 0.75   front  31.6  J 0.79  same top5 shared 2.8  first [('d3_a5', 0.6), ('d55_a3', 0.4)]  a5/a6/a23 on front [1.0, 0.9, 1.0] in top5 [1.0, 0.9, 0.2, 0.0, 0.3]
+share of low/medium/high labels, test pairs, thresholds 0.50 and 0.75: with the term [0.203 0.676 0.121] without [0.879 0.121 0.   ]
+nearest distance / median nearest distance of training pairs: test 0.52-1.93 median 1.13, validation median 1.04
+term with this scale: test mean 0.82 range 0.29-1.00
+latent term scaled by training neighbour distances   front  25.4  J 0.66  same top5 shared 1.3  first [('d3_a23', 0.6), ('d56_a3', 0.2), ('d55_a3', 0.2)]  a5/a6/a23 on front [0.1, 0.0, 1.0] in top5 [0.0, 0.0, 1.0, 0.0, 0.0]
+same, low-confidence threshold lowered by the mean change front  25.0  J 0.64  same top5 shared 1.3  first [('d3_a23', 0.5), ('d55_a3', 0.3), ('d56_a3', 0.2)]  a5/a6/a23 on front [0.1, 0.0, 1.0] in top5 [0.0, 0.0, 1.0, 0.0, 0.0]
+validation rho with low error: latent distance alone 0.07, composite 0.07, composite with scaled term 0.10
+test rho with low error: latent distance alone 0.11, composite 0.27, composite with scaled term 0.28

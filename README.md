@@ -4,7 +4,7 @@ Code for the paper **"An auditable decision framework for donor–acceptor mater
 
 The workflow predicts 13 optical, electronic, redox and aggregation properties of a donor–acceptor pair, attaches uncertainty, local and global explanations, latent-neighbour support and retrieved literature to every prediction, and turns this fixed evidence record into a report and a ranked shortlist.
 
-The data, trained checkpoints and results are archived at Zenodo: https://doi.org/10.5281/zenodo.25578082
+The data and trained checkpoints are archived at Zenodo: https://doi.org/10.5281/zenodo.25578082. The screening results and reports of the paper are in `main_results/`.
 
 ## Layout
 
@@ -22,6 +22,7 @@ The data, trained checkpoints and results are archived at Zenodo: https://doi.or
 | `analyses/retraining/` | surrogates retrained with other seeds, on other data splits and with one input branch: code, training logs, evaluation files and tables |
 | `analyses/model_choice/` | average of five surrogates and rankings with extra-trees predictions |
 | `analyses/reporting/` | number and label check of the reports, retrieval test |
+| `main_results/` | results reported in the paper: global explanations (validation pairs only), batch screen, 50 repeats, seven single-pair reports and output of the confidence analyses |
 | `notebooks/` | plotting notebooks for Figs 2 and 3 |
 
 ## Setup
@@ -35,6 +36,8 @@ pip install -r requirements.txt
 ```
 
 Download `data_checkpoints_results.zip` from Zenodo and unpack it in the root of the repository. It adds `data/`, `checkpoints/`, `results/`, `corpus/` and the tables in `analyses/`.
+
+`results/` in the Zenodo record holds an earlier variant of the screen, in which the global explanation background was computed from validation and test pairs. The paper uses the background from validation pairs only (`main_results/`) and reports the earlier variant as a control. `results/local_xai` is unchanged and used for Fig. 2.
 
 Check the installation:
 
@@ -50,7 +53,7 @@ All steps below run on a CPU. Training is faster on a GPU.
 # 1. Train the surrogate (writes to runs/DFT_N; the trained model is already in checkpoints/DFT_N)
 python scripts/train.py
 
-# 2. Global explanations (Fig. 3)
+# 2. Global explanations (Fig. 3), computed from the validation pairs
 bash scripts/run_global.sh checkpoints/DFT_N/best_reg.pt data/Output-data-v2.dat out/global_xai
 
 # 3. Local explanations for one pair (Fig. 2)
@@ -58,18 +61,22 @@ python scripts/run_local.py --ckpt checkpoints/DFT_N/best_reg.pt --data data/Out
 
 # 4. Batch screen of the 126 test pairs
 python scripts/run_screen.py --ckpt checkpoints/DFT_N/best_reg.pt --data data/Output-data-v2.dat \
-    --background results/global_xai/global_xai_background.json --out out/screen
+    --background main_results/global_xai/global_xai_background.json --out out/screen
 
-# 5. The same screen repeated with 50 independent sets of dropout passes (Fig. 4d,e; reads and writes results/screen)
+# 5. The same screen repeated with 50 independent sets of dropout passes (Fig. 4d,e; reads and writes main_results/screen)
+python scripts/mc_sd.py main_results/screen main_results/screen/dropout_sd_0.npz 0 50
 python scripts/mc_stability.py
+
+# The screen with another global background, for example the control with validation and test pairs
+python scripts/rescreen.py main_results/screen results/global_xai/global_xai_background.json out/screen_control
 
 # 6. Figure panels
 python scripts/fig2.py results/local_xai out/figure2 A3_B5
-python scripts/fig3.py results/global_xai out/figure3
-python scripts/fig4_panels.py results/screen results/reports/d3_a5.json out/figure4
+python scripts/fig3.py main_results/global_xai out/figure3
+python scripts/fig4_panels.py main_results/screen main_results/reports/d3_a5.json out/figure4
 ```
 
-The analysis scripts are run from their own folder, in numerical order, for example `cd analyses/model && python 01_predict.py`. For the confidence analyses, run `python features.py det` and `python features.py mc 0 50` first.
+The analysis scripts are run from their own folder, in numerical order, for example `cd analyses/model && python 01_predict.py`. For the confidence analyses, run `python features.py det` and `python features.py mc 0 10` first. The output of the paper is in `main_results/analyses/`.
 
 ## Retrained surrogates
 
@@ -100,7 +107,7 @@ The reporting layer has two modes with identical predictions, confidence scores 
 
 ```bash
 # deterministic mode
-python scripts/run_report.py results/screen out/reports d3_a5
+python scripts/run_report.py main_results/screen out/reports d3_a5
 
 # language-model mode (model files from Zenodo in e2e_pipeline/llm/LLM_state_dict/)
 python e2e_pipeline/scripts/run_report.py --config e2e_pipeline/configs/project.yaml \

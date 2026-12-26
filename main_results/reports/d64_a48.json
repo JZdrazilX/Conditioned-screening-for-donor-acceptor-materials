@@ -1,0 +1,4179 @@
+{
+ "request_id": "pair_62b52ff0bf66",
+ "markdown": "# Hybrid surrogate + XAI + literature report\n\nRequest ID: `pair_62b52ff0bf66`\n\n## Input summary\n- **Mode:** indices\n- **Donor index:** 64\n- **Acceptor index:** 48\n- **Notes:** test-split evaluation\n\n## Estimated values at a glance\n| Target | Output | Kind | Confidence | Dominant side |\n|---|---:|---|---|---|\n| S1_Excitation_Energy | 2.97756 | regression | \ud83d\udfe1 medium (0.647) | A |\n| BS_Excitation_Energy | 3.1233 | regression | \ud83d\udfe1 medium (0.637) | A |\n| EA | 1.79673 | regression | \ud83d\udfe1 medium (0.504) | B |\n| IP | 4.28137 | regression | \ud83d\udfe1 medium (0.665) | A |\n| S1_Oscillator_Strength | 0.164492 | regression | \ud83d\udd34 low (0.476) | A |\n| BS_Oscillator_Strength | 0.397089 | regression | \ud83d\udfe1 medium (0.608) | A |\n| S1_Dominant_Omega | 0.852238 | regression | \ud83d\udfe1 medium (0.583) | A |\n| BS_Dominant_Omega | 0.795099 | regression | \ud83d\udfe1 medium (0.524) | A |\n| S1_Character | class 1 (p=0.880) | multiclass | \ud83d\udfe1 medium (0.680) | A |\n| BS_Character | class 1 (p=0.966) | multiclass | \ud83d\udfe1 medium (0.718) | A |\n| AB+AB_AA+BB | label 1 (p=0.544) | binary | \ud83d\udd34 low (0.323) | B |\n| AB+AB+A_AB+AA+B | label 0 (p=0.061) | binary | \ud83d\udfe2 high (0.778) | A |\n| AB+AB+B_AB+BB+A | label 1 (p=0.947) | binary | \ud83d\udfe1 medium (0.686) | B |\n\n## Chemist-facing summary\nFor this donor-acceptor pair, the model predicts a coherent set of optical and electronic outputs. The main estimated values are S1_Excitation_Energy 2.978, BS_Excitation_Energy 3.123, EA 1.797, IP 4.281, S1_Oscillator_Strength 0.164, BS_Oscillator_Strength 0.397, S1_Dominant_Omega 0.852, BS_Dominant_Omega 0.795. The main categorical outcomes are S1_Character class 1 (p=0.880); BS_Character class 1 (p=0.966); AB+AB_AA+BB label 1 (p=0.544); AB+AB+A_AB+AA+B label 0 (p=0.061); AB+AB+B_AB+BB+A label 1 (p=0.947). Taken together, this reads less like a random collection of targets and more like a connected excited-state and redox profile for the pair. From a chemist's perspective, the excited-state picture is fairly consistent. Specifically, S1 and BS excitation energies are relatively close (2.978 vs 3.123), suggesting limited energetic separation between the two modeled excited-state regimes; the oscillator strengths remain modest but non-negligible (0.164 and 0.397), which suggests weak-to-moderate transition intensity; the dominant omega metrics (0.852 and 0.795) place the excited-state character in an intermediate rather than extreme regime. The character classifiers should therefore be read as qualitative state labels that complement the scalar outputs rather than replace them. The explanation pattern is dominated by a compact family of chemically interpretable descriptors. Across targets, the model repeatedly returns to MolWt, ionization potential, electron-donating orbital energy (HOMO), transition intensity or oscillator strength as global drivers. At the local level, the current case is most strongly influenced by MolWt, ionization potential, conformational flexibility, frontier-orbital alignment and HOMO-LUMO gap behavior. The predicted EA (1.797) and IP (4.281) reinforce that frontier-orbital placement and redox balance are central to how the model is interpreting this pair. Across the target set, side A carries more of the explanatory weight than side B. Confidence is mixed: 1 target(s) are high confidence, 10 are medium confidence, and 2 are low confidence. Literature retrieval was incomplete or could not be validated into a chemistry-focused synthesis, so the report should be read mainly as a model-plus-XAI interpretation rather than as a literature-backed mechanistic claim. For a chemist, the safest use case is prioritization: the report is most useful for screening pairs, framing hypotheses, and identifying which properties deserve higher-level calculation or experiment.\n\n## Quick takeaways\n- The report points to a linked optical and redox profile rather than to isolated target-by-target behavior.\n- Recurring drivers include A::MolWt, A::IP(QM,vac), A::HOMO(QM,dcm), and side A is more influential across targets.\n- Low-confidence outputs remain and should be treated cautiously, especially S1_Oscillator_Strength, AB+AB_AA+BB.\n\n## Confidence profile\n- \ud83d\udfe2 **High confidence targets:** 1\n- \ud83d\udfe1 **Medium confidence targets:** 10\n- \ud83d\udd34 **Low confidence targets:** 2\n- **Most certain target:** AB+AB+A_AB+AA+B (\ud83d\udfe2 high (0.778))\n- **Least certain target:** AB+AB_AA+BB (\ud83d\udd34 low (0.323))\n\n## Detailed interpretation by target\n\n### Regression targets\n\n#### S1_Excitation_Energy\n**Estimated output:** 2.97756  \n**Confidence:** \ud83d\udfe1 medium (0.647)\n\n**Headline:** S1_Excitation_Energy: 2.978 with medium confidence.\n\nFor S1_Excitation_Energy, the model estimates 2.978. Confidence is medium (score 0.647). The strongest local drivers point to ionization potential, ionization potential, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, ionization potential.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.190 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for S1_Excitation_Energy</summary>\n\n**Local XAI drivers**\n- `A::IP(QM,vac)` (attr=-0.358, raw=5.874)\n- `A::IP(QM,dcm)` (attr=-0.224, raw=4.465)\n- `B::BS_Is_HOMO-LUMO(QM,vac)` (attr=-0.213, raw=-0.000)\n\n**Global XAI context**\n- `A::IP(QM,vac)` (mean |attr|=0.148)\n- `A::MolWt` (mean |attr|=0.115)\n- `A::IP(QM,dcm)` (mean |attr|=0.095)\n- Dominant side responsibility: **A** (A=0.621, B=0.379)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.190.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.667.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.693\n- tabular signal -> mean baseline: mean absolute prediction delta = 0.622\n\n**ALE support**\n- `A::IP(QM,vac)` in [5.766, 6.183], ALE=-0.131, local distance=0.101\n- `A::IP(QM,dcm)` in [4.380, 4.828], ALE=-0.050, local distance=0.139\n\n\n</details>\n\n#### S1_Oscillator_Strength\n**Estimated output:** 0.164492  \n**Confidence:** \ud83d\udd34 low (0.476)\n\n**Headline:** S1_Oscillator_Strength: 0.164 with low confidence.\n\nFor S1_Oscillator_Strength, the model estimates 0.164. Confidence is low (score 0.476). The strongest local drivers point to MolWt, frontier-orbital alignment and HOMO-LUMO gap behavior, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, transition intensity or oscillator strength.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.491 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** Confidence is low, so this target should be prioritized for manual review or higher-fidelity validation.\n\n<details><summary>Technical evidence for S1_Oscillator_Strength</summary>\n\n**Local XAI drivers**\n- `A::MolWt` (attr=1.053, raw=282.346)\n- `B::S1_Is_HOMO-LUMO(QM,vac)` (attr=0.739, raw=0.000)\n- `B::BS_Is_HOMO-LUMO(QM,vac)` (attr=-0.402, raw=-0.000)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.063)\n- `A::IP(QM,vac)` (mean |attr|=0.058)\n- `A::S1_Oscillator_Strength(QM,vac)` (mean |attr|=0.044)\n- Dominant side responsibility: **A** (A=0.540, B=0.460)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.491.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.333.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.462\n- Atom MMFF / geometry (nodes): mean absolute prediction delta = 0.453\n\n**ALE support**\n- `A::MolWt` in [282.346, 294.306], ALE=-0.015, local distance=5.980\n- `A::MolWt` in [264.372, 282.346], ALE=-0.016, local distance=8.987\n\n\n</details>\n\n#### S1_Dominant_Omega\n**Estimated output:** 0.852238  \n**Confidence:** \ud83d\udfe1 medium (0.583)\n\n**Headline:** S1_Dominant_Omega: 0.852 with medium confidence.\n\nFor S1_Dominant_Omega, the model estimates 0.852. Confidence is medium (score 0.583). The strongest local drivers point to MolWt, frontier-orbital alignment and HOMO-LUMO gap behavior, NBonds. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, electron-donating orbital energy (HOMO).\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.186 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for S1_Dominant_Omega</summary>\n\n**Local XAI drivers**\n- `A::MolWt` (attr=0.388, raw=282.346)\n- `B::S1_Is_HOMO-LUMO(QM,vac)` (attr=0.293, raw=0.000)\n- `B::NBonds` (attr=-0.240, raw=51.000)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.116)\n- `A::IP(QM,vac)` (mean |attr|=0.108)\n- `A::HOMO(QM,dcm)` (mean |attr|=0.070)\n- Dominant side responsibility: **A** (A=0.565, B=0.435)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.186.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.333.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.565\n- Atom MMFF / geometry (nodes): mean absolute prediction delta = 0.497\n\n**ALE support**\n- `A::MolWt` in [282.346, 294.306], ALE=0.026, local distance=5.980\n- `A::MolWt` in [264.372, 282.346], ALE=0.027, local distance=8.987\n\n\n</details>\n\n#### BS_Excitation_Energy\n**Estimated output:** 3.1233  \n**Confidence:** \ud83d\udfe1 medium (0.637)\n\n**Headline:** BS_Excitation_Energy: 3.123 with medium confidence.\n\nFor BS_Excitation_Energy, the model estimates 3.123. Confidence is medium (score 0.637). The strongest local drivers point to MolWt, ionization potential, transition intensity or oscillator strength. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, ionization potential.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.214 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for BS_Excitation_Energy</summary>\n\n**Local XAI drivers**\n- `A::MolWt` (attr=-0.282, raw=282.346)\n- `A::IP(QM,vac)` (attr=-0.192, raw=5.874)\n- `A::S1_Oscillator_Strength(QM,vac)` (attr=-0.113, raw=0.815)\n\n**Global XAI context**\n- `A::IP(QM,vac)` (mean |attr|=0.109)\n- `A::MolWt` (mean |attr|=0.084)\n- `A::IP(QM,dcm)` (mean |attr|=0.077)\n- Dominant side responsibility: **A** (A=0.623, B=0.377)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.214.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.667.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- tabular signal -> mean baseline: mean absolute prediction delta = 0.707\n- remove graph branch: mean absolute prediction delta = 0.598\n\n**ALE support**\n- `A::IP(QM,vac)` in [5.766, 6.183], ALE=-0.101, local distance=0.101\n- `A::IP(QM,vac)` in [5.558, 5.766], ALE=-0.107, local distance=0.212\n\n\n</details>\n\n#### BS_Oscillator_Strength\n**Estimated output:** 0.397089  \n**Confidence:** \ud83d\udfe1 medium (0.608)\n\n**Headline:** BS_Oscillator_Strength: 0.397 with medium confidence.\n\nFor BS_Oscillator_Strength, the model estimates 0.397. Confidence is medium (score 0.608). The strongest local drivers point to MolWt, transition intensity or oscillator strength, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, transition intensity or oscillator strength.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.284 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for BS_Oscillator_Strength</summary>\n\n**Local XAI drivers**\n- `A::MolWt` (attr=0.229, raw=282.346)\n- `A::S1_Oscillator_Strength(QM,vac)` (attr=0.203, raw=0.815)\n- `B::S1_Is_HOMO-LUMO(QM,vac)` (attr=0.160, raw=0.000)\n\n**Global XAI context**\n- `A::IP(QM,vac)` (mean |attr|=0.045)\n- `A::MolWt` (mean |attr|=0.041)\n- `A::S1_Oscillator_Strength(QM,vac)` (mean |attr|=0.032)\n- Dominant side responsibility: **A** (A=0.569, B=0.431)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.284.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.667.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.266\n- tabular signal -> mean baseline: mean absolute prediction delta = 0.262\n\n**ALE support**\n- `A::MolWt` in [282.346, 294.306], ALE=0.005, local distance=5.980\n- `A::MolWt` in [264.372, 282.346], ALE=0.006, local distance=8.987\n\n\n</details>\n\n#### BS_Dominant_Omega\n**Estimated output:** 0.795099  \n**Confidence:** \ud83d\udfe1 medium (0.524)\n\n**Headline:** BS_Dominant_Omega: 0.795 with medium confidence.\n\nFor BS_Dominant_Omega, the model estimates 0.795. Confidence is medium (score 0.524). The strongest local drivers point to MolWt, frontier-orbital alignment and HOMO-LUMO gap behavior, NBonds. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, electron-donating orbital energy (HOMO).\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.330 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for BS_Dominant_Omega</summary>\n\n**Local XAI drivers**\n- `A::MolWt` (attr=0.433, raw=282.346)\n- `B::S1_Is_HOMO-LUMO(QM,vac)` (attr=0.324, raw=0.000)\n- `B::NBonds` (attr=-0.176, raw=51.000)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.093)\n- `A::IP(QM,vac)` (mean |attr|=0.082)\n- `A::HOMO(QM,dcm)` (mean |attr|=0.067)\n- Dominant side responsibility: **A** (A=0.532, B=0.468)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.330.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.333.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.515\n- tabular signal -> mean baseline: mean absolute prediction delta = 0.477\n\n**ALE support**\n- `A::MolWt` in [282.346, 294.306], ALE=0.013, local distance=5.980\n- `A::MolWt` in [264.372, 282.346], ALE=0.014, local distance=8.987\n\n\n</details>\n\n#### EA\n**Estimated output:** 1.79673  \n**Confidence:** \ud83d\udfe1 medium (0.504)\n\n**Headline:** EA: 1.797 with medium confidence.\n\nFor EA, the model estimates 1.797. Confidence is medium (score 0.504). The strongest local drivers point to transition intensity or oscillator strength, ionization potential, conformational flexibility. Across the broader case, the same target is repeatedly associated with MolWt, MolWt, electron-accepting orbital energy (LUMO).\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side B, especially through MolWt, MolWt.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.213 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for EA</summary>\n\n**Local XAI drivers**\n- `A::S1_Oscillator_Strength(QM,vac)` (attr=-0.205, raw=0.815)\n- `A::IP(QM,vac)` (attr=-0.205, raw=5.874)\n- `B::NumRotBonds` (attr=-0.140, raw=9.000)\n\n**Global XAI context**\n- `B::MolWt` (mean |attr|=0.039)\n- `A::MolWt` (mean |attr|=0.033)\n- `B::LUMO(QM,vac)` (mean |attr|=0.032)\n- Dominant side responsibility: **B** (A=0.323, B=0.677)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.213.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.000.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.719\n- Atom MMFF / geometry (nodes): mean absolute prediction delta = 0.639\n\n**ALE support**\n- `A::IP(QM,vac)` in [5.766, 6.183], ALE=-0.014, local distance=0.101\n- `A::IP(QM,vac)` in [5.558, 5.766], ALE=-0.016, local distance=0.212\n\n\n</details>\n\n#### IP\n**Estimated output:** 4.28137  \n**Confidence:** \ud83d\udfe1 medium (0.665)\n\n**Headline:** IP: 4.281 with medium confidence.\n\nFor IP, the model estimates 4.281. Confidence is medium (score 0.665). The strongest local drivers point to ionization potential, transition intensity or oscillator strength, ionization potential. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, ionization potential.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.\n\n**How much to trust it:** Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.154 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for IP</summary>\n\n**Local XAI drivers**\n- `A::IP(QM,vac)` (attr=-0.503, raw=5.874)\n- `A::S1_Oscillator_Strength(QM,vac)` (attr=-0.364, raw=0.815)\n- `A::IP(QM,dcm)` (attr=-0.268, raw=4.465)\n\n**Global XAI context**\n- `A::IP(QM,vac)` (mean |attr|=0.182)\n- `A::MolWt` (mean |attr|=0.131)\n- `A::IP(QM,dcm)` (mean |attr|=0.109)\n- Dominant side responsibility: **A** (A=0.798, B=0.202)\n\n**Confidence drivers**\n- MC-dropout std/train-std ratio = 0.154.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.667.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- tabular signal -> mean baseline: mean absolute prediction delta = 0.867\n- remove graph branch: mean absolute prediction delta = 0.713\n\n**ALE support**\n- `A::IP(QM,vac)` in [5.766, 6.183], ALE=-0.139, local distance=0.101\n- `A::IP(QM,dcm)` in [4.380, 4.828], ALE=-0.062, local distance=0.139\n\n\n</details>\n\n### Multiclass targets\n\n#### S1_Character\n**Estimated output:** class 1 (p=0.880)  \n**Confidence:** \ud83d\udfe1 medium (0.680)\n\n**Headline:** S1_Character: class 1 (p=0.880) with medium confidence.\n\nFor S1_Character, the model assigns class 1 (p=0.880). Confidence is medium (score 0.680). The strongest local drivers point to frontier-orbital alignment and HOMO-LUMO gap behavior, conformational flexibility, ionization potential. Across the broader case, the same target is repeatedly associated with MolWt, electron-donating orbital energy (HOMO), transition intensity or oscillator strength.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, electron-donating orbital energy (HOMO).\n\n**How much to trust it:** Confidence is moderated mainly by Multiclass max probability = 0.880 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for S1_Character</summary>\n\n**Local XAI drivers**\n- `B::BS_Is_HOMO-LUMO(QM,vac)` (attr=-0.217, raw=-0.000)\n- `B::NumRotBonds` (attr=0.135, raw=9.000)\n- `A::IP(QM,dcm)` (attr=-0.102, raw=4.465)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.082)\n- `A::HOMO(QM,dcm)` (mean |attr|=0.071)\n- `A::S1_Oscillator_Strength(QM,vac)` (mean |attr|=0.035)\n- Dominant side responsibility: **A** (A=0.572, B=0.428)\n\n**Confidence drivers**\n- Multiclass max probability = 0.880.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.000.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n\n</details>\n\n#### BS_Character\n**Estimated output:** class 1 (p=0.966)  \n**Confidence:** \ud83d\udfe1 medium (0.718)\n\n**Headline:** BS_Character: class 1 (p=0.966) with medium confidence.\n\nFor BS_Character, the model assigns class 1 (p=0.966). Confidence is medium (score 0.718). The strongest local drivers point to frontier-orbital alignment and HOMO-LUMO gap behavior, conformational flexibility, electron-accepting orbital energy (LUMO). Across the broader case, the same target is repeatedly associated with MolWt, electron-donating orbital energy (HOMO), transition intensity or oscillator strength.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, electron-donating orbital energy (HOMO).\n\n**How much to trust it:** Confidence is moderated mainly by Multiclass max probability = 0.966 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for BS_Character</summary>\n\n**Local XAI drivers**\n- `B::BS_Is_HOMO-LUMO(QM,vac)` (attr=0.019, raw=-0.000)\n- `B::NumRotBonds` (attr=-0.013, raw=9.000)\n- `B::LUMO(QM,dcm)` (attr=-0.009, raw=-0.340)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.102)\n- `A::HOMO(QM,dcm)` (mean |attr|=0.061)\n- `A::S1_Oscillator_Strength(QM,vac)` (mean |attr|=0.052)\n- Dominant side responsibility: **A** (A=0.531, B=0.469)\n\n**Confidence drivers**\n- Multiclass max probability = 0.966.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.000.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n\n</details>\n\n### Binary outcomes\n\n#### AB+AB_AA+BB\n**Estimated output:** label 1 (p=0.544)  \n**Confidence:** \ud83d\udd34 low (0.323)\n\n**Headline:** AB+AB_AA+BB: label 1 (p=0.544) with low confidence.\n\nFor AB+AB_AA+BB, the model predicts label 1 (p=0.544). Confidence is low (score 0.323). The strongest local drivers point to conformational flexibility, NBonds, ionization potential. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, MolWt.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side B, especially through MolWt, ionization potential.\n\n**How much to trust it:** Confidence is moderated mainly by Binary probability margin from 0.5 = 0.087 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** Confidence is low, so this target should be prioritized for manual review or higher-fidelity validation.\n\n<details><summary>Technical evidence for AB+AB_AA+BB</summary>\n\n**Local XAI drivers**\n- `B::NumRotBonds` (attr=-0.931, raw=9.000)\n- `B::NBonds` (attr=-0.922, raw=51.000)\n- `B::IP(QM,dcm)` (attr=-0.808, raw=4.968)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.356)\n- `A::IP(QM,vac)` (mean |attr|=0.238)\n- `B::MolWt` (mean |attr|=0.226)\n- Dominant side responsibility: **B** (A=0.486, B=0.514)\n\n**Confidence drivers**\n- Binary probability margin from 0.5 = 0.087.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.000.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.337\n- tabular signal -> mean baseline: mean absolute prediction delta = 0.225\n\n\n</details>\n\n#### AB+AB+A_AB+AA+B\n**Estimated output:** label 0 (p=0.061)  \n**Confidence:** \ud83d\udfe2 high (0.778)\n\n**Headline:** AB+AB+A_AB+AA+B: label 0 (p=0.061) with high confidence.\n\nFor AB+AB+A_AB+AA+B, the model predicts label 0 (p=0.061). Confidence is high (score 0.778). The strongest local drivers point to frontier-orbital alignment and HOMO-LUMO gap behavior, MolWt, MolWt. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, electron-donating orbital energy (HOMO).\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.\n\n**How much to trust it:** Confidence is moderated mainly by Binary probability margin from 0.5 = 0.878 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for AB+AB+A_AB+AA+B</summary>\n\n**Local XAI drivers**\n- `B::S1_Is_HOMO-LUMO(QM,vac)` (attr=0.546, raw=0.000)\n- `B::MolWt` (attr=-0.500, raw=333.439)\n- `A::MolWt` (attr=0.378, raw=282.346)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.516)\n- `A::IP(QM,vac)` (mean |attr|=0.413)\n- `A::HOMO(QM,dcm)` (mean |attr|=0.343)\n- Dominant side responsibility: **A** (A=0.532, B=0.468)\n\n**Confidence drivers**\n- Binary probability margin from 0.5 = 0.878.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.500.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.451\n- Atom MMFF / geometry (nodes): mean absolute prediction delta = 0.192\n\n\n</details>\n\n#### AB+AB+B_AB+BB+A\n**Estimated output:** label 1 (p=0.947)  \n**Confidence:** \ud83d\udfe1 medium (0.686)\n\n**Headline:** AB+AB+B_AB+BB+A: label 1 (p=0.947) with medium confidence.\n\nFor AB+AB+B_AB+BB+A, the model predicts label 1 (p=0.947). Confidence is medium (score 0.686). The strongest local drivers point to conformational flexibility, NBonds, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with MolWt, MolWt, ionization potential.\n\n**What seems to drive it:** Taken together, the local and global patterns suggest stronger responsibility from side B, especially through MolWt, MolWt.\n\n**How much to trust it:** Confidence is moderated mainly by Binary probability margin from 0.5 = 0.894 and Latent OOD factor = 1.000 from nearest-neighbor support.\n\n**Literature context:** Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.\n\n**Main caveat:** No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.\n\n<details><summary>Technical evidence for AB+AB+B_AB+BB+A</summary>\n\n**Local XAI drivers**\n- `B::NumRotBonds` (attr=2.353, raw=9.000)\n- `B::NBonds` (attr=2.069, raw=51.000)\n- `B::BS_Is_HOMO-LUMO(QM,vac)` (attr=-1.949, raw=-0.000)\n\n**Global XAI context**\n- `A::MolWt` (mean |attr|=0.405)\n- `B::MolWt` (mean |attr|=0.304)\n- `A::IP(QM,vac)` (mean |attr|=0.283)\n- Dominant side responsibility: **B** (A=0.453, B=0.547)\n\n**Confidence drivers**\n- Binary probability margin from 0.5 = 0.894.\n- Latent OOD factor = 1.000 from nearest-neighbor support.\n- Local/global feature overlap = 0.000.\n- Literature support factor = 0.333 from 2 retrieved chunks.\n\n**Audit checks**\n- remove graph branch: mean absolute prediction delta = 0.415\n- Atom MMFF / geometry (nodes): mean absolute prediction delta = 0.243\n\n\n</details>\n\n## Literature context\n> No validated LLM literature summary was produced.\n\n## Retrieved literature evidence\n| Rank | Source | Chunk | Score |\n|---:|---|---|---:|\n| 1 | computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf | computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf::c7 | 0.033 |\n| 2 | computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf | computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf::c11 | 0.031 |\n\n## Recommended next actions\n- Prioritize manual review or higher-fidelity validation for low-confidence targets: S1_Oscillator_Strength, AB+AB_AA+BB.\n- Use the local and global XAI patterns to guide chemical interpretation, but avoid treating them as standalone mechanistic proof.\n- Treat the literature retrieval as contextual support only until a validated chemistry-focused literature synthesis is available.\n\n## Limitations\n- Validated literature support was unavailable or could not be structured reliably for this case.\n- The report remains case-specific and should be interpreted together with chemical domain knowledge and verification experiments.\n\n## Technical appendix\n<details><summary>Neighborhood support diagnostics</summary>\n\n**Latent neighborhood summary**\n- nearest distance=0.822, median distance=3.122, q90 distance=3.971\n\n**Nearest support examples**\n- rank 1: A=64, B=40, distance=0.822\n- rank 2: A=64, B=35, distance=1.037\n- rank 3: A=64, B=61, distance=1.352\n- rank 4: A=64, B=41, distance=1.410\n- rank 5: A=66, B=61, distance=1.447\n\n\n</details>\n",
+ "predictions": {
+  "raw": {
+   "regression": [
+    {
+     "target": "S1_Excitation_Energy",
+     "value": 2.9775633811950684
+    },
+    {
+     "target": "S1_Oscillator_Strength",
+     "value": 0.16449189186096191
+    },
+    {
+     "target": "S1_Dominant_Omega",
+     "value": 0.8522375226020813
+    },
+    {
+     "target": "BS_Excitation_Energy",
+     "value": 3.1233010292053223
+    },
+    {
+     "target": "BS_Oscillator_Strength",
+     "value": 0.39708948135375977
+    },
+    {
+     "target": "BS_Dominant_Omega",
+     "value": 0.7950994968414307
+    },
+    {
+     "target": "EA",
+     "value": 1.7967294454574585
+    },
+    {
+     "target": "IP",
+     "value": 4.2813720703125
+    }
+   ],
+   "multiclass": [
+    {
+     "target": "S1_Character",
+     "predicted_class": 1,
+     "class_probabilities": {
+      "1": 0.8804596066474915,
+      "2": 0.11953303962945938,
+      "3": 2.009478748732363e-06,
+      "4": 5.374188276618952e-06
+     },
+     "confidence": 0.8804596066474915
+    },
+    {
+     "target": "BS_Character",
+     "predicted_class": 1,
+     "class_probabilities": {
+      "1": 0.9655044674873352,
+      "2": 0.031584903597831726,
+      "3": 3.133978907499113e-06,
+      "4": 0.002907536458224058
+     },
+     "confidence": 0.9655044674873352
+    }
+   ],
+   "binary": [
+    {
+     "target": "AB+AB_AA+BB",
+     "probability": 0.5437011122703552,
+     "predicted_label": 1
+    },
+    {
+     "target": "AB+AB+A_AB+AA+B",
+     "probability": 0.0609637126326561,
+     "predicted_label": 0
+    },
+    {
+     "target": "AB+AB+B_AB+BB+A",
+     "probability": 0.9469252228736877,
+     "predicted_label": 1
+    }
+   ],
+   "uncertainty": {
+    "regression_std": [
+     {
+      "target": "S1_Excitation_Energy",
+      "std": 0.09312089532613754
+     },
+     {
+      "target": "S1_Oscillator_Strength",
+      "std": 0.06508893519639969
+     },
+     {
+      "target": "S1_Dominant_Omega",
+      "std": 0.029808657243847847
+     },
+     {
+      "target": "BS_Excitation_Energy",
+      "std": 0.11409217119216919
+     },
+     {
+      "target": "BS_Oscillator_Strength",
+      "std": 0.07663068920373917
+     },
+     {
+      "target": "BS_Dominant_Omega",
+      "std": 0.0546528697013855
+     },
+     {
+      "target": "EA",
+      "std": 0.13938476145267487
+     },
+     {
+      "target": "IP",
+      "std": 0.12404521554708481
+     }
+    ],
+    "multiclass_entropy": [
+     {
+      "target": "S1_Character",
+      "entropy": 0.5448758006095886
+     },
+     {
+      "target": "BS_Character",
+      "entropy": 0.3090357482433319
+     }
+    ],
+    "binary_std": [
+     {
+      "target": "AB+AB_AA+BB",
+      "std": 0.08160509914159775
+     },
+     {
+      "target": "AB+AB+A_AB+AA+B",
+      "std": 0.05166121572256088
+     },
+     {
+      "target": "AB+AB+B_AB+BB+A",
+      "std": 0.1452995240688324
+     }
+    ],
+    "method": "mc_dropout_16"
+   }
+  },
+  "flat": {
+   "S1_Excitation_Energy": {
+    "target": "S1_Excitation_Energy",
+    "kind": "regression",
+    "value": 2.9775633811950684,
+    "display_value": "2.97756"
+   },
+   "S1_Oscillator_Strength": {
+    "target": "S1_Oscillator_Strength",
+    "kind": "regression",
+    "value": 0.16449189186096191,
+    "display_value": "0.164492"
+   },
+   "S1_Dominant_Omega": {
+    "target": "S1_Dominant_Omega",
+    "kind": "regression",
+    "value": 0.8522375226020813,
+    "display_value": "0.852238"
+   },
+   "BS_Excitation_Energy": {
+    "target": "BS_Excitation_Energy",
+    "kind": "regression",
+    "value": 3.1233010292053223,
+    "display_value": "3.1233"
+   },
+   "BS_Oscillator_Strength": {
+    "target": "BS_Oscillator_Strength",
+    "kind": "regression",
+    "value": 0.39708948135375977,
+    "display_value": "0.397089"
+   },
+   "BS_Dominant_Omega": {
+    "target": "BS_Dominant_Omega",
+    "kind": "regression",
+    "value": 0.7950994968414307,
+    "display_value": "0.795099"
+   },
+   "EA": {
+    "target": "EA",
+    "kind": "regression",
+    "value": 1.7967294454574585,
+    "display_value": "1.79673"
+   },
+   "IP": {
+    "target": "IP",
+    "kind": "regression",
+    "value": 4.2813720703125,
+    "display_value": "4.28137"
+   },
+   "S1_Character": {
+    "target": "S1_Character",
+    "kind": "multiclass",
+    "predicted_class": 1,
+    "confidence": 0.8804596066474915,
+    "class_probabilities": {
+     "1": 0.8804596066474915,
+     "2": 0.11953303962945938,
+     "3": 2.009478748732363e-06,
+     "4": 5.374188276618952e-06
+    },
+    "display_value": "class 1 (p=0.880)"
+   },
+   "BS_Character": {
+    "target": "BS_Character",
+    "kind": "multiclass",
+    "predicted_class": 1,
+    "confidence": 0.9655044674873352,
+    "class_probabilities": {
+     "1": 0.9655044674873352,
+     "2": 0.031584903597831726,
+     "3": 3.133978907499113e-06,
+     "4": 0.002907536458224058
+    },
+    "display_value": "class 1 (p=0.966)"
+   },
+   "AB+AB_AA+BB": {
+    "target": "AB+AB_AA+BB",
+    "kind": "binary",
+    "probability": 0.5437011122703552,
+    "predicted_label": 1,
+    "display_value": "label 1 (p=0.544)"
+   },
+   "AB+AB+A_AB+AA+B": {
+    "target": "AB+AB+A_AB+AA+B",
+    "kind": "binary",
+    "probability": 0.0609637126326561,
+    "predicted_label": 0,
+    "display_value": "label 0 (p=0.061)"
+   },
+   "AB+AB+B_AB+BB+A": {
+    "target": "AB+AB+B_AB+BB+A",
+    "kind": "binary",
+    "probability": 0.9469252228736877,
+    "predicted_label": 1,
+    "display_value": "label 1 (p=0.947)"
+   }
+  }
+ },
+ "confidence": {
+  "S1_Excitation_Energy": {
+   "score": 0.6473541526471938,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.190.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.667.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "epistemic": 0.5126388577345047,
+    "base_model": 0.5126388577345047,
+    "ood": 1.0,
+    "local_global_overlap": 0.6666666666666666,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.6212130943894711
+   }
+  },
+  "S1_Oscillator_Strength": {
+   "score": 0.4764531866897459,
+   "band": "low",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.491.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.333.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "epistemic": 0.28100708153276865,
+    "base_model": 0.28100708153276865,
+    "ood": 1.0,
+    "local_global_overlap": 0.3333333333333333,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5403136330659856
+   }
+  },
+  "S1_Dominant_Omega": {
+   "score": 0.5826675511734152,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.186.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.333.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "epistemic": 0.5170390026075894,
+    "base_model": 0.5170390026075894,
+    "ood": 1.0,
+    "local_global_overlap": 0.3333333333333333,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5647889514981904
+   }
+  },
+  "BS_Excitation_Energy": {
+   "score": 0.6365580648054204,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.214.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.667.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "epistemic": 0.4886475514194528,
+    "base_model": 0.4886475514194528,
+    "ood": 1.0,
+    "local_global_overlap": 0.6666666666666666,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.6225986087309613
+   }
+  },
+  "BS_Oscillator_Strength": {
+   "score": 0.6080633257296911,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.284.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.667.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "epistemic": 0.4253259090289433,
+    "base_model": 0.4253259090289433,
+    "ood": 1.0,
+    "local_global_overlap": 0.6666666666666666,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5688649141311796
+   }
+  },
+  "BS_Dominant_Omega": {
+   "score": 0.5243838975444721,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.330.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.333.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "epistemic": 0.3875197723210492,
+    "base_model": 0.3875197723210492,
+    "ood": 1.0,
+    "local_global_overlap": 0.3333333333333333,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5319734845901164
+   }
+  },
+  "EA": {
+   "score": 0.5038453362625036,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.213.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.000.",
+    "Literature support factor = 0.333 from 2 retrieved chunks.",
+    "Global XAI shows side asymmetry (dominant side fraction = 0.677)."
+   ],
+   "components": {
+    "epistemic": 0.49002667317593385,
+    "base_model": 0.49002667317593385,
+    "ood": 1.0,
+    "local_global_overlap": 0.0,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.6774088761292354
+   }
+  },
+  "IP": {
+   "score": 0.6648807615024263,
+   "band": "medium",
+   "rationale": [
+    "MC-dropout std/train-std ratio = 0.154.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.667.",
+    "Literature support factor = 0.333 from 2 retrieved chunks.",
+    "Global XAI shows side asymmetry (dominant side fraction = 0.798)."
+   ],
+   "components": {
+    "epistemic": 0.5515868774127992,
+    "base_model": 0.5515868774127992,
+    "ood": 1.0,
+    "local_global_overlap": 0.6666666666666666,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.7977381706435854
+   }
+  },
+  "S1_Character": {
+   "score": 0.6795401563247044,
+   "band": "medium",
+   "rationale": [
+    "Multiclass max probability = 0.880.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.000.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "probability": 0.8804596066474915,
+    "base_model": 0.8804596066474915,
+    "ood": 1.0,
+    "local_global_overlap": 0.0,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5721928424568647
+   }
+  },
+  "BS_Character": {
+   "score": 0.7178103437026342,
+   "band": "medium",
+   "rationale": [
+    "Multiclass max probability = 0.966.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.000.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "probability": 0.9655044674873352,
+    "base_model": 0.9655044674873352,
+    "ood": 1.0,
+    "local_global_overlap": 0.0,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5310771985847476
+   }
+  },
+  "AB+AB_AA+BB": {
+   "score": 0.32266433437665304,
+   "band": "low",
+   "rationale": [
+    "Binary probability margin from 0.5 = 0.087.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.000.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "probability": 0.08740222454071045,
+    "base_model": 0.08740222454071045,
+    "ood": 1.0,
+    "local_global_overlap": 0.0,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5141583124781528
+   }
+  },
+  "AB+AB+A_AB+AA+B": {
+   "score": 0.7784659919639428,
+   "band": "high",
+   "rationale": [
+    "Binary probability margin from 0.5 = 0.878.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.500.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "probability": 0.8780725747346878,
+    "base_model": 0.8780725747346878,
+    "ood": 1.0,
+    "local_global_overlap": 0.5,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5316147145459877
+   }
+  },
+  "AB+AB+B_AB+BB+A": {
+   "score": 0.6855660339196523,
+   "band": "medium",
+   "rationale": [
+    "Binary probability margin from 0.5 = 0.894.",
+    "Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "Local/global feature overlap = 0.000.",
+    "Literature support factor = 0.333 from 2 retrieved chunks."
+   ],
+   "components": {
+    "probability": 0.8938504457473755,
+    "base_model": 0.8938504457473755,
+    "ood": 1.0,
+    "local_global_overlap": 0.0,
+    "literature": 0.3333333333333333,
+    "side_dominance": 0.5466262243320926
+   }
+  }
+ },
+ "structured_report": {
+  "executive_summary": [
+   "The report points to a linked optical and redox profile rather than to isolated target-by-target behavior.",
+   "Recurring drivers include A::MolWt, A::IP(QM,vac), A::HOMO(QM,dcm), and side A is more influential across targets.",
+   "Low-confidence outputs remain and should be treated cautiously, especially S1_Oscillator_Strength, AB+AB_AA+BB."
+  ],
+  "global_interpretation": "For this donor-acceptor pair, the model predicts a coherent set of optical and electronic outputs. The main estimated values are S1_Excitation_Energy 2.978, BS_Excitation_Energy 3.123, EA 1.797, IP 4.281, S1_Oscillator_Strength 0.164, BS_Oscillator_Strength 0.397, S1_Dominant_Omega 0.852, BS_Dominant_Omega 0.795. The main categorical outcomes are S1_Character class 1 (p=0.880); BS_Character class 1 (p=0.966); AB+AB_AA+BB label 1 (p=0.544); AB+AB+A_AB+AA+B label 0 (p=0.061); AB+AB+B_AB+BB+A label 1 (p=0.947). Taken together, this reads less like a random collection of targets and more like a connected excited-state and redox profile for the pair.\n\nFrom a chemist's perspective, the excited-state picture is fairly consistent. Specifically, S1 and BS excitation energies are relatively close (2.978 vs 3.123), suggesting limited energetic separation between the two modeled excited-state regimes; the oscillator strengths remain modest but non-negligible (0.164 and 0.397), which suggests weak-to-moderate transition intensity; the dominant omega metrics (0.852 and 0.795) place the excited-state character in an intermediate rather than extreme regime. The character classifiers should therefore be read as qualitative state labels that complement the scalar outputs rather than replace them.\n\nThe explanation pattern is dominated by a compact family of chemically interpretable descriptors. Across targets, the model repeatedly returns to MolWt, ionization potential, electron-donating orbital energy (HOMO), transition intensity or oscillator strength as global drivers. At the local level, the current case is most strongly influenced by MolWt, ionization potential, conformational flexibility, frontier-orbital alignment and HOMO-LUMO gap behavior. The predicted EA (1.797) and IP (4.281) reinforce that frontier-orbital placement and redox balance are central to how the model is interpreting this pair.\n\nAcross the target set, side A carries more of the explanatory weight than side B. Confidence is mixed: 1 target(s) are high confidence, 10 are medium confidence, and 2 are low confidence. Literature retrieval was incomplete or could not be validated into a chemistry-focused synthesis, so the report should be read mainly as a model-plus-XAI interpretation rather than as a literature-backed mechanistic claim. For a chemist, the safest use case is prioritization: the report is most useful for screening pairs, framing hypotheses, and identifying which properties deserve higher-level calculation or experiment.",
+  "per_target_discussion": [
+   {
+    "target": "S1_Excitation_Energy",
+    "headline": "S1_Excitation_Energy: 2.978 with medium confidence.",
+    "scientific_interpretation": "For S1_Excitation_Energy, the model estimates 2.978. Confidence is medium (score 0.647). The strongest local drivers point to ionization potential, ionization potential, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, ionization potential.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.190 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "S1_Oscillator_Strength",
+    "headline": "S1_Oscillator_Strength: 0.164 with low confidence.",
+    "scientific_interpretation": "For S1_Oscillator_Strength, the model estimates 0.164. Confidence is low (score 0.476). The strongest local drivers point to MolWt, frontier-orbital alignment and HOMO-LUMO gap behavior, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, transition intensity or oscillator strength.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.491 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "Confidence is low, so this target should be prioritized for manual review or higher-fidelity validation.",
+    "evidence": []
+   },
+   {
+    "target": "S1_Dominant_Omega",
+    "headline": "S1_Dominant_Omega: 0.852 with medium confidence.",
+    "scientific_interpretation": "For S1_Dominant_Omega, the model estimates 0.852. Confidence is medium (score 0.583). The strongest local drivers point to MolWt, frontier-orbital alignment and HOMO-LUMO gap behavior, NBonds. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, electron-donating orbital energy (HOMO).",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.186 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "BS_Excitation_Energy",
+    "headline": "BS_Excitation_Energy: 3.123 with medium confidence.",
+    "scientific_interpretation": "For BS_Excitation_Energy, the model estimates 3.123. Confidence is medium (score 0.637). The strongest local drivers point to MolWt, ionization potential, transition intensity or oscillator strength. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, ionization potential.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.214 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "BS_Oscillator_Strength",
+    "headline": "BS_Oscillator_Strength: 0.397 with medium confidence.",
+    "scientific_interpretation": "For BS_Oscillator_Strength, the model estimates 0.397. Confidence is medium (score 0.608). The strongest local drivers point to MolWt, transition intensity or oscillator strength, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, transition intensity or oscillator strength.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.284 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "BS_Dominant_Omega",
+    "headline": "BS_Dominant_Omega: 0.795 with medium confidence.",
+    "scientific_interpretation": "For BS_Dominant_Omega, the model estimates 0.795. Confidence is medium (score 0.524). The strongest local drivers point to MolWt, frontier-orbital alignment and HOMO-LUMO gap behavior, NBonds. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, electron-donating orbital energy (HOMO).",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.330 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "EA",
+    "headline": "EA: 1.797 with medium confidence.",
+    "scientific_interpretation": "For EA, the model estimates 1.797. Confidence is medium (score 0.504). The strongest local drivers point to transition intensity or oscillator strength, ionization potential, conformational flexibility. Across the broader case, the same target is repeatedly associated with MolWt, MolWt, electron-accepting orbital energy (LUMO).",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side B, especially through MolWt, MolWt.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.213 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "IP",
+    "headline": "IP: 4.281 with medium confidence.",
+    "scientific_interpretation": "For IP, the model estimates 4.281. Confidence is medium (score 0.665). The strongest local drivers point to ionization potential, transition intensity or oscillator strength, ionization potential. Across the broader case, the same target is repeatedly associated with ionization potential, MolWt, ionization potential.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through ionization potential, MolWt.",
+    "confidence_reason": "Confidence is moderated mainly by MC-dropout std/train-std ratio = 0.154 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "S1_Character",
+    "headline": "S1_Character: class 1 (p=0.880) with medium confidence.",
+    "scientific_interpretation": "For S1_Character, the model assigns class 1 (p=0.880). Confidence is medium (score 0.680). The strongest local drivers point to frontier-orbital alignment and HOMO-LUMO gap behavior, conformational flexibility, ionization potential. Across the broader case, the same target is repeatedly associated with MolWt, electron-donating orbital energy (HOMO), transition intensity or oscillator strength.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, electron-donating orbital energy (HOMO).",
+    "confidence_reason": "Confidence is moderated mainly by Multiclass max probability = 0.880 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "BS_Character",
+    "headline": "BS_Character: class 1 (p=0.966) with medium confidence.",
+    "scientific_interpretation": "For BS_Character, the model assigns class 1 (p=0.966). Confidence is medium (score 0.718). The strongest local drivers point to frontier-orbital alignment and HOMO-LUMO gap behavior, conformational flexibility, electron-accepting orbital energy (LUMO). Across the broader case, the same target is repeatedly associated with MolWt, electron-donating orbital energy (HOMO), transition intensity or oscillator strength.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, electron-donating orbital energy (HOMO).",
+    "confidence_reason": "Confidence is moderated mainly by Multiclass max probability = 0.966 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "AB+AB_AA+BB",
+    "headline": "AB+AB_AA+BB: label 1 (p=0.544) with low confidence.",
+    "scientific_interpretation": "For AB+AB_AA+BB, the model predicts label 1 (p=0.544). Confidence is low (score 0.323). The strongest local drivers point to conformational flexibility, NBonds, ionization potential. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, MolWt.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side B, especially through MolWt, ionization potential.",
+    "confidence_reason": "Confidence is moderated mainly by Binary probability margin from 0.5 = 0.087 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "Confidence is low, so this target should be prioritized for manual review or higher-fidelity validation.",
+    "evidence": []
+   },
+   {
+    "target": "AB+AB+A_AB+AA+B",
+    "headline": "AB+AB+A_AB+AA+B: label 0 (p=0.061) with high confidence.",
+    "scientific_interpretation": "For AB+AB+A_AB+AA+B, the model predicts label 0 (p=0.061). Confidence is high (score 0.778). The strongest local drivers point to frontier-orbital alignment and HOMO-LUMO gap behavior, MolWt, MolWt. Across the broader case, the same target is repeatedly associated with MolWt, ionization potential, electron-donating orbital energy (HOMO).",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side A, especially through MolWt, ionization potential.",
+    "confidence_reason": "Confidence is moderated mainly by Binary probability margin from 0.5 = 0.878 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   },
+   {
+    "target": "AB+AB+B_AB+BB+A",
+    "headline": "AB+AB+B_AB+BB+A: label 1 (p=0.947) with medium confidence.",
+    "scientific_interpretation": "For AB+AB+B_AB+BB+A, the model predicts label 1 (p=0.947). Confidence is medium (score 0.686). The strongest local drivers point to conformational flexibility, NBonds, frontier-orbital alignment and HOMO-LUMO gap behavior. Across the broader case, the same target is repeatedly associated with MolWt, MolWt, ionization potential.",
+    "xai_takeaway": "Taken together, the local and global patterns suggest stronger responsibility from side B, especially through MolWt, MolWt.",
+    "confidence_reason": "Confidence is moderated mainly by Binary probability margin from 0.5 = 0.894 and Latent OOD factor = 1.000 from nearest-neighbor support.",
+    "literature_alignment": "Literature hits were retrieved, but no validated chemistry-focused literature synthesis was available.",
+    "caveat": "No validated literature synthesis was available, so the interpretation is grounded mainly in model, XAI, and confidence evidence.",
+    "evidence": []
+   }
+  ],
+  "multimodal_diagnostics": [],
+  "recommended_actions": [
+   "Prioritize manual review or higher-fidelity validation for low-confidence targets: S1_Oscillator_Strength, AB+AB_AA+BB.",
+   "Use the local and global XAI patterns to guide chemical interpretation, but avoid treating them as standalone mechanistic proof.",
+   "Treat the literature retrieval as contextual support only until a validated chemistry-focused literature synthesis is available."
+  ],
+  "limitations": [
+   "Validated literature support was unavailable or could not be structured reliably for this case.",
+   "The report remains case-specific and should be interpreted together with chemical domain knowledge and verification experiments."
+  ]
+ },
+ "literature_summary": null,
+ "literature_hits": [
+  {
+   "chunk_id": "computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf::c7",
+   "source": "computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf",
+   "text": "[article text not redistributed, see corpus/chunks.csv]",
+   "lexical_score": 0.016129032258064516,
+   "dense_score": 0.01639344262295082,
+   "fused_score": 0.03252247488101534,
+   "rank": 1
+  },
+  {
+   "chunk_id": "computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf::c11",
+   "source": "computational-design-of-donor\u2013acceptor-stacked-polycyclic-aromatic-hydrocarbons-as-photocatalytic-sites-in-carbon-dots-2025.pdf",
+   "text": "[article text not redistributed, see corpus/chunks.csv]",
+   "lexical_score": 0.015151515151515152,
+   "dense_score": 0.015873015873015872,
+   "fused_score": 0.031024531024531024,
+   "rank": 2
+  }
+ ],
+ "local_xai": {
+  "tabular_ig": {
+   "S1_Excitation_Energy": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::IP(QM,vac)",
+      "side": "A",
+      "base_feature": "IP(QM,vac)",
+      "family": "Orbital / energetics (vacuum)",
+      "attribution": -0.35785210132598877,
+      "abs_attribution": 0.35785210132598877,
+      "raw_value": 5.874199867248535
+     },
+     {
+      "feature": "A::IP(QM,dcm)",
+      "side": "A",
+      "base_feature": "IP(QM,dcm)",
+      "family": "Orbital / energetics (solvent)",
+      "attribution": -0.22419781982898712,
+      "abs_attribution": 0.22419781982898712,
+      "raw_value": 4.465199947357178
+     },
+     {
+      "feature": "B::BS_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "BS_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -0.21272438764572144,
+      "abs_attribution": 0.21272438764572144,
+      "raw_value": -5.960464477539063e-08
+     }
+    ]
+   },
+   "S1_Oscillator_Strength": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::MolWt",
+      "side": "A",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": 1.0528062582015991,
+      "abs_attribution": 1.0528062582015991,
+      "raw_value": 282.34600830078125
+     },
+     {
+      "feature": "B::S1_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "S1_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.7387412786483765,
+      "abs_attribution": 0.7387412786483765,
+      "raw_value": 0.0
+     },
+     {
+      "feature": "B::BS_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "BS_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -0.4015340805053711,
+      "abs_attribution": 0.4015340805053711,
+      "raw_value": -5.960464477539063e-08
+     }
+    ]
+   },
+   "S1_Dominant_Omega": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::MolWt",
+      "side": "A",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": 0.3882791996002197,
+      "abs_attribution": 0.3882791996002197,
+      "raw_value": 282.34600830078125
+     },
+     {
+      "feature": "B::S1_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "S1_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.29258298873901367,
+      "abs_attribution": 0.29258298873901367,
+      "raw_value": 0.0
+     },
+     {
+      "feature": "B::NBonds",
+      "side": "B",
+      "base_feature": "NBonds",
+      "family": "Counts / topology",
+      "attribution": -0.23958143591880798,
+      "abs_attribution": 0.23958143591880798,
+      "raw_value": 51.0
+     }
+    ]
+   },
+   "BS_Excitation_Energy": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::MolWt",
+      "side": "A",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": -0.2821788191795349,
+      "abs_attribution": 0.2821788191795349,
+      "raw_value": 282.34600830078125
+     },
+     {
+      "feature": "A::IP(QM,vac)",
+      "side": "A",
+      "base_feature": "IP(QM,vac)",
+      "family": "Orbital / energetics (vacuum)",
+      "attribution": -0.19192855060100555,
+      "abs_attribution": 0.19192855060100555,
+      "raw_value": 5.874199867248535
+     },
+     {
+      "feature": "A::S1_Oscillator_Strength(QM,vac)",
+      "side": "A",
+      "base_feature": "S1_Oscillator_Strength(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -0.11338603496551514,
+      "abs_attribution": 0.11338603496551514,
+      "raw_value": 0.8148800134658813
+     }
+    ]
+   },
+   "BS_Oscillator_Strength": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::MolWt",
+      "side": "A",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": 0.2288583666086197,
+      "abs_attribution": 0.2288583666086197,
+      "raw_value": 282.34600830078125
+     },
+     {
+      "feature": "A::S1_Oscillator_Strength(QM,vac)",
+      "side": "A",
+      "base_feature": "S1_Oscillator_Strength(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.20263735949993134,
+      "abs_attribution": 0.20263735949993134,
+      "raw_value": 0.8148800134658813
+     },
+     {
+      "feature": "B::S1_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "S1_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.16003692150115967,
+      "abs_attribution": 0.16003692150115967,
+      "raw_value": 0.0
+     }
+    ]
+   },
+   "BS_Dominant_Omega": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::MolWt",
+      "side": "A",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": 0.43268507719039917,
+      "abs_attribution": 0.43268507719039917,
+      "raw_value": 282.34600830078125
+     },
+     {
+      "feature": "B::S1_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "S1_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.3236690163612366,
+      "abs_attribution": 0.3236690163612366,
+      "raw_value": 0.0
+     },
+     {
+      "feature": "B::NBonds",
+      "side": "B",
+      "base_feature": "NBonds",
+      "family": "Counts / topology",
+      "attribution": -0.1758834719657898,
+      "abs_attribution": 0.1758834719657898,
+      "raw_value": 51.0
+     }
+    ]
+   },
+   "EA": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::S1_Oscillator_Strength(QM,vac)",
+      "side": "A",
+      "base_feature": "S1_Oscillator_Strength(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -0.20522497594356537,
+      "abs_attribution": 0.20522497594356537,
+      "raw_value": 0.8148800134658813
+     },
+     {
+      "feature": "A::IP(QM,vac)",
+      "side": "A",
+      "base_feature": "IP(QM,vac)",
+      "family": "Orbital / energetics (vacuum)",
+      "attribution": -0.20450180768966675,
+      "abs_attribution": 0.20450180768966675,
+      "raw_value": 5.874199867248535
+     },
+     {
+      "feature": "B::NumRotBonds",
+      "side": "B",
+      "base_feature": "NumRotBonds",
+      "family": "Counts / topology",
+      "attribution": -0.13965271413326263,
+      "abs_attribution": 0.13965271413326263,
+      "raw_value": 9.0
+     }
+    ]
+   },
+   "IP": {
+    "target_kind": "reg",
+    "top_features": [
+     {
+      "feature": "A::IP(QM,vac)",
+      "side": "A",
+      "base_feature": "IP(QM,vac)",
+      "family": "Orbital / energetics (vacuum)",
+      "attribution": -0.5034783482551575,
+      "abs_attribution": 0.5034783482551575,
+      "raw_value": 5.874199867248535
+     },
+     {
+      "feature": "A::S1_Oscillator_Strength(QM,vac)",
+      "side": "A",
+      "base_feature": "S1_Oscillator_Strength(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -0.36366596817970276,
+      "abs_attribution": 0.36366596817970276,
+      "raw_value": 0.8148800134658813
+     },
+     {
+      "feature": "A::IP(QM,dcm)",
+      "side": "A",
+      "base_feature": "IP(QM,dcm)",
+      "family": "Orbital / energetics (solvent)",
+      "attribution": -0.26799798011779785,
+      "abs_attribution": 0.26799798011779785,
+      "raw_value": 4.465199947357178
+     }
+    ]
+   },
+   "S1_Character": {
+    "target_kind": "multi_pred",
+    "top_features": [
+     {
+      "feature": "B::BS_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "BS_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -0.2165117710828781,
+      "abs_attribution": 0.2165117710828781,
+      "raw_value": -5.960464477539063e-08
+     },
+     {
+      "feature": "B::NumRotBonds",
+      "side": "B",
+      "base_feature": "NumRotBonds",
+      "family": "Counts / topology",
+      "attribution": 0.1345793604850769,
+      "abs_attribution": 0.1345793604850769,
+      "raw_value": 9.0
+     },
+     {
+      "feature": "A::IP(QM,dcm)",
+      "side": "A",
+      "base_feature": "IP(QM,dcm)",
+      "family": "Orbital / energetics (solvent)",
+      "attribution": -0.1022268608212471,
+      "abs_attribution": 0.1022268608212471,
+      "raw_value": 4.465199947357178
+     }
+    ]
+   },
+   "BS_Character": {
+    "target_kind": "multi_pred",
+    "top_features": [
+     {
+      "feature": "B::BS_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "BS_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.019235074520111084,
+      "abs_attribution": 0.019235074520111084,
+      "raw_value": -5.960464477539063e-08
+     },
+     {
+      "feature": "B::NumRotBonds",
+      "side": "B",
+      "base_feature": "NumRotBonds",
+      "family": "Counts / topology",
+      "attribution": -0.013236737810075283,
+      "abs_attribution": 0.013236737810075283,
+      "raw_value": 9.0
+     },
+     {
+      "feature": "B::LUMO(QM,dcm)",
+      "side": "B",
+      "base_feature": "LUMO(QM,dcm)",
+      "family": "Orbital / energetics (solvent)",
+      "attribution": -0.008552001789212227,
+      "abs_attribution": 0.008552001789212227,
+      "raw_value": -0.34039998054504395
+     }
+    ]
+   },
+   "AB+AB_AA+BB": {
+    "target_kind": "bin",
+    "top_features": [
+     {
+      "feature": "B::NumRotBonds",
+      "side": "B",
+      "base_feature": "NumRotBonds",
+      "family": "Counts / topology",
+      "attribution": -0.9312545657157898,
+      "abs_attribution": 0.9312545657157898,
+      "raw_value": 9.0
+     },
+     {
+      "feature": "B::NBonds",
+      "side": "B",
+      "base_feature": "NBonds",
+      "family": "Counts / topology",
+      "attribution": -0.9222117066383362,
+      "abs_attribution": 0.9222117066383362,
+      "raw_value": 51.0
+     },
+     {
+      "feature": "B::IP(QM,dcm)",
+      "side": "B",
+      "base_feature": "IP(QM,dcm)",
+      "family": "Orbital / energetics (solvent)",
+      "attribution": -0.8079891204833984,
+      "abs_attribution": 0.8079891204833984,
+      "raw_value": 4.968200206756592
+     }
+    ]
+   },
+   "AB+AB+A_AB+AA+B": {
+    "target_kind": "bin",
+    "top_features": [
+     {
+      "feature": "B::S1_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "S1_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": 0.5464245676994324,
+      "abs_attribution": 0.5464245676994324,
+      "raw_value": 0.0
+     },
+     {
+      "feature": "B::MolWt",
+      "side": "B",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": -0.49977758526802063,
+      "abs_attribution": 0.49977758526802063,
+      "raw_value": 333.4389953613281
+     },
+     {
+      "feature": "A::MolWt",
+      "side": "A",
+      "base_feature": "MolWt",
+      "family": "Counts / topology",
+      "attribution": 0.3778054714202881,
+      "abs_attribution": 0.3778054714202881,
+      "raw_value": 282.34600830078125
+     }
+    ]
+   },
+   "AB+AB+B_AB+BB+A": {
+    "target_kind": "bin",
+    "top_features": [
+     {
+      "feature": "B::NumRotBonds",
+      "side": "B",
+      "base_feature": "NumRotBonds",
+      "family": "Counts / topology",
+      "attribution": 2.353447198867798,
+      "abs_attribution": 2.353447198867798,
+      "raw_value": 9.0
+     },
+     {
+      "feature": "B::NBonds",
+      "side": "B",
+      "base_feature": "NBonds",
+      "family": "Counts / topology",
+      "attribution": 2.0692646503448486,
+      "abs_attribution": 2.0692646503448486,
+      "raw_value": 51.0
+     },
+     {
+      "feature": "B::BS_Is_HOMO-LUMO(QM,vac)",
+      "side": "B",
+      "base_feature": "BS_Is_HOMO-LUMO(QM,vac)",
+      "family": "Excited states (vacuum)",
+      "attribution": -1.9488329887390137,
+      "abs_attribution": 1.9488329887390137,
+      "raw_value": -5.960464477539063e-08
+     }
+    ]
+   }
+  },
+  "graph_saliency": {
+   "S1_Excitation_Energy": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 12,
+        "importance": 0.27208051085472107
+       },
+       {
+        "node_index": 3,
+        "importance": 0.2702594995498657
+       },
+       {
+        "node_index": 10,
+        "importance": 0.21292194724082947
+       },
+       {
+        "node_index": 20,
+        "importance": 0.21191473305225372
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 1.483657717704773
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.8982887864112854
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.48233431577682495
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.24741199612617493
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.23167744278907776
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 35,
+        "src": 15,
+        "dst": 31,
+        "importance": 0.009784354828298092
+       },
+       {
+        "edge_index": 27,
+        "src": 0,
+        "dst": 23,
+        "importance": 0.009767681360244751
+       },
+       {
+        "edge_index": 36,
+        "src": 15,
+        "dst": 32,
+        "importance": 0.008318180218338966
+       },
+       {
+        "edge_index": 26,
+        "src": 0,
+        "dst": 22,
+        "importance": 0.008307823911309242
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.04554296284914017
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.03260793536901474
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.01436063926666975
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 3,
+        "importance": 0.27830231189727783
+       },
+       {
+        "node_index": 5,
+        "importance": 0.27539968490600586
+       },
+       {
+        "node_index": 19,
+        "importance": 0.26370570063591003
+       },
+       {
+        "node_index": 9,
+        "importance": 0.2025662064552307
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 1.3408260345458984
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.7842150926589966
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.4273490309715271
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.3999301791191101
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.3789195716381073
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.0127419363707304
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.012283258140087128
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.008861549198627472
+       },
+       {
+        "edge_index": 5,
+        "src": 5,
+        "dst": 6,
+        "importance": 0.00802626647055149
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.07068812847137451
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.051276255398988724
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.02479354664683342
+       }
+      ]
+     }
+    }
+   },
+   "S1_Oscillator_Strength": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 1.4045963287353516
+       },
+       {
+        "node_index": 20,
+        "importance": 1.403796672821045
+       },
+       {
+        "node_index": 12,
+        "importance": 1.0951018333435059
+       },
+       {
+        "node_index": 3,
+        "importance": 1.0895490646362305
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 5.967548370361328
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 3.940751552581787
+       },
+       {
+        "family": "Atom other",
+        "importance": 2.271902084350586
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.9891529083251953
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.8601595163345337
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.023473817855119705
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.02346906065940857
+       },
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.020040959119796753
+       },
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.019985144957900047
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.1486879289150238
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.10149410367012024
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.044277943670749664
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 3,
+        "importance": 1.6129465103149414
+       },
+       {
+        "node_index": 5,
+        "importance": 1.6036763191223145
+       },
+       {
+        "node_index": 19,
+        "importance": 1.3475068807601929
+       },
+       {
+        "node_index": 4,
+        "importance": 1.15142023563385
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 7.556942939758301
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 3.8508663177490234
+       },
+       {
+        "family": "Atom other",
+        "importance": 2.575213670730591
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 2.36490535736084
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 2.030391216278076
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.08341166377067566
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.07984818518161774
+       },
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.07540055364370346
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.059816330671310425
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.4666081666946411
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.33671683073043823
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.16044354438781738
+       }
+      ]
+     }
+    }
+   },
+   "S1_Dominant_Omega": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 0.48476287722587585
+       },
+       {
+        "node_index": 20,
+        "importance": 0.48462870717048645
+       },
+       {
+        "node_index": 12,
+        "importance": 0.37027090787887573
+       },
+       {
+        "node_index": 3,
+        "importance": 0.36795225739479065
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 2.0157470703125
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 1.324535846710205
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.7255437970161438
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.3307165503501892
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.2772125005722046
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 35,
+        "src": 15,
+        "dst": 31,
+        "importance": 0.007792782038450241
+       },
+       {
+        "edge_index": 27,
+        "src": 0,
+        "dst": 23,
+        "importance": 0.007787974085658789
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.005797587335109711
+       },
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.005794449709355831
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.04938777536153793
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.032490089535713196
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.014632532373070717
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 5,
+        "importance": 0.4090293347835541
+       },
+       {
+        "node_index": 3,
+        "importance": 0.4035559296607971
+       },
+       {
+        "node_index": 9,
+        "importance": 0.31911778450012207
+       },
+       {
+        "node_index": 19,
+        "importance": 0.31840115785598755
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 1.9692370891571045
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 1.0195050239562988
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.6474238634109497
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.5830283164978027
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.5675331950187683
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.019092220813035965
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.01841716654598713
+       },
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.017453785985708237
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.015053263865411282
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.10740899294614792
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.0774000808596611
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.03668761998414993
+       }
+      ]
+     }
+    }
+   },
+   "BS_Excitation_Energy": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 20,
+        "importance": 0.12994657456874847
+       },
+       {
+        "node_index": 10,
+        "importance": 0.1290258914232254
+       },
+       {
+        "node_index": 21,
+        "importance": 0.08960353583097458
+       },
+       {
+        "node_index": 5,
+        "importance": 0.08954903483390808
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.777036190032959
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.4502147436141968
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.2822294235229492
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.12986892461776733
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.10165491700172424
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 35,
+        "src": 15,
+        "dst": 31,
+        "importance": 0.005789374466985464
+       },
+       {
+        "edge_index": 27,
+        "src": 0,
+        "dst": 23,
+        "importance": 0.005777423270046711
+       },
+       {
+        "edge_index": 36,
+        "src": 15,
+        "dst": 32,
+        "importance": 0.005746828392148018
+       },
+       {
+        "edge_index": 26,
+        "src": 0,
+        "dst": 22,
+        "importance": 0.005733555182814598
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.025743620470166206
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.017841987311840057
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.007731310557574034
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 19,
+        "importance": 0.4965621829032898
+       },
+       {
+        "node_index": 11,
+        "importance": 0.17386458814144135
+       },
+       {
+        "node_index": 22,
+        "importance": 0.1282341331243515
+       },
+       {
+        "node_index": 4,
+        "importance": 0.1281442940235138
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 1.1715601682662964
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.724250316619873
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.2891247570514679
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.2522052526473999
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.2424575537443161
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.015563689172267914
+       },
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.012099379673600197
+       },
+       {
+        "edge_index": 8,
+        "src": 8,
+        "dst": 9,
+        "importance": 0.01201358437538147
+       },
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.010199105367064476
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.08068179339170456
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.05147707834839821
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.024652455002069473
+       }
+      ]
+     }
+    }
+   },
+   "BS_Oscillator_Strength": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 0.841840386390686
+       },
+       {
+        "node_index": 20,
+        "importance": 0.8408843874931335
+       },
+       {
+        "node_index": 12,
+        "importance": 0.7497198581695557
+       },
+       {
+        "node_index": 3,
+        "importance": 0.7453807592391968
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 3.7635819911956787
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 2.4608590602874756
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.3351306915283203
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.6512404084205627
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.5620951056480408
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 35,
+        "src": 15,
+        "dst": 31,
+        "importance": 0.01878499798476696
+       },
+       {
+        "edge_index": 27,
+        "src": 0,
+        "dst": 23,
+        "importance": 0.018764078617095947
+       },
+       {
+        "edge_index": 36,
+        "src": 15,
+        "dst": 32,
+        "importance": 0.014415066689252853
+       },
+       {
+        "edge_index": 26,
+        "src": 0,
+        "dst": 22,
+        "importance": 0.014413820579648018
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.10472127795219421
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.07082224637269974
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.03169839829206467
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 5,
+        "importance": 0.9641278982162476
+       },
+       {
+        "node_index": 3,
+        "importance": 0.9632516503334045
+       },
+       {
+        "node_index": 9,
+        "importance": 0.6526051759719849
+       },
+       {
+        "node_index": 13,
+        "importance": 0.6386244893074036
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 4.325431823730469
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 2.3227062225341797
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.539750337600708
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 1.406245231628418
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 1.2173519134521484
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.040757741779088974
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.039229534566402435
+       },
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.032211557030677795
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.029100563377141953
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.2245885580778122
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.16149547696113586
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.07807943224906921
+       }
+      ]
+     }
+    }
+   },
+   "BS_Dominant_Omega": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 0.8406350612640381
+       },
+       {
+        "node_index": 20,
+        "importance": 0.8404831886291504
+       },
+       {
+        "node_index": 12,
+        "importance": 0.6316556930541992
+       },
+       {
+        "node_index": 3,
+        "importance": 0.6281280517578125
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 3.5365047454833984
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 2.3207783699035645
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.3312538862228394
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.577386736869812
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.49695950746536255
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.012341326102614403
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.012339220382273197
+       },
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.010947955772280693
+       },
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.010917983017861843
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.08223389089107513
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.05500590801239014
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.024372508749365807
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 19,
+        "importance": 0.8308678865432739
+       },
+       {
+        "node_index": 5,
+        "importance": 0.7395012378692627
+       },
+       {
+        "node_index": 3,
+        "importance": 0.7340139150619507
+       },
+       {
+        "node_index": 9,
+        "importance": 0.582159161567688
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 3.771066427230835
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 2.0351505279541016
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 1.1930108070373535
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.0961592197418213
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 1.0246241092681885
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.04197563976049423
+       },
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.04044821113348007
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.040249425917863846
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.03232111781835556
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.23979437351226807
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.17129090428352356
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.08021430671215057
+       }
+      ]
+     }
+    }
+   },
+   "EA": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 20,
+        "importance": 0.07828766107559204
+       },
+       {
+        "node_index": 10,
+        "importance": 0.07827936112880707
+       },
+       {
+        "node_index": 17,
+        "importance": 0.03511704504489899
+       },
+       {
+        "node_index": 7,
+        "importance": 0.0351143479347229
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.2750183343887329
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.15757311880588531
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.10889427363872528
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.04409961402416229
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.03842964395880699
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.0018221200443804264
+       },
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.0018220325000584126
+       },
+       {
+        "edge_index": 36,
+        "src": 15,
+        "dst": 32,
+        "importance": 0.0013342375168576837
+       },
+       {
+        "edge_index": 26,
+        "src": 0,
+        "dst": 22,
+        "importance": 0.0013295013923197985
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.009461776353418827
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.006510130595415831
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.002839422784745693
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 19,
+        "importance": 0.18687492609024048
+       },
+       {
+        "node_index": 13,
+        "importance": 0.06698959320783615
+       },
+       {
+        "node_index": 9,
+        "importance": 0.06644561141729355
+       },
+       {
+        "node_index": 11,
+        "importance": 0.06238396465778351
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.4967716932296753
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.3000530004501343
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.12573540210723877
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.11728975921869278
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.11159458756446838
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.0062769558280706406
+       },
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.0046516526490449905
+       },
+       {
+        "edge_index": 8,
+        "src": 8,
+        "dst": 9,
+        "importance": 0.0046376013197004795
+       },
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.004264011979103088
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.032196253538131714
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.02022240310907364
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.009466340765357018
+       }
+      ]
+     }
+    }
+   },
+   "IP": {
+    "target_kind": "reg",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 0,
+        "importance": 0.036540307104587555
+       },
+       {
+        "node_index": 15,
+        "importance": 0.036396801471710205
+       },
+       {
+        "node_index": 20,
+        "importance": 0.03538888320326805
+       },
+       {
+        "node_index": 10,
+        "importance": 0.03505553677678108
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.2733008861541748
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.20676274597644806
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.08339998126029968
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.04718727618455887
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.04564677178859711
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.0009529736707918346
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.000951872207224369
+       },
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.0007633619825355709
+       },
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.0007622262346558273
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.004323587287217379
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.004227492958307266
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.001584839541465044
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 4,
+        "importance": 0.0207318514585495
+       },
+       {
+        "node_index": 19,
+        "importance": 0.02062823623418808
+       },
+       {
+        "node_index": 22,
+        "importance": 0.013733208179473877
+       },
+       {
+        "node_index": 1,
+        "importance": 0.01358289085328579
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.11014554649591446
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.07719989866018295
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.03683566674590111
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.029459502547979355
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.025368180125951767
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.0014554504305124283
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.0013638287782669067
+       },
+       {
+        "edge_index": 8,
+        "src": 8,
+        "dst": 9,
+        "importance": 0.0013338455464690924
+       },
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.0013334037503227592
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.010554073378443718
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.007309619337320328
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.0034286463633179665
+       }
+      ]
+     }
+    }
+   },
+   "S1_Character": {
+    "target_kind": "multi_pred",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 0.6412408351898193
+       },
+       {
+        "node_index": 20,
+        "importance": 0.6405717134475708
+       },
+       {
+        "node_index": 12,
+        "importance": 0.427987664937973
+       },
+       {
+        "node_index": 3,
+        "importance": 0.42559313774108887
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 2.5926172733306885
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 1.7239078283309937
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.0180025100708008
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.41328850388526917
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.3755229711532593
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.011962435208261013
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.011956494301557541
+       },
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.010884233750402927
+       },
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.010858719237148762
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.06521554291248322
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.0452689602971077
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.019198425114154816
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 3,
+        "importance": 0.7702391147613525
+       },
+       {
+        "node_index": 5,
+        "importance": 0.7620029449462891
+       },
+       {
+        "node_index": 19,
+        "importance": 0.6558936834335327
+       },
+       {
+        "node_index": 4,
+        "importance": 0.5572363138198853
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 3.579261064529419
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 1.8378931283950806
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.2652875185012817
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 1.1075632572174072
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.9449130892753601
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.04082106426358223
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.03903521969914436
+       },
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.03768884390592575
+       },
+       {
+        "edge_index": 8,
+        "src": 8,
+        "dst": 9,
+        "importance": 0.028396092355251312
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.22701874375343323
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.1635335385799408
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.07837507128715515
+       }
+      ]
+     }
+    }
+   },
+   "BS_Character": {
+    "target_kind": "multi_pred",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 20,
+        "importance": 0.07321193814277649
+       },
+       {
+        "node_index": 10,
+        "importance": 0.07312912493944168
+       },
+       {
+        "node_index": 12,
+        "importance": 0.04497159272432327
+       },
+       {
+        "node_index": 3,
+        "importance": 0.04474903270602226
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.2850804328918457
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.18999631702899933
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.10873212665319443
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.04370444640517235
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.03698531910777092
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.0008169878274202347
+       },
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.0008156248950399458
+       },
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.0007256687385961413
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.0007252711802721024
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.005275245290249586
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.003355668857693672
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.0015002561267465353
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 19,
+        "importance": 0.07902150601148605
+       },
+       {
+        "node_index": 5,
+        "importance": 0.05683891102671623
+       },
+       {
+        "node_index": 3,
+        "importance": 0.055215850472450256
+       },
+       {
+        "node_index": 9,
+        "importance": 0.053231921046972275
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 0.3284378945827484
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.1863325983285904
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.10297533869743347
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.08944245427846909
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.08193154633045197
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.003405400551855564
+       },
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.0031436090357601643
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.003027102444320917
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.002760685281828046
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.01942729763686657
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.013231459073722363
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.006123735569417477
+       }
+      ]
+     }
+    }
+   },
+   "AB+AB_AA+BB": {
+    "target_kind": "bin",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 0.5081145763397217
+       },
+       {
+        "node_index": 20,
+        "importance": 0.5076499581336975
+       },
+       {
+        "node_index": 16,
+        "importance": 0.1269420087337494
+       },
+       {
+        "node_index": 6,
+        "importance": 0.12678688764572144
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 1.3764276504516602
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 0.8163233995437622
+       },
+       {
+        "family": "Atom other",
+        "importance": 0.5220544934272766
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 0.19026555120944977
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 0.1882595419883728
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 15,
+        "src": 14,
+        "dst": 16,
+        "importance": 0.007809944450855255
+       },
+       {
+        "edge_index": 21,
+        "src": 6,
+        "dst": 1,
+        "importance": 0.007801664527505636
+       },
+       {
+        "edge_index": 13,
+        "src": 13,
+        "dst": 14,
+        "importance": 0.006399438716471195
+       },
+       {
+        "edge_index": 1,
+        "src": 1,
+        "dst": 2,
+        "importance": 0.006392183247953653
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.03745654597878456
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.024763092398643494
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.010521472431719303
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 5,
+        "importance": 0.8232669830322266
+       },
+       {
+        "node_index": 3,
+        "importance": 0.8190896511077881
+       },
+       {
+        "node_index": 17,
+        "importance": 0.6120395660400391
+       },
+       {
+        "node_index": 9,
+        "importance": 0.5795019865036011
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 4.020404815673828
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 2.287735939025879
+       },
+       {
+        "family": "Atom other",
+        "importance": 1.3836299180984497
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 1.2541396617889404
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 1.1117602586746216
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.023006245493888855
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.022507760673761368
+       },
+       {
+        "edge_index": 18,
+        "src": 11,
+        "dst": 19,
+        "importance": 0.01767701841890812
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.016553126275539398
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.13978412747383118
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.09688010811805725
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.049147818237543106
+       }
+      ]
+     }
+    }
+   },
+   "AB+AB+A_AB+AA+B": {
+    "target_kind": "bin",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 12,
+        "importance": 3.8011956214904785
+       },
+       {
+        "node_index": 3,
+        "importance": 3.7799530029296875
+       },
+       {
+        "node_index": 10,
+        "importance": 2.771221160888672
+       },
+       {
+        "node_index": 20,
+        "importance": 2.768573045730591
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 17.04638671875
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 11.23923110961914
+       },
+       {
+        "family": "Atom other",
+        "importance": 4.917476177215576
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 3.6079561710357666
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 3.158703565597534
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 35,
+        "src": 15,
+        "dst": 31,
+        "importance": 0.11845520883798599
+       },
+       {
+        "edge_index": 27,
+        "src": 0,
+        "dst": 23,
+        "importance": 0.11829711496829987
+       },
+       {
+        "edge_index": 36,
+        "src": 15,
+        "dst": 32,
+        "importance": 0.10004576295614243
+       },
+       {
+        "edge_index": 26,
+        "src": 0,
+        "dst": 22,
+        "importance": 0.09996291995048523
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.4927379786968231
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.3454502522945404
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.1536675989627838
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 5,
+        "importance": 3.24935245513916
+       },
+       {
+        "node_index": 3,
+        "importance": 3.230118989944458
+       },
+       {
+        "node_index": 19,
+        "importance": 2.904723882675171
+       },
+       {
+        "node_index": 9,
+        "importance": 1.9790983200073242
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 16.59322166442871
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 10.164186477661133
+       },
+       {
+        "family": "Atom other",
+        "importance": 5.766077041625977
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 4.5957746505737305
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 4.109796524047852
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.0748366042971611
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.07325827330350876
+       },
+       {
+        "edge_index": 29,
+        "src": 0,
+        "dst": 26,
+        "importance": 0.06211874634027481
+       },
+       {
+        "edge_index": 45,
+        "src": 23,
+        "dst": 42,
+        "importance": 0.05988384783267975
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.6000727415084839
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.398233562707901
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.19534075260162354
+       }
+      ]
+     }
+    }
+   },
+   "AB+AB+B_AB+BB+A": {
+    "target_kind": "bin",
+    "graphs": {
+     "A": {
+      "top_nodes": [
+       {
+        "node_index": 10,
+        "importance": 5.370648384094238
+       },
+       {
+        "node_index": 20,
+        "importance": 5.365597724914551
+       },
+       {
+        "node_index": 12,
+        "importance": 4.715000152587891
+       },
+       {
+        "node_index": 3,
+        "importance": 4.689157485961914
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 23.501220703125
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 15.3696870803833
+       },
+       {
+        "family": "Atom other",
+        "importance": 7.507871150970459
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 4.464017868041992
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 3.834918260574341
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 35,
+        "src": 15,
+        "dst": 31,
+        "importance": 0.14420045912265778
+       },
+       {
+        "edge_index": 27,
+        "src": 0,
+        "dst": 23,
+        "importance": 0.14407110214233398
+       },
+       {
+        "edge_index": 36,
+        "src": 15,
+        "dst": 32,
+        "importance": 0.11482147127389908
+       },
+       {
+        "edge_index": 26,
+        "src": 0,
+        "dst": 22,
+        "importance": 0.11481404304504395
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 0.6795076727867126
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.4471674859523773
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.20701384544372559
+       }
+      ]
+     },
+     "B": {
+      "top_nodes": [
+       {
+        "node_index": 5,
+        "importance": 7.131905555725098
+       },
+       {
+        "node_index": 3,
+        "importance": 7.099532127380371
+       },
+       {
+        "node_index": 19,
+        "importance": 5.691946983337402
+       },
+       {
+        "node_index": 17,
+        "importance": 4.786258220672607
+       }
+      ],
+      "node_family_importance": [
+       {
+        "family": "Atom MMFF / geometry",
+        "importance": 35.791324615478516
+       },
+       {
+        "family": "Atom identity / valence",
+        "importance": 21.073795318603516
+       },
+       {
+        "family": "Atom other",
+        "importance": 12.417179107666016
+       },
+       {
+        "family": "Atom QM (solvent)",
+        "importance": 10.505784034729004
+       },
+       {
+        "family": "Atom QM (vacuum)",
+        "importance": 9.363531112670898
+       }
+      ],
+      "top_edges": [
+       {
+        "edge_index": 3,
+        "src": 3,
+        "dst": 4,
+        "importance": 0.1815343201160431
+       },
+       {
+        "edge_index": 4,
+        "src": 4,
+        "dst": 5,
+        "importance": 0.17765219509601593
+       },
+       {
+        "edge_index": 24,
+        "src": 16,
+        "dst": 3,
+        "importance": 0.12646585702896118
+       },
+       {
+        "edge_index": 29,
+        "src": 0,
+        "dst": 26,
+        "importance": 0.1250627338886261
+       }
+      ],
+      "edge_family_importance": [
+       {
+        "family": "Bond topology",
+        "importance": 1.2347402572631836
+       },
+       {
+        "family": "Bond QM",
+        "importance": 0.8334035873413086
+       },
+       {
+        "family": "Bond MMFF",
+        "importance": 0.4239771366119385
+       }
+      ]
+     }
+    }
+   }
+  },
+  "branch_reliance": {
+   "S1_Excitation_Energy": {
+    "target_kind": "reg",
+    "full_score": -0.02309088408946991,
+    "delta_remove_graph": 0.009368088096380234,
+    "delta_remove_tabular": 0.8043134659528732,
+    "delta_mask_A_descriptors": 0.8783035725355148,
+    "delta_mask_B_descriptors": 0.6018253713846207
+   },
+   "S1_Oscillator_Strength": {
+    "target_kind": "reg",
+    "full_score": 0.46518927812576294,
+    "delta_remove_graph": 0.5456397235393524,
+    "delta_remove_tabular": 0.15193969011306763,
+    "delta_mask_A_descriptors": 0.37774336338043213,
+    "delta_mask_B_descriptors": 0.614818274974823
+   },
+   "S1_Dominant_Omega": {
+    "target_kind": "reg",
+    "full_score": 0.30575183033943176,
+    "delta_remove_graph": 0.2453901432454586,
+    "delta_remove_tabular": 0.7881561517715454,
+    "delta_mask_A_descriptors": 0.7731463313102722,
+    "delta_mask_B_descriptors": 0.3480694591999054
+   },
+   "BS_Excitation_Energy": {
+    "target_kind": "reg",
+    "full_score": -0.5647896528244019,
+    "delta_remove_graph": 0.5209735073149204,
+    "delta_remove_tabular": 0.6235734783113003,
+    "delta_mask_A_descriptors": 0.8784533739089966,
+    "delta_mask_B_descriptors": 0.1664246916770935
+   },
+   "BS_Oscillator_Strength": {
+    "target_kind": "reg",
+    "full_score": 0.3497566878795624,
+    "delta_remove_graph": 0.27532124519348145,
+    "delta_remove_tabular": 0.7507170736789703,
+    "delta_mask_A_descriptors": 0.567182719707489,
+    "delta_mask_B_descriptors": 0.056106388568878174
+   },
+   "BS_Dominant_Omega": {
+    "target_kind": "reg",
+    "full_score": 0.5511611700057983,
+    "delta_remove_graph": 0.5030397176742554,
+    "delta_remove_tabular": 0.2890698313713074,
+    "delta_mask_A_descriptors": 0.4572654068470001,
+    "delta_mask_B_descriptors": 0.1586841344833374
+   },
+   "EA": {
+    "target_kind": "reg",
+    "full_score": -1.343855381011963,
+    "delta_remove_graph": 1.2934221662580967,
+    "delta_remove_tabular": 1.4218229874968529,
+    "delta_mask_A_descriptors": 0.5135063529014587,
+    "delta_mask_B_descriptors": 0.7054607272148132
+   },
+   "IP": {
+    "target_kind": "reg",
+    "full_score": -1.2304761409759521,
+    "delta_remove_graph": 1.1611728519201279,
+    "delta_remove_tabular": 2.1667045950889587,
+    "delta_mask_A_descriptors": 1.1782086677849293,
+    "delta_mask_B_descriptors": 0.15004336833953857
+   },
+   "S1_Character": {
+    "target_kind": "multi_pred",
+    "full_score": -0.12731122970581055,
+    "delta_remove_graph": 1.0770560503005981,
+    "delta_remove_tabular": 0.12602658045943826,
+    "delta_mask_A_descriptors": 0.1234863658901304,
+    "delta_mask_B_descriptors": 0.086566012352705
+   },
+   "BS_Character": {
+    "target_kind": "multi_pred",
+    "full_score": -0.035104550421237946,
+    "delta_remove_graph": 1.2482155188918114,
+    "delta_remove_tabular": 0.031687186332419515,
+    "delta_mask_A_descriptors": 0.3923783525824547,
+    "delta_mask_B_descriptors": 0.0025816597044467926
+   },
+   "AB+AB_AA+BB": {
+    "target_kind": "bin",
+    "full_score": 0.17525158822536469,
+    "delta_remove_graph": 0.22484847903251648,
+    "delta_remove_tabular": 5.439128294587135,
+    "delta_mask_A_descriptors": 3.730778321623802,
+    "delta_mask_B_descriptors": 3.0409802347421646
+   },
+   "AB+AB+A_AB+AA+B": {
+    "target_kind": "bin",
+    "full_score": -2.7345752716064453,
+    "delta_remove_graph": 2.7660559825599194,
+    "delta_remove_tabular": 1.199373722076416,
+    "delta_mask_A_descriptors": 0.11848115921020508,
+    "delta_mask_B_descriptors": 0.9552268981933594
+   },
+   "AB+AB+B_AB+BB+A": {
+    "target_kind": "bin",
+    "full_score": 2.8815195560455322,
+    "delta_remove_graph": 2.807614788413048,
+    "delta_remove_tabular": 9.157583475112915,
+    "delta_mask_A_descriptors": 7.482992887496948,
+    "delta_mask_B_descriptors": 5.361865043640137
+   }
+  },
+  "neighbor_support": {
+   "nearest_examples": [
+    {
+     "rank": 1,
+     "pair_A_idx": 64,
+     "pair_B_idx": 40,
+     "distance": 0.8224650621414185
+    },
+    {
+     "rank": 2,
+     "pair_A_idx": 64,
+     "pair_B_idx": 35,
+     "distance": 1.0374393463134766
+    },
+    {
+     "rank": 3,
+     "pair_A_idx": 64,
+     "pair_B_idx": 61,
+     "distance": 1.3520148992538452
+    },
+    {
+     "rank": 4,
+     "pair_A_idx": 64,
+     "pair_B_idx": 41,
+     "distance": 1.410444736480713
+    },
+    {
+     "rank": 5,
+     "pair_A_idx": 66,
+     "pair_B_idx": 61,
+     "distance": 1.4471492767333984
+    }
+   ],
+   "distance_summary": {
+    "nearest_distance": 0.8224650621414185,
+    "median_distance": 3.1222684383392334,
+    "q90_distance": 3.9714436531066895
+   },
+   "ood_score": 0.26341907442746854,
+   "method": "latent_knn_euclidean"
+  }
+ },
+ "global_context": {
+  "S1_Excitation_Energy": {
+   "top_global_features": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.14797036349773407,
+     "mean_signed_attr": -0.14227145910263062
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.1148315817117691,
+     "mean_signed_attr": 0.06231881305575371
+    },
+    {
+     "feature": "A::IP(QM,dcm)",
+     "base_feature": "IP(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.09535413980484009,
+     "mean_signed_attr": -0.08840364962816238
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.6212130943894711,
+    "B": 0.37878690561052886
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "S1_Excitation_Energy",
+     "mean_abs_prediction_delta": 0.6927043858161028
+    },
+    {
+     "audit_group": "tabular signal -> mean baseline",
+     "target_name": "S1_Excitation_Energy",
+     "mean_abs_prediction_delta": 0.6219817411355982
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "target_name": "S1_Excitation_Energy",
+     "bin_left": 5.766499996185303,
+     "bin_right": 6.183000087738037,
+     "bin_mid": 5.97475004196167,
+     "ale": -0.13071806096822722,
+     "count": 115,
+     "distance_to_local_value": 0.10055017471313477
+    },
+    {
+     "feature": "A::IP(QM,dcm)",
+     "base_feature": "IP(QM,dcm)",
+     "target_name": "S1_Excitation_Energy",
+     "bin_left": 4.380399942398071,
+     "bin_right": 4.828199863433838,
+     "bin_mid": 4.604299902915955,
+     "ale": -0.050292392455358326,
+     "count": 67,
+     "distance_to_local_value": 0.13909995555877686
+    }
+   ]
+  },
+  "S1_Oscillator_Strength": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.06286245584487915,
+     "mean_signed_attr": 0.028841393068432808
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.05761599913239479,
+     "mean_signed_attr": 0.018109535798430443
+    },
+    {
+     "feature": "A::S1_Oscillator_Strength(QM,vac)",
+     "base_feature": "S1_Oscillator_Strength(QM,vac)",
+     "family": "Excited states (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.04423931986093521,
+     "mean_signed_attr": 0.019587580114603043
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5403136330659856,
+    "B": 0.4596863669340144
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "S1_Oscillator_Strength",
+     "mean_abs_prediction_delta": 0.46174213008941295
+    },
+    {
+     "audit_group": "Atom MMFF / geometry (nodes)",
+     "target_name": "S1_Oscillator_Strength",
+     "mean_abs_prediction_delta": 0.45284289646249815
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "S1_Oscillator_Strength",
+     "bin_left": 282.34600830078125,
+     "bin_right": 294.3059997558594,
+     "bin_mid": 288.3260040283203,
+     "ale": -0.015210986774341212,
+     "count": 75,
+     "distance_to_local_value": 5.9799957275390625
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "S1_Oscillator_Strength",
+     "bin_left": 264.37200927734375,
+     "bin_right": 282.34600830078125,
+     "bin_mid": 273.3590087890625,
+     "ale": -0.01578608218945657,
+     "count": 77,
+     "distance_to_local_value": 8.98699951171875
+    }
+   ]
+  },
+  "S1_Dominant_Omega": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.11606938391923904,
+     "mean_signed_attr": -0.07162007689476013
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.10847702622413635,
+     "mean_signed_attr": 0.09463848918676376
+    },
+    {
+     "feature": "A::HOMO(QM,dcm)",
+     "base_feature": "HOMO(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.0704028457403183,
+     "mean_signed_attr": -0.0603298619389534
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5647889514981904,
+    "B": 0.4352110485018096
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "S1_Dominant_Omega",
+     "mean_abs_prediction_delta": 0.5654774500987436
+    },
+    {
+     "audit_group": "Atom MMFF / geometry (nodes)",
+     "target_name": "S1_Dominant_Omega",
+     "mean_abs_prediction_delta": 0.4966324060870886
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "S1_Dominant_Omega",
+     "bin_left": 282.34600830078125,
+     "bin_right": 294.3059997558594,
+     "bin_mid": 288.3260040283203,
+     "ale": 0.025516418401996116,
+     "count": 75,
+     "distance_to_local_value": 5.9799957275390625
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "S1_Dominant_Omega",
+     "bin_left": 264.37200927734375,
+     "bin_right": 282.34600830078125,
+     "bin_mid": 273.3590087890625,
+     "ale": 0.02705455780982953,
+     "count": 77,
+     "distance_to_local_value": 8.98699951171875
+    }
+   ]
+  },
+  "BS_Excitation_Energy": {
+   "top_global_features": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.109317347407341,
+     "mean_signed_attr": -0.09700634330511093
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.08411934226751328,
+     "mean_signed_attr": -0.010553224012255669
+    },
+    {
+     "feature": "A::IP(QM,dcm)",
+     "base_feature": "IP(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.07729028910398483,
+     "mean_signed_attr": -0.06385284662246704
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.6225986087309613,
+    "B": 0.37740139126903866
+   },
+   "audit_summary": [
+    {
+     "audit_group": "tabular signal -> mean baseline",
+     "target_name": "BS_Excitation_Energy",
+     "mean_abs_prediction_delta": 0.7065318401898963
+    },
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "BS_Excitation_Energy",
+     "mean_abs_prediction_delta": 0.5981693591444515
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "target_name": "BS_Excitation_Energy",
+     "bin_left": 5.766499996185303,
+     "bin_right": 6.183000087738037,
+     "bin_mid": 5.97475004196167,
+     "ale": -0.10075381769357146,
+     "count": 115,
+     "distance_to_local_value": 0.10055017471313477
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "target_name": "BS_Excitation_Energy",
+     "bin_left": 5.557600021362305,
+     "bin_right": 5.766499996185303,
+     "bin_mid": 5.662050008773804,
+     "ale": -0.10747312302745532,
+     "count": 83,
+     "distance_to_local_value": 0.21214985847473145
+    }
+   ]
+  },
+  "BS_Oscillator_Strength": {
+   "top_global_features": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.04517115280032158,
+     "mean_signed_attr": 0.031461577862501144
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.04086258262395859,
+     "mean_signed_attr": -0.006005055736750364
+    },
+    {
+     "feature": "A::S1_Oscillator_Strength(QM,vac)",
+     "base_feature": "S1_Oscillator_Strength(QM,vac)",
+     "family": "Excited states (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.03214211389422417,
+     "mean_signed_attr": 0.02522432431578636
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5688649141311796,
+    "B": 0.43113508586882043
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "BS_Oscillator_Strength",
+     "mean_abs_prediction_delta": 0.2657683869055448
+    },
+    {
+     "audit_group": "tabular signal -> mean baseline",
+     "target_name": "BS_Oscillator_Strength",
+     "mean_abs_prediction_delta": 0.2622401013986177
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "BS_Oscillator_Strength",
+     "bin_left": 282.34600830078125,
+     "bin_right": 294.3059997558594,
+     "bin_mid": 288.3260040283203,
+     "ale": 0.00497001252307488,
+     "count": 75,
+     "distance_to_local_value": 5.9799957275390625
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "BS_Oscillator_Strength",
+     "bin_left": 264.37200927734375,
+     "bin_right": 282.34600830078125,
+     "bin_mid": 273.3590087890625,
+     "ale": 0.005785330104172164,
+     "count": 77,
+     "distance_to_local_value": 8.98699951171875
+    }
+   ]
+  },
+  "BS_Dominant_Omega": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.09331110864877701,
+     "mean_signed_attr": -0.018077217042446136
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.08161681890487671,
+     "mean_signed_attr": 0.0699012354016304
+    },
+    {
+     "feature": "A::HOMO(QM,dcm)",
+     "base_feature": "HOMO(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.0674499124288559,
+     "mean_signed_attr": -0.05400276556611061
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5319734845901164,
+    "B": 0.4680265154098836
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "BS_Dominant_Omega",
+     "mean_abs_prediction_delta": 0.5153301922665674
+    },
+    {
+     "audit_group": "tabular signal -> mean baseline",
+     "target_name": "BS_Dominant_Omega",
+     "mean_abs_prediction_delta": 0.4765099680183548
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "BS_Dominant_Omega",
+     "bin_left": 282.34600830078125,
+     "bin_right": 294.3059997558594,
+     "bin_mid": 288.3260040283203,
+     "ale": 0.013410577208708821,
+     "count": 75,
+     "distance_to_local_value": 5.9799957275390625
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "target_name": "BS_Dominant_Omega",
+     "bin_left": 264.37200927734375,
+     "bin_right": 282.34600830078125,
+     "bin_mid": 273.3590087890625,
+     "ale": 0.014213010053745007,
+     "count": 77,
+     "distance_to_local_value": 8.98699951171875
+    }
+   ]
+  },
+  "EA": {
+   "top_global_features": [
+    {
+     "feature": "B::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "B",
+     "mean_abs_attr": 0.03875548020005226,
+     "mean_signed_attr": 0.02661583572626114
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.03346088528633118,
+     "mean_signed_attr": -0.013417370617389679
+    },
+    {
+     "feature": "B::LUMO(QM,vac)",
+     "base_feature": "LUMO(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "B",
+     "mean_abs_attr": 0.03187404200434685,
+     "mean_signed_attr": -0.019653981551527977
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.32259112387076455,
+    "B": 0.6774088761292354
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "EA",
+     "mean_abs_prediction_delta": 0.7189337628264443
+    },
+    {
+     "audit_group": "Atom MMFF / geometry (nodes)",
+     "target_name": "EA",
+     "mean_abs_prediction_delta": 0.6389045634426469
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "target_name": "EA",
+     "bin_left": 5.766499996185303,
+     "bin_right": 6.183000087738037,
+     "bin_mid": 5.97475004196167,
+     "ale": -0.014405008943234444,
+     "count": 115,
+     "distance_to_local_value": 0.10055017471313477
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "target_name": "EA",
+     "bin_left": 5.557600021362305,
+     "bin_right": 5.766499996185303,
+     "bin_mid": 5.662050008773804,
+     "ale": -0.015556752053341782,
+     "count": 83,
+     "distance_to_local_value": 0.21214985847473145
+    }
+   ]
+  },
+  "IP": {
+   "top_global_features": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.18173901736736298,
+     "mean_signed_attr": -0.17096887528896332
+    },
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.13141268491744995,
+     "mean_signed_attr": 0.06372514367103577
+    },
+    {
+     "feature": "A::IP(QM,dcm)",
+     "base_feature": "IP(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.1093006581068039,
+     "mean_signed_attr": -0.09680238366127014
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.7977381706435854,
+    "B": 0.20226182935641457
+   },
+   "audit_summary": [
+    {
+     "audit_group": "tabular signal -> mean baseline",
+     "target_name": "IP",
+     "mean_abs_prediction_delta": 0.8673946910546668
+    },
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "IP",
+     "mean_abs_prediction_delta": 0.7126354003129557
+    }
+   ],
+   "ale_support": [
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "target_name": "IP",
+     "bin_left": 5.766499996185303,
+     "bin_right": 6.183000087738037,
+     "bin_mid": 5.97475004196167,
+     "ale": -0.1389668854885708,
+     "count": 115,
+     "distance_to_local_value": 0.10055017471313477
+    },
+    {
+     "feature": "A::IP(QM,dcm)",
+     "base_feature": "IP(QM,dcm)",
+     "target_name": "IP",
+     "bin_left": 4.380399942398071,
+     "bin_right": 4.828199863433838,
+     "bin_mid": 4.604299902915955,
+     "ale": -0.061682151666643315,
+     "count": 67,
+     "distance_to_local_value": 0.13909995555877686
+    }
+   ]
+  },
+  "S1_Character": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.08186870068311691,
+     "mean_signed_attr": -0.00310371327213943
+    },
+    {
+     "feature": "A::HOMO(QM,dcm)",
+     "base_feature": "HOMO(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.0710911825299263,
+     "mean_signed_attr": -0.006422857753932476
+    },
+    {
+     "feature": "A::S1_Oscillator_Strength(QM,vac)",
+     "base_feature": "S1_Oscillator_Strength(QM,vac)",
+     "family": "Excited states (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.03471577912569046,
+     "mean_signed_attr": 0.009600990451872349
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5721928424568647,
+    "B": 0.4278071575431352
+   },
+   "audit_summary": [],
+   "ale_support": []
+  },
+  "BS_Character": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.10237564146518707,
+     "mean_signed_attr": -0.0035025491379201412
+    },
+    {
+     "feature": "A::HOMO(QM,dcm)",
+     "base_feature": "HOMO(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.06116649508476257,
+     "mean_signed_attr": -0.00775459548458457
+    },
+    {
+     "feature": "A::S1_Oscillator_Strength(QM,vac)",
+     "base_feature": "S1_Oscillator_Strength(QM,vac)",
+     "family": "Excited states (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.05190892890095711,
+     "mean_signed_attr": 0.016613949090242386
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5310771985847476,
+    "B": 0.46892280141525244
+   },
+   "audit_summary": [],
+   "ale_support": []
+  },
+  "AB+AB_AA+BB": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.356313019990921,
+     "mean_signed_attr": 0.1225794106721878
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.23752252757549286,
+     "mean_signed_attr": -0.011832226999104023
+    },
+    {
+     "feature": "B::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "B",
+     "mean_abs_attr": 0.22571083903312683,
+     "mean_signed_attr": 0.09212473779916763
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.4858416875218472,
+    "B": 0.5141583124781528
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "AB+AB_AA+BB",
+     "mean_abs_prediction_delta": 0.3374283083676028
+    },
+    {
+     "audit_group": "tabular signal -> mean baseline",
+     "target_name": "AB+AB_AA+BB",
+     "mean_abs_prediction_delta": 0.22516679308700158
+    }
+   ],
+   "ale_support": []
+  },
+  "AB+AB+A_AB+AA+B": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.5158070921897888,
+     "mean_signed_attr": -0.0978824645280838
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.41323521733283997,
+     "mean_signed_attr": 0.16526325047016144
+    },
+    {
+     "feature": "A::HOMO(QM,dcm)",
+     "base_feature": "HOMO(QM,dcm)",
+     "family": "Orbital / energetics (solvent)",
+     "side": "A",
+     "mean_abs_attr": 0.3434504568576813,
+     "mean_signed_attr": -0.20487076044082642
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.5316147145459877,
+    "B": 0.46838528545401226
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "AB+AB+A_AB+AA+B",
+     "mean_abs_prediction_delta": 0.45121553164145345
+    },
+    {
+     "audit_group": "Atom MMFF / geometry (nodes)",
+     "target_name": "AB+AB+A_AB+AA+B",
+     "mean_abs_prediction_delta": 0.1918485596981433
+    }
+   ],
+   "ale_support": []
+  },
+  "AB+AB+B_AB+BB+A": {
+   "top_global_features": [
+    {
+     "feature": "A::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "A",
+     "mean_abs_attr": 0.40534675121307373,
+     "mean_signed_attr": -0.1603248417377472
+    },
+    {
+     "feature": "B::MolWt",
+     "base_feature": "MolWt",
+     "family": "Counts / topology",
+     "side": "B",
+     "mean_abs_attr": 0.30432644486427307,
+     "mean_signed_attr": -0.11704699695110321
+    },
+    {
+     "feature": "A::IP(QM,vac)",
+     "base_feature": "IP(QM,vac)",
+     "family": "Orbital / energetics (vacuum)",
+     "side": "A",
+     "mean_abs_attr": 0.2834257483482361,
+     "mean_signed_attr": -0.15122871100902557
+    }
+   ],
+   "side_responsibility": {
+    "A": 0.4533737756679074,
+    "B": 0.5466262243320926
+   },
+   "audit_summary": [
+    {
+     "audit_group": "remove graph branch",
+     "target_name": "AB+AB+B_AB+BB+A",
+     "mean_abs_prediction_delta": 0.4149481327384552
+    },
+    {
+     "audit_group": "Atom MMFF / geometry (nodes)",
+     "target_name": "AB+AB+B_AB+BB+A",
+     "mean_abs_prediction_delta": 0.2429344970120605
+    }
+   ],
+   "ale_support": []
+  },
+  "metadata": {
+   "n_targets_reg": 8,
+   "n_targets_multiclass": 2,
+   "n_targets_binary": 3,
+   "n_pair_features": 80,
+   "n_atom_features": 15,
+   "n_bond_features": 9
+  },
+  "selected_ale_base_features": [
+   "MolWt",
+   "IP(QM,vac)",
+   "IP(QM,dcm)",
+   "BS_Excitation_energy(QM,dcm)"
+  ]
+ }
+}

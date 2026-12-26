@@ -1,7 +1,7 @@
 """Shared: load holdout parts, project confidence formula, project Pareto rule and compromise score (weights 0.35/0.35/0.20/0.10)."""
 from pathlib import Path
 import glob, json, numpy as np
-O = Path(__file__).parent; R = O.resolve().parents[1] / "results"
+O = Path(__file__).parent; R = O.resolve().parents[1] / "main_results"
 Z = dict(np.load(O / "det.npz", allow_pickle=False)); names = [str(n) for n in Z["names"]]; feats = [str(f) for f in Z["feats"]]; basef = np.array([f.split("::", 1)[1] for f in feats])
 val, test = Z["split"] == "val", Z["split"] == "test"; pairs = np.array([f"d{int(a)}_a{int(b)}" for a, b in Z["pair"]]); RN, MN, BN = names[:8], names[8:10], names[10:]
 fs = sorted(glob.glob(str(O / "mc_*.npz"))); MC = np.concatenate([np.load(f)["std"] for f in fs]) if fs else None      # seeds x pairs x 8
@@ -10,7 +10,7 @@ OSC = names.index("S1_Oscillator_Strength"); osc = Z["reg"][:, OSC]; PM = Z["pm"
 A = np.abs(Z["ig"]); L3 = np.argsort(-A, 2, kind="stable")[:, :, :3]                                                    # local top 3 per pair and target
 def gtop(mask): return np.argsort(-A[mask].mean(0), 1, kind="stable")[:, :3]
 _bg = json.load(open(R / "global_xai/global_xai_background.json"))["global_top_features_by_target"]
-GREF = np.array([[feats.index(r["feature"]) for r in _bg[t][:3]] for t in names])      # background used in the stored screen
+GREF = np.array([[feats.index(r["feature"]) for r in _bg[t][:3]] for t in names])      # background used in the screen: validation pairs only
 def overlap(G):
     return np.array([[len(set(basef[L3[i, t]]) & set(basef[G[t]])) / len(set(basef[L3[i, t]])) for t in range(len(names))] for i in range(len(pairs))])
 def base(std): return np.c_[.75 * np.exp(-(std / Z["tstd"]) / .5), Z["pm"].max(2), np.abs(Z["pb"] - .5) * 2]

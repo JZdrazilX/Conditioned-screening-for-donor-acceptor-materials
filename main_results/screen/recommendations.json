@@ -1,0 +1,42 @@
+[
+  {
+    "pair_key": "d3_a5",
+    "rank": 1,
+    "verdict": "recommended",
+    "rationale": "This pair stays attractive after the Pareto screen because it combines low S1_Oscillator_Strength=0.04806644842028618, S1_Character class-2 support=0.9949291944503784 (predicted_class=2), and core_confidence_mean=0.6513565948414906 without being dominated on the updated screening/reliability objectives.",
+    "caveat": "This is the deterministic fallback ranking and should be checked against application-specific chemistry constraints.",
+    "compromise_score": 0.976294345165389
+  },
+  {
+    "pair_key": "d3_a6",
+    "rank": 2,
+    "verdict": "secondary",
+    "rationale": "This pair stays attractive after the Pareto screen because it combines low S1_Oscillator_Strength=0.03939799964427948, S1_Character class-2 support=0.994078516960144 (predicted_class=2), and core_confidence_mean=0.6449904616180886 without being dominated on the updated screening/reliability objectives.",
+    "caveat": "This is the deterministic fallback ranking and should be checked against application-specific chemistry constraints.",
+    "compromise_score": 0.975483482327961
+  },
+  {
+    "pair_key": "d3_a13",
+    "rank": 3,
+    "verdict": "secondary",
+    "rationale": "This pair stays attractive after the Pareto screen because it combines low S1_Oscillator_Strength=0.06909509003162384, S1_Character class-2 support=0.9706372022628784 (predicted_class=2), and core_confidence_mean=0.651360877138756 without being dominated on the updated screening/reliability objectives.",
+    "caveat": "This is the deterministic fallback ranking and should be checked against application-specific chemistry constraints.",
+    "compromise_score": 0.9604132352039191
+  },
+  {
+    "pair_key": "d3_a74",
+    "rank": 4,
+    "verdict": "secondary",
+    "rationale": "This pair stays attractive after the Pareto screen because it combines low S1_Oscillator_Strength=0.04303177818655968, S1_Character class-2 support=0.9959114789962769 (predicted_class=2), and core_confidence_mean=0.6329444616494537 without being dominated on the updated screening/reliability objectives.",
+    "caveat": "This is the deterministic fallback ranking and should be checked against application-specific chemistry constraints.",
+    "compromise_score": 0.9490980933994106
+  },
+  {
+    "pair_key": "d3_a23",
+    "rank": 5,
+    "verdict": "secondary",
+    "rationale": "This pair stays attractive after the Pareto screen because it combines low S1_Oscillator_Strength=0.031775861978530884, S1_Character class-2 support=0.9909647703170776 (predicted_class=2), and core_confidence_mean=0.608531069122182 without being dominated on the updated screening/reliability objectives.",
+    "caveat": "This is the deterministic fallback ranking and should be checked against application-specific chemistry constraints.",
+    "compromise_score": 0.9417354044156925
+  }
+]

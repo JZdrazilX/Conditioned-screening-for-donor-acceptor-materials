@@ -1,4 +1,4 @@
-"""Known-item retrieval, paraphrased questions written with an AI assistant (Claude, Anthropic) after reading a random passage of the chunk (seed 123; author lists, acknowledgements and reference lists skipped)."""
+"""Known-item retrieval, paraphrased questions written with an AI assistant after reading a random passage of the chunk (seed 123; author lists, acknowledgements and reference lists skipped)."""
 from retr import *; import csv
 Q = {6: "How are molecules with different numbers of atoms turned into vectors of equal length by computing statistics of the node features?",
 55: "What band and Fermi level alignment is needed between oxidation and reduction semiconductors in a step-scheme heterojunction?",

@@ -1,0 +1,4 @@
+validation: n 943, front size 33.8 (25-39), from outside the front in top 50: 16.2, in top 20: 0.0
+   class 2 20.00 of 20, P 0.0131 (mean over seeds 0.0131); oscillator strength 0.0459, P 0.0323; hits 6.90, P 0.1141 (mean over seeds 0.1569)
+test: n 126, front size 28.4 (25-34), from outside the front in top 50: 21.6, in top 20: 0.0
+   class 2 20.00 of 20, P 0.0063 (mean over seeds 0.0063); oscillator strength 0.0441, P 0.0152; hits 4.90, P 0.4718 (mean over seeds 0.5094)

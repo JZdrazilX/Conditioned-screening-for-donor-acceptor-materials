@@ -1,0 +1,1041 @@
+target_name,target_kind,feature,side,base_feature,family,mean_abs_attr,mean_signed_attr
+S1_Excitation_Energy,reg,A::NAtoms,A,NAtoms,Counts / topology,0.03424539417028427,-0.030021635815501213
+S1_Excitation_Energy,reg,A::NBonds,A,NBonds,Counts / topology,0.035181283950805664,-0.029046477749943733
+S1_Excitation_Energy,reg,A::MolWt,A,MolWt,Counts / topology,0.1148315817117691,0.06231881305575371
+S1_Excitation_Energy,reg,A::LogP,A,LogP,Counts / topology,0.029656454920768738,-0.024063097313046455
+S1_Excitation_Energy,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.04430938512086868,-0.01449435856193304
+S1_Excitation_Energy,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.04025987535715103,-0.038850799202919006
+S1_Excitation_Energy,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.02359049767255783,0.0011736935703083873
+S1_Excitation_Energy,reg,A::RingCount,A,RingCount,Counts / topology,0.02497454546391964,-0.02402409538626671
+S1_Excitation_Energy,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.01087457500398159,0.009404952637851238
+S1_Excitation_Energy,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.010485539212822914,-0.003806052263826132
+S1_Excitation_Energy,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.004629714414477348,-0.0006311563192866743
+S1_Excitation_Energy,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.03031150810420513,0.029779789969325066
+S1_Excitation_Energy,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.003241355996578932,-0.0016225373838096857
+S1_Excitation_Energy,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0028211476746946573,0.000533615646418184
+S1_Excitation_Energy,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.05973346158862114,0.00259925308637321
+S1_Excitation_Energy,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.03137236461043358,-0.010044979862868786
+S1_Excitation_Energy,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.14797036349773407,-0.14227145910263062
+S1_Excitation_Energy,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.025635557249188423,-0.015848780050873756
+S1_Excitation_Energy,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.024000225588679314,0.015342297963798046
+S1_Excitation_Energy,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.052002619951963425,-0.044571634382009506
+S1_Excitation_Energy,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.01048088725656271,-0.004447598941624165
+S1_Excitation_Energy,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.016689004376530647,0.009511626325547695
+S1_Excitation_Energy,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01305985078215599,-0.010448669083416462
+S1_Excitation_Energy,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.0084376847371459,-0.005139991175383329
+S1_Excitation_Energy,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.008259783498942852,-0.0001767827052390203
+S1_Excitation_Energy,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.014622429385781288,0.013075427152216434
+S1_Excitation_Energy,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.002889120252802968,-0.0010122408857569098
+S1_Excitation_Energy,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.006583920679986477,0.0015906280605122447
+S1_Excitation_Energy,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.06632498651742935,0.05203967168927193
+S1_Excitation_Energy,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.02736891247332096,-0.01943209394812584
+S1_Excitation_Energy,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.09535413980484009,-0.08840364962816238
+S1_Excitation_Energy,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.018856996670365334,-0.008049143478274345
+S1_Excitation_Energy,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.009776932187378407,-0.00415441207587719
+S1_Excitation_Energy,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.04063490405678749,-0.021810125559568405
+S1_Excitation_Energy,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.008989852853119373,-0.0032385748345404863
+S1_Excitation_Energy,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0035970050375908613,0.0011579120764508843
+S1_Excitation_Energy,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.04917849227786064,-0.03549480810761452
+S1_Excitation_Energy,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.01082031149417162,-0.008421688340604305
+S1_Excitation_Energy,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0016943342052400112,-0.0011309977853670716
+S1_Excitation_Energy,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.005808501970022917,-0.002843002090230584
+S1_Excitation_Energy,reg,B::NAtoms,B,NAtoms,Counts / topology,0.009971626102924347,0.0017375785391777754
+S1_Excitation_Energy,reg,B::NBonds,B,NBonds,Counts / topology,0.012675011530518532,-0.002005886984989047
+S1_Excitation_Energy,reg,B::MolWt,B,MolWt,Counts / topology,0.05050337687134743,-0.03256900608539581
+S1_Excitation_Energy,reg,B::LogP,B,LogP,Counts / topology,0.01771841198205948,0.009390117600560188
+S1_Excitation_Energy,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.02480255253612995,0.021826939657330513
+S1_Excitation_Energy,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.006826660595834255,0.003859529737383127
+S1_Excitation_Energy,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.021624797955155373,-0.012577175162732601
+S1_Excitation_Energy,reg,B::RingCount,B,RingCount,Counts / topology,0.02529480867087841,-0.0031521671917289495
+S1_Excitation_Energy,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.02584116905927658,-0.0019376102136448026
+S1_Excitation_Energy,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.005482486914843321,-0.0006588471005670726
+S1_Excitation_Energy,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.004513210617005825,0.0004058368504047394
+S1_Excitation_Energy,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.029400968924164772,-0.0008588211494497955
+S1_Excitation_Energy,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0074087646789848804,-0.0006621784996241331
+S1_Excitation_Energy,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0068368492648005486,-0.0002856742648873478
+S1_Excitation_Energy,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.021879803389310837,-0.015392269007861614
+S1_Excitation_Energy,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.029363585636019707,0.015670429915189743
+S1_Excitation_Energy,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.015063255093991756,0.008990195579826832
+S1_Excitation_Energy,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.022427966818213463,0.015888774767518044
+S1_Excitation_Energy,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.02183624915778637,0.01753479242324829
+S1_Excitation_Energy,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.010855264961719513,-0.005323182791471481
+S1_Excitation_Energy,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.02972225286066532,0.011288383044302464
+S1_Excitation_Energy,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02931365557014942,0.000159798888489604
+S1_Excitation_Energy,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01824815571308136,0.0030209082178771496
+S1_Excitation_Energy,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.0081453463062644,-0.003838811069726944
+S1_Excitation_Energy,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.019398299977183342,-0.014863790012896061
+S1_Excitation_Energy,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.022990921512246132,0.0017530105542391539
+S1_Excitation_Energy,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.010241935960948467,-0.0030651846900582314
+S1_Excitation_Energy,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.014542517252266407,-0.0025626225396990776
+S1_Excitation_Energy,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.030147641897201538,-0.009112969040870667
+S1_Excitation_Energy,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.0188241358846426,0.01782686449587345
+S1_Excitation_Energy,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.015468605794012547,0.01220293901860714
+S1_Excitation_Energy,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.01548488438129425,0.013075055554509163
+S1_Excitation_Energy,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.007165881339460611,0.0019883825443685055
+S1_Excitation_Energy,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.017758311703801155,-0.005872936453670263
+S1_Excitation_Energy,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.013950931839644909,-0.005128331482410431
+S1_Excitation_Energy,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.014181800186634064,-0.0024605661164969206
+S1_Excitation_Energy,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.026424497365951538,-0.01497647911310196
+S1_Excitation_Energy,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.020599767565727234,0.006557011511176825
+S1_Excitation_Energy,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.007491307333111763,0.0032509234733879566
+S1_Excitation_Energy,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0027129780501127243,0.0016808323562145233
+S1_Oscillator_Strength,reg,A::NAtoms,A,NAtoms,Counts / topology,0.013957882300019264,0.0011926054721698165
+S1_Oscillator_Strength,reg,A::NBonds,A,NBonds,Counts / topology,0.015576660633087158,0.002048678696155548
+S1_Oscillator_Strength,reg,A::MolWt,A,MolWt,Counts / topology,0.06286245584487915,0.028841393068432808
+S1_Oscillator_Strength,reg,A::LogP,A,LogP,Counts / topology,0.019001657143235207,-0.0023602645378559828
+S1_Oscillator_Strength,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.017584674060344696,-0.00303906318731606
+S1_Oscillator_Strength,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.024289557710289955,0.004406043794006109
+S1_Oscillator_Strength,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.008546723052859306,0.001080378657206893
+S1_Oscillator_Strength,reg,A::RingCount,A,RingCount,Counts / topology,0.019051814451813698,0.007632351014763117
+S1_Oscillator_Strength,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.008039540611207485,0.00045944281737320125
+S1_Oscillator_Strength,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.005331778898835182,0.001235283794812858
+S1_Oscillator_Strength,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.0028143764939159155,0.0005334781599231064
+S1_Oscillator_Strength,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.01666787825524807,-0.0005523264990188181
+S1_Oscillator_Strength,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0027047123294323683,0.0008160913712345064
+S1_Oscillator_Strength,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0011822582455351949,-3.3088486816268414e-05
+S1_Oscillator_Strength,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.025456685572862625,0.0020574769005179405
+S1_Oscillator_Strength,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.012390517629683018,-0.0033005131408572197
+S1_Oscillator_Strength,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.05761599913239479,0.018109535798430443
+S1_Oscillator_Strength,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.009743260219693184,-0.0012776717776432633
+S1_Oscillator_Strength,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.012796674855053425,0.0019164426485076547
+S1_Oscillator_Strength,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.04423931986093521,0.019587580114603043
+S1_Oscillator_Strength,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.009521598927676678,0.003943831194192171
+S1_Oscillator_Strength,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.01232965663075447,0.004886144772171974
+S1_Oscillator_Strength,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.011921113356947899,0.005768945440649986
+S1_Oscillator_Strength,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.004258768633008003,0.0012383139692246914
+S1_Oscillator_Strength,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.005023774690926075,0.0019572677556425333
+S1_Oscillator_Strength,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.011202107183635235,-0.00031436531571671367
+S1_Oscillator_Strength,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.0034261904656887054,0.001247337437234819
+S1_Oscillator_Strength,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0028189970180392265,0.00011615714174695313
+S1_Oscillator_Strength,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.03926838934421539,-0.00665860902518034
+S1_Oscillator_Strength,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.012884696945548058,-0.0005754220183007419
+S1_Oscillator_Strength,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.04058801010251045,0.011407454498112202
+S1_Oscillator_Strength,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.012836129404604435,-0.0009260230581276119
+S1_Oscillator_Strength,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0037900246679782867,-2.2928572434466332e-05
+S1_Oscillator_Strength,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.03328578546643257,0.021783562377095222
+S1_Oscillator_Strength,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.010986954905092716,0.007478042505681515
+S1_Oscillator_Strength,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.002291426295414567,0.0008043179986998439
+S1_Oscillator_Strength,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.03889086842536926,0.028430132195353508
+S1_Oscillator_Strength,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.011080213822424412,0.006742618978023529
+S1_Oscillator_Strength,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0008403410902246833,-0.00016061062342487276
+S1_Oscillator_Strength,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0021794908680021763,-0.0008432011818513274
+S1_Oscillator_Strength,reg,B::NAtoms,B,NAtoms,Counts / topology,0.01264678779989481,0.004319268744438887
+S1_Oscillator_Strength,reg,B::NBonds,B,NBonds,Counts / topology,0.01641668751835823,0.004552061669528484
+S1_Oscillator_Strength,reg,B::MolWt,B,MolWt,Counts / topology,0.03168652206659317,-0.006566020660102367
+S1_Oscillator_Strength,reg,B::LogP,B,LogP,Counts / topology,0.01383990328758955,0.008570250123739243
+S1_Oscillator_Strength,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.020305590704083443,0.009130667895078659
+S1_Oscillator_Strength,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.006746323779225349,0.004608104005455971
+S1_Oscillator_Strength,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.011125926859676838,0.000328667345456779
+S1_Oscillator_Strength,reg,B::RingCount,B,RingCount,Counts / topology,0.01329691894352436,0.0013813163386657834
+S1_Oscillator_Strength,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.014461316168308258,0.001347037497907877
+S1_Oscillator_Strength,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.007726634386926889,0.000911218929104507
+S1_Oscillator_Strength,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.005177285987883806,0.0007209304603748024
+S1_Oscillator_Strength,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.016544824466109276,0.0016693323850631714
+S1_Oscillator_Strength,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.004916617646813393,0.0008204652112908661
+S1_Oscillator_Strength,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0035325931385159492,0.0003843217855319381
+S1_Oscillator_Strength,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.020877107977867126,-0.004637963138520718
+S1_Oscillator_Strength,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.015010904520750046,0.009379472583532333
+S1_Oscillator_Strength,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.01964714378118515,0.0055563137866556644
+S1_Oscillator_Strength,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.01395219936966896,0.009070714935660362
+S1_Oscillator_Strength,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.020614637061953545,0.011348985135555267
+S1_Oscillator_Strength,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.0159603301435709,0.004355262499302626
+S1_Oscillator_Strength,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.018886679783463478,0.0011391377774998546
+S1_Oscillator_Strength,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02323678508400917,0.0060872831381857395
+S1_Oscillator_Strength,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01597362942993641,0.0023437077179551125
+S1_Oscillator_Strength,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.009948702529072762,-0.00033872920903377235
+S1_Oscillator_Strength,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.010263169184327126,-0.0037257452495396137
+S1_Oscillator_Strength,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.01566837914288044,0.002570311538875103
+S1_Oscillator_Strength,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.005675674881786108,0.0003933765401598066
+S1_Oscillator_Strength,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.007060532458126545,0.0001354059495497495
+S1_Oscillator_Strength,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.015451711602509022,-0.0002603098109830171
+S1_Oscillator_Strength,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.016932226717472076,0.008819608017802238
+S1_Oscillator_Strength,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.019576389342546463,0.006856308784335852
+S1_Oscillator_Strength,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.017063027247786522,0.006373364478349686
+S1_Oscillator_Strength,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.004841469693928957,0.0010934415040537715
+S1_Oscillator_Strength,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.01782805845141411,0.007599795237183571
+S1_Oscillator_Strength,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.014341081492602825,0.0035499464720487595
+S1_Oscillator_Strength,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.007017392199486494,-0.0025034593418240547
+S1_Oscillator_Strength,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.02637503668665886,0.0020587691105902195
+S1_Oscillator_Strength,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.015231214463710785,0.0028190112207084894
+S1_Oscillator_Strength,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.003999331966042519,0.0014551390195265412
+S1_Oscillator_Strength,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0025348085910081863,-0.00016087220865301788
+S1_Dominant_Omega,reg,A::NAtoms,A,NAtoms,Counts / topology,0.026027483865618706,0.020023802295327187
+S1_Dominant_Omega,reg,A::NBonds,A,NBonds,Counts / topology,0.02729879505932331,0.02016196958720684
+S1_Dominant_Omega,reg,A::MolWt,A,MolWt,Counts / topology,0.11606938391923904,-0.07162007689476013
+S1_Dominant_Omega,reg,A::LogP,A,LogP,Counts / topology,0.0319095253944397,0.025225834921002388
+S1_Dominant_Omega,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.03999173268675804,0.01783338002860546
+S1_Dominant_Omega,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.02501448057591915,0.01759500801563263
+S1_Dominant_Omega,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.0228910930454731,-0.0042103007435798645
+S1_Dominant_Omega,reg,A::RingCount,A,RingCount,Counts / topology,0.02264498919248581,0.017103539779782295
+S1_Dominant_Omega,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.01248458493500948,-0.00896386057138443
+S1_Dominant_Omega,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.008292419835925102,0.0022725772578269243
+S1_Dominant_Omega,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.0035335689317435026,0.0003167165268678218
+S1_Dominant_Omega,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.029309630393981934,-0.025389013811945915
+S1_Dominant_Omega,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0028346856124699116,0.0010673892684280872
+S1_Dominant_Omega,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0028221469838172197,4.492240259423852e-05
+S1_Dominant_Omega,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.04941863194108009,-0.009348453022539616
+S1_Dominant_Omega,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.024453429505228996,0.004533668048679829
+S1_Dominant_Omega,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.10847702622413635,0.09463848918676376
+S1_Dominant_Omega,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.019407017156481743,0.00875329039990902
+S1_Dominant_Omega,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.022227423265576363,-0.008441153913736343
+S1_Dominant_Omega,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.05809073895215988,0.039596524089574814
+S1_Dominant_Omega,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.00862837117165327,0.001915044616907835
+S1_Dominant_Omega,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.015056770294904709,-0.007819571532309055
+S1_Dominant_Omega,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.009709162637591362,0.0033482685685157776
+S1_Dominant_Omega,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.00642008101567626,0.0032501225359737873
+S1_Dominant_Omega,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.008160125464200974,-0.0015114900888875127
+S1_Dominant_Omega,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.01283323485404253,-0.009618052281439304
+S1_Dominant_Omega,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.003555405419319868,0.0010583355324342847
+S1_Dominant_Omega,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0063972570933401585,-0.0003139455511700362
+S1_Dominant_Omega,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.0704028457403183,-0.0603298619389534
+S1_Dominant_Omega,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.01799512654542923,0.008498525246977806
+S1_Dominant_Omega,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.05858398601412773,0.04215557500720024
+S1_Dominant_Omega,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.014326405711472034,0.004157547373324633
+S1_Dominant_Omega,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.006970809306949377,0.002848603529855609
+S1_Dominant_Omega,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.030101021751761436,0.003950373735278845
+S1_Dominant_Omega,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.011948446743190289,-0.006404590327292681
+S1_Dominant_Omega,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.003688053460791707,-0.0007669402402825654
+S1_Dominant_Omega,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.03984879329800606,0.00794018991291523
+S1_Dominant_Omega,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.010024645365774632,-0.00011444849951658398
+S1_Dominant_Omega,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0019838435109704733,0.0004870997800026089
+S1_Dominant_Omega,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.004810532089322805,0.0025854662526398897
+S1_Dominant_Omega,reg,B::NAtoms,B,NAtoms,Counts / topology,0.01246994361281395,-0.004016353748738766
+S1_Dominant_Omega,reg,B::NBonds,B,NBonds,Counts / topology,0.01625833287835121,-0.002495870692655444
+S1_Dominant_Omega,reg,B::MolWt,B,MolWt,Counts / topology,0.03864644467830658,0.019388120621442795
+S1_Dominant_Omega,reg,B::LogP,B,LogP,Counts / topology,0.022501148283481598,-0.01827757991850376
+S1_Dominant_Omega,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.03470687195658684,-0.016506372019648552
+S1_Dominant_Omega,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.0089621152728796,-0.006285853683948517
+S1_Dominant_Omega,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.02202012948691845,-0.002471788553521037
+S1_Dominant_Omega,reg,B::RingCount,B,RingCount,Counts / topology,0.01821322739124298,-0.0081225810572505
+S1_Dominant_Omega,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.016983099281787872,0.007165744435042143
+S1_Dominant_Omega,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.00798383541405201,-0.0009768072050064802
+S1_Dominant_Omega,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.005215050652623177,-0.0008068804163485765
+S1_Dominant_Omega,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.019154546782374382,0.008605913259088993
+S1_Dominant_Omega,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.005375663749873638,-0.0013991218293085694
+S1_Dominant_Omega,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.005497784353792667,-0.0008942675194703043
+S1_Dominant_Omega,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.024929625913500786,-0.0019106422550976276
+S1_Dominant_Omega,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.03612552210688591,-0.025515560060739517
+S1_Dominant_Omega,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.03937973454594612,-0.033450305461883545
+S1_Dominant_Omega,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.03378365933895111,-0.028118254616856575
+S1_Dominant_Omega,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.022952931001782417,-0.00708738761022687
+S1_Dominant_Omega,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.016459884122014046,-0.0011741104535758495
+S1_Dominant_Omega,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.018718799576163292,-0.007233845070004463
+S1_Dominant_Omega,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02354748360812664,-0.002910962561145425
+S1_Dominant_Omega,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01653820089995861,-0.006726741325110197
+S1_Dominant_Omega,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.010642863810062408,-0.0024942178279161453
+S1_Dominant_Omega,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.01458460371941328,0.004968937020748854
+S1_Dominant_Omega,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.016927659511566162,0.007709147874265909
+S1_Dominant_Omega,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.007336250972002745,-0.0004510825383476913
+S1_Dominant_Omega,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.011764079332351685,-0.0010457905009388924
+S1_Dominant_Omega,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.03256435692310333,-0.0022677939850836992
+S1_Dominant_Omega,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.034469518810510635,-0.030223943293094635
+S1_Dominant_Omega,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.03560897335410118,-0.030835704877972603
+S1_Dominant_Omega,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.0310036800801754,-0.02654249779880047
+S1_Dominant_Omega,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.009417676366865635,0.0001432204298907891
+S1_Dominant_Omega,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.017526201903820038,-0.0054793390445411205
+S1_Dominant_Omega,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.016489893198013306,0.003359234659001231
+S1_Dominant_Omega,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.008593535982072353,0.0030687120743095875
+S1_Dominant_Omega,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.02599220722913742,-0.00835739728063345
+S1_Dominant_Omega,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.01664930209517479,-0.007655315101146698
+S1_Dominant_Omega,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.006064669229090214,-0.002588951727375388
+S1_Dominant_Omega,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.004385956097394228,-0.0037528020329773426
+BS_Excitation_Energy,reg,A::NAtoms,A,NAtoms,Counts / topology,0.025081075727939606,-0.020330563187599182
+BS_Excitation_Energy,reg,A::NBonds,A,NBonds,Counts / topology,0.027895186096429825,-0.0207965224981308
+BS_Excitation_Energy,reg,A::MolWt,A,MolWt,Counts / topology,0.08411934226751328,-0.010553224012255669
+BS_Excitation_Energy,reg,A::LogP,A,LogP,Counts / topology,0.021129315719008446,-0.011814828962087631
+BS_Excitation_Energy,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.028155049309134483,-0.004311887547373772
+BS_Excitation_Energy,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.03051074407994747,-0.02778635360300541
+BS_Excitation_Energy,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.011125626042485237,0.00016094950842671096
+BS_Excitation_Energy,reg,A::RingCount,A,RingCount,Counts / topology,0.028587214648723602,-0.0248695220798254
+BS_Excitation_Energy,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.009764586575329304,0.005018390715122223
+BS_Excitation_Energy,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.008432733826339245,-0.0034857874270528555
+BS_Excitation_Energy,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.004320002626627684,-0.0008837504428811371
+BS_Excitation_Energy,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.023110993206501007,0.017108134925365448
+BS_Excitation_Energy,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.003913069609552622,-0.001853310619480908
+BS_Excitation_Energy,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0015263360692188144,0.0003230040310882032
+BS_Excitation_Energy,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.04493138939142227,-0.007069017272442579
+BS_Excitation_Energy,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.020020466297864914,-0.0006683646352030337
+BS_Excitation_Energy,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.109317347407341,-0.09700634330511093
+BS_Excitation_Energy,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.014554988592863083,-0.005024696700274944
+BS_Excitation_Energy,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.016336919739842415,0.0065283263102173805
+BS_Excitation_Energy,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.05247300863265991,-0.04698244482278824
+BS_Excitation_Energy,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.015122802928090096,-0.006076148711144924
+BS_Excitation_Energy,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.01958295702934265,0.002794518368318677
+BS_Excitation_Energy,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.019428564235568047,-0.013779671862721443
+BS_Excitation_Energy,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.006831456441432238,-0.0038291295059025288
+BS_Excitation_Energy,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.005766590125858784,-0.0023525229189544916
+BS_Excitation_Energy,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.014510261826217175,0.00714533356949687
+BS_Excitation_Energy,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.004824335686862469,-0.002027104841545224
+BS_Excitation_Energy,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0037604193203151226,0.0006565966177731752
+BS_Excitation_Energy,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.047523025423288345,0.027245940640568733
+BS_Excitation_Energy,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.0197107195854187,-0.009780450724065304
+BS_Excitation_Energy,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.07729028910398483,-0.06385284662246704
+BS_Excitation_Energy,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.015247559174895287,-0.004538922570645809
+BS_Excitation_Energy,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.005331559106707573,-0.0031312545761466026
+BS_Excitation_Energy,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.04741140082478523,-0.037783849984407425
+BS_Excitation_Energy,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.014675866812467575,-0.01229469571262598
+BS_Excitation_Energy,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0033033397048711777,0.0006008240743540227
+BS_Excitation_Energy,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.06273951381444931,-0.05624263361096382
+BS_Excitation_Energy,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.017390504479408264,-0.013338394463062286
+BS_Excitation_Energy,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0013646084116771817,-0.0007422768394462764
+BS_Excitation_Energy,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.002962301718071103,0.0004655493248719722
+BS_Excitation_Energy,reg,B::NAtoms,B,NAtoms,Counts / topology,0.0140354810282588,-0.008702053688466549
+BS_Excitation_Energy,reg,B::NBonds,B,NBonds,Counts / topology,0.017637094482779503,-0.0111884456127882
+BS_Excitation_Energy,reg,B::MolWt,B,MolWt,Counts / topology,0.0351065993309021,-0.008363137021660805
+BS_Excitation_Energy,reg,B::LogP,B,LogP,Counts / topology,0.011028505861759186,-0.0008083427674137056
+BS_Excitation_Energy,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.023543504998087883,0.007469829171895981
+BS_Excitation_Energy,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.005261560901999474,-0.003390462603420019
+BS_Excitation_Energy,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.013538414612412453,-0.006670413538813591
+BS_Excitation_Energy,reg,B::RingCount,B,RingCount,Counts / topology,0.015387858264148235,-0.00656853336840868
+BS_Excitation_Energy,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.015665605664253235,0.002126419683918357
+BS_Excitation_Energy,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.009429486468434334,-0.0037285303696990013
+BS_Excitation_Energy,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.005770665127784014,-0.0011957697570323944
+BS_Excitation_Energy,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.017512118443846703,0.0048165395855903625
+BS_Excitation_Energy,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.006131215486675501,-0.0022403839975595474
+BS_Excitation_Energy,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0033830779138952494,-0.00069006736157462
+BS_Excitation_Energy,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.024679318070411682,0.0009597710450179875
+BS_Excitation_Energy,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.01448890846222639,0.008868591859936714
+BS_Excitation_Energy,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.020237628370523453,-0.004468624480068684
+BS_Excitation_Energy,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.011477281339466572,0.00512464577332139
+BS_Excitation_Energy,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.018603773787617683,0.00825436133891344
+BS_Excitation_Energy,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.0225965678691864,-0.01629369892179966
+BS_Excitation_Energy,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.02374628745019436,0.0025047643575817347
+BS_Excitation_Energy,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02193651907145977,-0.004201926756650209
+BS_Excitation_Energy,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.014586691744625568,-0.005395342130213976
+BS_Excitation_Energy,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.010834765620529652,-0.0035949379671365023
+BS_Excitation_Energy,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.011148471385240555,-0.009374632500112057
+BS_Excitation_Energy,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.01812654361128807,0.005274278111755848
+BS_Excitation_Energy,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.006606472190469503,-0.00367106799967587
+BS_Excitation_Energy,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0066691553220152855,-0.002033125376328826
+BS_Excitation_Energy,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.02351543679833412,0.014305776916444302
+BS_Excitation_Energy,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.015475345775485039,0.007692439015954733
+BS_Excitation_Energy,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.01878400705754757,-0.0016146439593285322
+BS_Excitation_Energy,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.01080933678895235,0.003921338357031345
+BS_Excitation_Energy,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.004721125587821007,-0.0014205491170287132
+BS_Excitation_Energy,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.02263469062745571,-0.01645476184785366
+BS_Excitation_Energy,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.015180608257651329,-0.010238726623356342
+BS_Excitation_Energy,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.007963838055729866,-0.0012443226296454668
+BS_Excitation_Energy,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.029615329578518867,-0.02198018692433834
+BS_Excitation_Energy,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.014421547763049603,-0.0020228587090969086
+BS_Excitation_Energy,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0035860382486134768,0.0018932906677946448
+BS_Excitation_Energy,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0021598555613309145,0.00011524898582138121
+BS_Oscillator_Strength,reg,A::NAtoms,A,NAtoms,Counts / topology,0.010765157639980316,0.006622656248509884
+BS_Oscillator_Strength,reg,A::NBonds,A,NBonds,Counts / topology,0.012158253230154514,0.007586958352476358
+BS_Oscillator_Strength,reg,A::MolWt,A,MolWt,Counts / topology,0.04086258262395859,-0.006005055736750364
+BS_Oscillator_Strength,reg,A::LogP,A,LogP,Counts / topology,0.010296241380274296,0.005057142581790686
+BS_Oscillator_Strength,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.014382372610270977,0.0033868446480482817
+BS_Oscillator_Strength,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.013170013204216957,0.00635662954300642
+BS_Oscillator_Strength,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.006097825709730387,0.00015894541866146028
+BS_Oscillator_Strength,reg,A::RingCount,A,RingCount,Counts / topology,0.011753148399293423,0.008871609345078468
+BS_Oscillator_Strength,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.00449058972299099,-0.002159764291718602
+BS_Oscillator_Strength,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.003592205001041293,0.0010255372617393732
+BS_Oscillator_Strength,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.0018160769250243902,0.0002776914043352008
+BS_Oscillator_Strength,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.01023999322205782,-0.007036642171442509
+BS_Oscillator_Strength,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.001679963548667729,0.0005818174104206264
+BS_Oscillator_Strength,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0007911158609203994,4.24825084337499e-05
+BS_Oscillator_Strength,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.02082972414791584,0.0015730682061985135
+BS_Oscillator_Strength,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.008173809386789799,-0.001183021697215736
+BS_Oscillator_Strength,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.04517115280032158,0.031461577862501144
+BS_Oscillator_Strength,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.006624994799494743,-0.0007448235410265625
+BS_Oscillator_Strength,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.009626762010157108,-0.005485840141773224
+BS_Oscillator_Strength,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.03214211389422417,0.02522432431578636
+BS_Oscillator_Strength,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.0063242483884096146,0.00151145551353693
+BS_Oscillator_Strength,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.009769736789166927,-0.004030576907098293
+BS_Oscillator_Strength,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.007539648097008467,0.004056993871927261
+BS_Oscillator_Strength,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.0029284581542015076,0.0014489591121673584
+BS_Oscillator_Strength,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.002717310329899192,0.0007505823159590364
+BS_Oscillator_Strength,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.005910346284508705,-0.0023195273242890835
+BS_Oscillator_Strength,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.0020803131628781557,0.0007701160502620041
+BS_Oscillator_Strength,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0018750547897070646,0.00012390590563882142
+BS_Oscillator_Strength,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.023523570969700813,-0.01579214259982109
+BS_Oscillator_Strength,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.007845827378332615,-0.00010830974497366697
+BS_Oscillator_Strength,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.025895273312926292,0.01195557601749897
+BS_Oscillator_Strength,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.0076455664820969105,-0.00027915925602428615
+BS_Oscillator_Strength,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0024754100013524294,0.0007841483457013965
+BS_Oscillator_Strength,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.017598746344447136,0.010525474324822426
+BS_Oscillator_Strength,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.005799097940325737,0.0021874052472412586
+BS_Oscillator_Strength,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.001550032407976687,-0.00039225126965902746
+BS_Oscillator_Strength,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.02086661569774151,0.013809424825012684
+BS_Oscillator_Strength,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.0065569388680160046,0.00324471783824265
+BS_Oscillator_Strength,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0006032093078829348,0.00010629183816490695
+BS_Oscillator_Strength,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0016500871861353517,-0.00011960951087530702
+BS_Oscillator_Strength,reg,B::NAtoms,B,NAtoms,Counts / topology,0.00863476563245058,0.0043586790561676025
+BS_Oscillator_Strength,reg,B::NBonds,B,NBonds,Counts / topology,0.01098980475217104,0.005985668860375881
+BS_Oscillator_Strength,reg,B::MolWt,B,MolWt,Counts / topology,0.01758228987455368,0.006267090793699026
+BS_Oscillator_Strength,reg,B::LogP,B,LogP,Counts / topology,0.008116165176033974,-0.0013930900022387505
+BS_Oscillator_Strength,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.012754444032907486,0.00019986378902103752
+BS_Oscillator_Strength,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.003185554640367627,0.00022042630007490516
+BS_Oscillator_Strength,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.006013593636453152,-0.0002774054592009634
+BS_Oscillator_Strength,reg,B::RingCount,B,RingCount,Counts / topology,0.007828935980796814,0.002564789494499564
+BS_Oscillator_Strength,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.007577602285891771,0.0006211077561601996
+BS_Oscillator_Strength,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.004697671625763178,0.0007575232302770019
+BS_Oscillator_Strength,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.003113263286650181,0.00016228998720180243
+BS_Oscillator_Strength,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.008444758132100105,-0.00032169456244446337
+BS_Oscillator_Strength,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.003000718541443348,0.00020659812435042113
+BS_Oscillator_Strength,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.001970053417608142,-2.3017772036837414e-05
+BS_Oscillator_Strength,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.012225673533976078,-0.002043661428615451
+BS_Oscillator_Strength,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.010123916901648045,-0.005280433688312769
+BS_Oscillator_Strength,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.011948121711611748,-0.0008108443580567837
+BS_Oscillator_Strength,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.009340214543044567,-0.004636809695512056
+BS_Oscillator_Strength,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.010933496057987213,-0.0010723123559728265
+BS_Oscillator_Strength,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.010359612293541431,0.008309740573167801
+BS_Oscillator_Strength,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.010781761258840561,0.0003862247976940125
+BS_Oscillator_Strength,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.012232158333063126,0.0012718981597572565
+BS_Oscillator_Strength,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.007651593070477247,0.002547005657106638
+BS_Oscillator_Strength,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.005806455388665199,0.0006807599565945566
+BS_Oscillator_Strength,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.005949430167675018,0.0027473533991724253
+BS_Oscillator_Strength,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.008621047250926495,0.0007230293704196811
+BS_Oscillator_Strength,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.0030928931664675474,0.00048240768956020474
+BS_Oscillator_Strength,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.003839812707155943,-0.00014910149911884218
+BS_Oscillator_Strength,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.010984127409756184,-0.007650909945368767
+BS_Oscillator_Strength,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.010971608571708202,-0.004210478626191616
+BS_Oscillator_Strength,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.011772890575230122,-0.0014030137099325657
+BS_Oscillator_Strength,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.011595108546316624,-0.006255271378904581
+BS_Oscillator_Strength,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0030749838333576918,0.001828372711315751
+BS_Oscillator_Strength,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.010604780167341232,0.005782295949757099
+BS_Oscillator_Strength,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.0069170184433460236,0.004726997576653957
+BS_Oscillator_Strength,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.003933153580874205,0.0006173082510940731
+BS_Oscillator_Strength,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.014931617304682732,0.0064759692177176476
+BS_Oscillator_Strength,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.007854669354856014,0.0015640099300071597
+BS_Oscillator_Strength,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0021087275817990303,-0.0005608394276350737
+BS_Oscillator_Strength,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0011584596941247582,0.00026244911714456975
+BS_Dominant_Omega,reg,A::NAtoms,A,NAtoms,Counts / topology,0.018523233011364937,0.013404696248471737
+BS_Dominant_Omega,reg,A::NBonds,A,NBonds,Counts / topology,0.021246928721666336,0.013943196274340153
+BS_Dominant_Omega,reg,A::MolWt,A,MolWt,Counts / topology,0.09331110864877701,-0.018077217042446136
+BS_Dominant_Omega,reg,A::LogP,A,LogP,Counts / topology,0.019660187885165215,0.013940677978098392
+BS_Dominant_Omega,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.02944924309849739,0.008912804536521435
+BS_Dominant_Omega,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.015451682731509209,0.01093094702810049
+BS_Dominant_Omega,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.013556326739490032,-0.00276134698651731
+BS_Dominant_Omega,reg,A::RingCount,A,RingCount,Counts / topology,0.025215502828359604,0.020075365900993347
+BS_Dominant_Omega,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.010721358470618725,-0.005486534908413887
+BS_Dominant_Omega,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.0072663393802940845,0.002225868171080947
+BS_Dominant_Omega,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.0035767212975770235,0.0005181424785405397
+BS_Dominant_Omega,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.02486233413219452,-0.017813442274928093
+BS_Dominant_Omega,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0033386824652552605,0.0012361821718513966
+BS_Dominant_Omega,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0018002152210101485,5.09622877871152e-05
+BS_Dominant_Omega,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.04737585037946701,-0.006989014334976673
+BS_Dominant_Omega,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.018687933683395386,-0.0019826029893010855
+BS_Dominant_Omega,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.08161681890487671,0.0699012354016304
+BS_Dominant_Omega,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.012639614753425121,0.0029208341147750616
+BS_Dominant_Omega,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.020013432949781418,-0.002723470563068986
+BS_Dominant_Omega,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.052326153963804245,0.040415238589048386
+BS_Dominant_Omega,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.014870078302919865,0.0024119403678923845
+BS_Dominant_Omega,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02055208757519722,-0.003370862454175949
+BS_Dominant_Omega,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01393806654959917,0.006798865739256144
+BS_Dominant_Omega,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.006549415178596973,0.002122641773894429
+BS_Dominant_Omega,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.006511864718049765,0.0008129178313538432
+BS_Dominant_Omega,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.014061978086829185,-0.0062213921919465065
+BS_Dominant_Omega,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.004709438420832157,0.0017912626499310136
+BS_Dominant_Omega,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.004213196691125631,0.00010304417082807049
+BS_Dominant_Omega,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.0674499124288559,-0.05400276556611061
+BS_Dominant_Omega,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.013541104272007942,0.0026593913789838552
+BS_Dominant_Omega,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.047314707189798355,0.03156726062297821
+BS_Dominant_Omega,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.010714283213019371,0.00032784874201752245
+BS_Dominant_Omega,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.004190549720078707,0.002044472610577941
+BS_Dominant_Omega,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.029410915449261665,0.015511699952185154
+BS_Dominant_Omega,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.010922539979219437,0.001345868338830769
+BS_Dominant_Omega,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0034505375660955906,-0.0004840238543692976
+BS_Dominant_Omega,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.04314840957522392,0.026569774374365807
+BS_Dominant_Omega,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.012914413586258888,0.005174849182367325
+BS_Dominant_Omega,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0016380662564188242,0.00046919070882722735
+BS_Dominant_Omega,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.002769563812762499,0.0003394619270693511
+BS_Dominant_Omega,reg,B::NAtoms,B,NAtoms,Counts / topology,0.01582241803407669,0.0030076175462454557
+BS_Dominant_Omega,reg,B::NBonds,B,NBonds,Counts / topology,0.020257486030459404,0.003070612670853734
+BS_Dominant_Omega,reg,B::MolWt,B,MolWt,Counts / topology,0.043295688927173615,-0.001847187988460064
+BS_Dominant_Omega,reg,B::LogP,B,LogP,Counts / topology,0.017828630283474922,-0.0076616741716861725
+BS_Dominant_Omega,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.031927358359098434,-0.005277805496007204
+BS_Dominant_Omega,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.0060736630111932755,-0.0012366540031507611
+BS_Dominant_Omega,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.019231801852583885,-0.005935106426477432
+BS_Dominant_Omega,reg,B::RingCount,B,RingCount,Counts / topology,0.017675800248980522,-0.0046420409344136715
+BS_Dominant_Omega,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.017447736114263535,0.004982158541679382
+BS_Dominant_Omega,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.010796291753649712,0.001768625807017088
+BS_Dominant_Omega,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.006742296740412712,0.0008319332264363766
+BS_Dominant_Omega,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.019966812804341316,0.005393736995756626
+BS_Dominant_Omega,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.006069812458008528,0.000305845431284979
+BS_Dominant_Omega,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0036387036088854074,-0.00026119884569197893
+BS_Dominant_Omega,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.03236700966954231,-0.015252199023962021
+BS_Dominant_Omega,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.023058485239744186,-0.015375254675745964
+BS_Dominant_Omega,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.03222792223095894,-0.01947995275259018
+BS_Dominant_Omega,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.021618040278553963,-0.015234356746077538
+BS_Dominant_Omega,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.022510193288326263,0.003946299199014902
+BS_Dominant_Omega,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.025661438703536987,0.008041604422032833
+BS_Dominant_Omega,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.02708670310676098,0.004278001841157675
+BS_Dominant_Omega,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.0275300070643425,0.003909765742719173
+BS_Dominant_Omega,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.019059430807828903,0.001245122286491096
+BS_Dominant_Omega,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.013706891797482967,-0.0015559133607894182
+BS_Dominant_Omega,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.012721956707537174,1.1292101589788217e-05
+BS_Dominant_Omega,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.019962452352046967,0.006103420630097389
+BS_Dominant_Omega,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.006296311970800161,0.00030202799825929105
+BS_Dominant_Omega,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0077227093279361725,-0.0010099106002599
+BS_Dominant_Omega,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.029443807899951935,-0.015746062621474266
+BS_Dominant_Omega,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.025924239307641983,-0.01835731789469719
+BS_Dominant_Omega,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.0298870038241148,-0.016557691618800163
+BS_Dominant_Omega,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.024245446547865868,-0.016049209982156754
+BS_Dominant_Omega,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.007497962564229965,0.002378202974796295
+BS_Dominant_Omega,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.02150847390294075,0.002267448464408517
+BS_Dominant_Omega,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.01723075471818447,0.008070329204201698
+BS_Dominant_Omega,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.008438083343207836,0.0024482347071170807
+BS_Dominant_Omega,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.03187962621450424,-0.0020928573794662952
+BS_Dominant_Omega,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.01847250759601593,0.0007313507376238704
+BS_Dominant_Omega,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.004419530276209116,-0.0014301970368251204
+BS_Dominant_Omega,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0036612842231988907,-0.002154344692826271
+EA,reg,A::NAtoms,A,NAtoms,Counts / topology,0.00617326982319355,-0.0022191714961081743
+EA,reg,A::NBonds,A,NBonds,Counts / topology,0.007111996412277222,-0.001990553457289934
+EA,reg,A::MolWt,A,MolWt,Counts / topology,0.03346088528633118,-0.013417370617389679
+EA,reg,A::LogP,A,LogP,Counts / topology,0.008017362095415592,0.00022037026064936072
+EA,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.0067768217995762825,0.001654225867241621
+EA,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.00850435346364975,-0.0040824213065207005
+EA,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.005480053834617138,-0.0003864429600071162
+EA,reg,A::RingCount,A,RingCount,Counts / topology,0.01199251040816307,-0.008556663990020752
+EA,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.006144484970718622,0.002496546134352684
+EA,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.002207757206633687,-0.00047384953359141946
+EA,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.001370200770907104,-3.5912984458263963e-05
+EA,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.011115585453808308,0.006327511742711067
+EA,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0015972573310136795,-0.0002770819701254368
+EA,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0011161173461005092,-0.00011102817370556295
+EA,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.012580796144902706,-0.005990717560052872
+EA,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.005326675251126289,-0.0006883455207571387
+EA,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.02807118371129036,-0.017222903668880463
+EA,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.0051537747494876385,-0.0010142800165340304
+EA,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.006385571788996458,0.0016802859026938677
+EA,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01882140524685383,-0.012575258500874043
+EA,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.006609049160033464,-0.001689583994448185
+EA,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.008650882169604301,0.00012457114644348621
+EA,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.006966512184590101,-0.0012540759053081274
+EA,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.0020761259365826845,-0.0012633887818083167
+EA,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.004309008829295635,-0.0028455681167542934
+EA,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.00775059312582016,0.0033936535473912954
+EA,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.002767793368548155,-0.0007755777915008366
+EA,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0025679643731564283,-0.0004179813840892166
+EA,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.016410164535045624,0.005298646166920662
+EA,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.005068192258477211,-0.0016780197620391846
+EA,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.020404940471053123,-0.010138003155589104
+EA,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.0065085068345069885,-0.0005517771351151168
+EA,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0014761702623218298,-0.00040885049384087324
+EA,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.01556369662284851,-0.010223538614809513
+EA,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.007332397159188986,-0.003328185761347413
+EA,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.00245555117726326,-6.104580097598955e-05
+EA,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.019718434661626816,-0.014050031080842018
+EA,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.007213314063847065,-0.0006173030124045908
+EA,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0008364486857317388,0.0002834264887496829
+EA,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0009762877598404884,0.0001404777867719531
+EA,reg,B::NAtoms,B,NAtoms,Counts / topology,0.010938592255115509,-0.007291148882359266
+EA,reg,B::NBonds,B,NBonds,Counts / topology,0.012651407159864902,-0.006578446831554174
+EA,reg,B::MolWt,B,MolWt,Counts / topology,0.03875548020005226,0.02661583572626114
+EA,reg,B::LogP,B,LogP,Counts / topology,0.0222869161516428,-0.014310099184513092
+EA,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.026023393496870995,-0.025300350040197372
+EA,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.00962526910007,-0.006805113982409239
+EA,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.022811835631728172,0.008628560230135918
+EA,reg,B::RingCount,B,RingCount,Counts / topology,0.025158343836665154,-0.0003911597596015781
+EA,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.021696938201785088,0.00147445488255471
+EA,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.0036372006870806217,0.0009037117124535143
+EA,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.0030931883957237005,0.0002119684941135347
+EA,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.025244932621717453,0.0012648277916014194
+EA,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0057577393017709255,0.0004352463292889297
+EA,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.00652310810983181,0.00012180055637145415
+EA,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.015442299656569958,0.004189695231616497
+EA,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.03187404200434685,-0.019653981551527977
+EA,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.0242915078997612,-0.022647133097052574
+EA,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.027654385194182396,-0.02174590900540352
+EA,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.020372949540615082,-0.017053216695785522
+EA,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.009375949390232563,0.0014683573972433805
+EA,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.03158260136842728,-0.020732499659061432
+EA,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02375529520213604,-0.005312542896717787
+EA,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01652161031961441,-0.005442970432341099
+EA,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.004733075387775898,-0.00010888366523431614
+EA,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.016214735805988312,0.011151525191962719
+EA,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.018079081550240517,-0.0008937011589296162
+EA,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.008834249339997768,0.0022719325497746468
+EA,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.01420879177749157,0.0020565686281770468
+EA,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.02927316538989544,0.001453871838748455
+EA,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.026203155517578125,-0.025846179574728012
+EA,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.024621648713946342,-0.024010442197322845
+EA,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.023487336933612823,-0.02269342727959156
+EA,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.008241156116127968,-0.001180963241495192
+EA,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.016853664070367813,0.001379383378662169
+EA,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.011873493902385235,0.003079495159909129
+EA,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.013463683426380157,0.00030927459010854363
+EA,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.01859198324382305,0.0028046255465596914
+EA,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.018673326820135117,-0.009156801737844944
+EA,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.007354749832302332,-0.0025293624494224787
+EA,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0036313803866505623,-0.0028069938998669386
+IP,reg,A::NAtoms,A,NAtoms,Counts / topology,0.038841087371110916,-0.03238575905561447
+IP,reg,A::NBonds,A,NBonds,Counts / topology,0.041620150208473206,-0.03163820877671242
+IP,reg,A::MolWt,A,MolWt,Counts / topology,0.13141268491744995,0.06372514367103577
+IP,reg,A::LogP,A,LogP,Counts / topology,0.032333407551050186,-0.0272576455026865
+IP,reg,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.05262413248419762,-0.015645865350961685
+IP,reg,A::NumHDonors,A,NumHDonors,Counts / topology,0.04387688636779785,-0.042891599237918854
+IP,reg,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.022854801267385483,0.0020724856294691563
+IP,reg,A::RingCount,A,RingCount,Counts / topology,0.03641241788864136,-0.03615811839699745
+IP,reg,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.013383529148995876,0.012753235176205635
+IP,reg,A::Asphericity,A,Asphericity,Global shape (RDKit),0.01300046406686306,-0.004228665959089994
+IP,reg,A::Prolateness,A,Prolateness,Global shape (RDKit),0.006109041161835194,-0.0006139608449302614
+IP,reg,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.04030453786253929,0.03998958319425583
+IP,reg,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.004752289038151503,-0.0018897971604019403
+IP,reg,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0022960584610700607,0.00034247402800247073
+IP,reg,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.08002831041812897,0.0019721153657883406
+IP,reg,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.036241158843040466,-0.008803335949778557
+IP,reg,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.18173901736736298,-0.17096887528896332
+IP,reg,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.027923088520765305,-0.016171805560588837
+IP,reg,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.027448907494544983,0.018133696168661118
+IP,reg,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.06893464922904968,-0.06546933948993683
+IP,reg,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.018466858193278313,-0.005082419142127037
+IP,reg,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.025455988943576813,0.012283749878406525
+IP,reg,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.0184214785695076,-0.01183062233030796
+IP,reg,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.011090070940554142,-0.006298594176769257
+IP,reg,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.0075090848840773106,-0.0030500011052936316
+IP,reg,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.020062074065208435,0.01723928563296795
+IP,reg,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.0044775716960430145,-0.0020126518793404102
+IP,reg,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.005504396744072437,0.001004483550786972
+IP,reg,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.0938602015376091,0.07776044309139252
+IP,reg,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.030463282018899918,-0.01901240460574627
+IP,reg,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.1093006581068039,-0.09680238366127014
+IP,reg,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.019321801140904427,-0.006233055144548416
+IP,reg,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.010006618686020374,-0.004723908379673958
+IP,reg,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.04952244833111763,-0.03133648261427879
+IP,reg,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.008421478793025017,-0.004632767755538225
+IP,reg,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0031570892315357924,0.0012127450900152326
+IP,reg,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.06278489530086517,-0.04888558015227318
+IP,reg,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.012233123183250427,-0.008559961803257465
+IP,reg,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0014971012715250254,-0.0009163414360955358
+IP,reg,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.005764056462794542,-0.0029455863405019045
+IP,reg,B::NAtoms,B,NAtoms,Counts / topology,0.007079855538904667,-0.005653115455061197
+IP,reg,B::NBonds,B,NBonds,Counts / topology,0.010731677524745464,-0.008764499798417091
+IP,reg,B::MolWt,B,MolWt,Counts / topology,0.02004898525774479,-0.005948648788034916
+IP,reg,B::LogP,B,LogP,Counts / topology,0.007761566899716854,-0.0036672931164503098
+IP,reg,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.012420871295034885,-0.003995314706116915
+IP,reg,B::NumHDonors,B,NumHDonors,Counts / topology,0.0029095986392349005,-0.002249473938718438
+IP,reg,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.00943268183618784,-0.0011836743215098977
+IP,reg,B::RingCount,B,RingCount,Counts / topology,0.010396730154752731,0.0001734875258989632
+IP,reg,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.009948648512363434,-0.004471440799534321
+IP,reg,B::Asphericity,B,Asphericity,Global shape (RDKit),0.00474135298281908,6.459940777858719e-05
+IP,reg,B::Prolateness,B,Prolateness,Global shape (RDKit),0.003238351782783866,0.00030408939346671104
+IP,reg,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.011137157678604126,-0.004344427492469549
+IP,reg,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0034411184024065733,-0.0001993188780033961
+IP,reg,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0022971651051193476,-8.40148059069179e-05
+IP,reg,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.013206728734076023,-0.004137598909437656
+IP,reg,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.009199895896017551,-0.003860209370031953
+IP,reg,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.011488608084619045,-0.008930107578635216
+IP,reg,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.008067943155765533,-0.005082566756755114
+IP,reg,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.013593871146440506,-0.003884220030158758
+IP,reg,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.00982313510030508,-0.0059172227047383785
+IP,reg,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.01887299306690693,-0.013742243871092796
+IP,reg,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.015112296678125858,-0.006108166184276342
+IP,reg,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.009091797284781933,-0.004545052070170641
+IP,reg,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.006098719779402018,-0.003019152907654643
+IP,reg,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.007560896687209606,-0.0012807680759578943
+IP,reg,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.01072753220796585,-0.004332322161644697
+IP,reg,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.003954554442316294,-0.00035307358484715223
+IP,reg,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.004711068235337734,8.362391236005351e-05
+IP,reg,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.011774862185120583,-0.0032086758874356747
+IP,reg,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.009933632798492908,-0.007235818076878786
+IP,reg,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.011530008167028427,-0.008776876144111156
+IP,reg,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.009877558797597885,-0.007367069832980633
+IP,reg,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.002766556804999709,0.00027903576847165823
+IP,reg,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.013068093918263912,-0.0030024810694158077
+IP,reg,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.0072725508362054825,-0.004707809537649155
+IP,reg,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.005939364433288574,-0.0032742335461080074
+IP,reg,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.016256770119071007,-0.008762137964367867
+IP,reg,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.009862786158919334,-0.0054025850258767605
+IP,reg,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0028206235729157925,0.0007507627015002072
+IP,reg,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.001696352381259203,-0.0008680802420713007
+S1_Character,multi_pred,A::NAtoms,A,NAtoms,Counts / topology,0.005446108989417553,0.0012688259594142437
+S1_Character,multi_pred,A::NBonds,A,NBonds,Counts / topology,0.006247473880648613,0.0017886548303067684
+S1_Character,multi_pred,A::MolWt,A,MolWt,Counts / topology,0.08186870068311691,-0.00310371327213943
+S1_Character,multi_pred,A::LogP,A,LogP,Counts / topology,0.008152281865477562,0.0029339781031012535
+S1_Character,multi_pred,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.012112660333514214,0.0028133310843259096
+S1_Character,multi_pred,A::NumHDonors,A,NumHDonors,Counts / topology,0.012109879404306412,-9.975142165785655e-05
+S1_Character,multi_pred,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.00658795889467001,-0.00035487787681631744
+S1_Character,multi_pred,A::RingCount,A,RingCount,Counts / topology,0.009003667160868645,0.000974541821051389
+S1_Character,multi_pred,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.003673846833407879,-0.0003425074100960046
+S1_Character,multi_pred,A::Asphericity,A,Asphericity,Global shape (RDKit),0.002903820015490055,0.0002580825239419937
+S1_Character,multi_pred,A::Prolateness,A,Prolateness,Global shape (RDKit),0.0014822864904999733,-9.640933058108203e-06
+S1_Character,multi_pred,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.009179451502859592,-0.0016507930122315884
+S1_Character,multi_pred,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.001226954162120819,0.00015509806689806283
+S1_Character,multi_pred,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0007325193146243691,2.0467830836423673e-05
+S1_Character,multi_pred,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.020665787160396576,0.0013880440965294838
+S1_Character,multi_pred,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.007968275807797909,0.00030017452081665397
+S1_Character,multi_pred,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.030692247673869133,0.007088365964591503
+S1_Character,multi_pred,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.005345752928406,0.0004058955528307706
+S1_Character,multi_pred,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.00964906346052885,-0.0008920900290831923
+S1_Character,multi_pred,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.03471577912569046,0.009600990451872349
+S1_Character,multi_pred,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.005218549631536007,-6.647367990808561e-05
+S1_Character,multi_pred,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.008003597147762775,-0.00039804753032512963
+S1_Character,multi_pred,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.004588515497744083,-4.3137646571267396e-05
+S1_Character,multi_pred,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.0029389236588031054,0.00033802390680648386
+S1_Character,multi_pred,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.002976497169584036,-0.0002746902173385024
+S1_Character,multi_pred,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.004969257861375809,-0.0002822927781380713
+S1_Character,multi_pred,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.001386321964673698,0.0002270514378324151
+S1_Character,multi_pred,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0016848401864990592,5.989707278786227e-05
+S1_Character,multi_pred,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.0710911825299263,-0.006422857753932476
+S1_Character,multi_pred,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.00567944161593914,8.469895874441136e-06
+S1_Character,multi_pred,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.014941317960619926,0.002002130961045623
+S1_Character,multi_pred,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.00577893340960145,0.0007138348300941288
+S1_Character,multi_pred,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0020868696738034487,0.0002932227507699281
+S1_Character,multi_pred,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.013598366640508175,-0.0012042360613122582
+S1_Character,multi_pred,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.004314631223678589,-0.0004913327866233885
+S1_Character,multi_pred,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0014039239613339305,0.00033665949013084173
+S1_Character,multi_pred,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.014829475432634354,-0.00017607747577130795
+S1_Character,multi_pred,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.0044189454056322575,-0.00031909332028590143
+S1_Character,multi_pred,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0006568944663740695,1.7728239981806837e-05
+S1_Character,multi_pred,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.002151545137166977,0.00032230830402113497
+S1_Character,multi_pred,B::NAtoms,B,NAtoms,Counts / topology,0.005917547270655632,-0.001285548903979361
+S1_Character,multi_pred,B::NBonds,B,NBonds,Counts / topology,0.007434173487126827,-0.0008114586817100644
+S1_Character,multi_pred,B::MolWt,B,MolWt,Counts / topology,0.019397854804992676,0.0012381704291328788
+S1_Character,multi_pred,B::LogP,B,LogP,Counts / topology,0.007825827226042747,-0.000652710092253983
+S1_Character,multi_pred,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.011324314400553703,-0.0008499611867591739
+S1_Character,multi_pred,B::NumHDonors,B,NumHDonors,Counts / topology,0.0039153010584414005,-0.0010058667976409197
+S1_Character,multi_pred,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.006789577659219503,-0.00029173018992878497
+S1_Character,multi_pred,B::RingCount,B,RingCount,Counts / topology,0.008683141320943832,-0.0005389280850067735
+S1_Character,multi_pred,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.008508062921464443,0.000201147428015247
+S1_Character,multi_pred,B::Asphericity,B,Asphericity,Global shape (RDKit),0.004485200624912977,0.00045416364446282387
+S1_Character,multi_pred,B::Prolateness,B,Prolateness,Global shape (RDKit),0.003005000064149499,0.00048805878031998873
+S1_Character,multi_pred,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.010438475757837296,0.0002949755871668458
+S1_Character,multi_pred,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.0028525465168058872,0.00019769305072259158
+S1_Character,multi_pred,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0019983164966106415,0.00013165124983061105
+S1_Character,multi_pred,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.015447035431861877,-0.0024157569278031588
+S1_Character,multi_pred,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.009515782818198204,-0.0014111199416220188
+S1_Character,multi_pred,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.012520869262516499,-0.003225532127544284
+S1_Character,multi_pred,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.008231260813772678,-0.0013512657023966312
+S1_Character,multi_pred,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.010008524172008038,-0.0008885237039066851
+S1_Character,multi_pred,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.005627394653856754,-0.0003109718963969499
+S1_Character,multi_pred,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.01308897603303194,-0.00167752243578434
+S1_Character,multi_pred,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.013100196607410908,-0.0010660560801625252
+S1_Character,multi_pred,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.00783095695078373,-0.0015598214231431484
+S1_Character,multi_pred,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.005914782639592886,2.7409328140493017e-06
+S1_Character,multi_pred,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.006436116993427277,0.0003341491683386266
+S1_Character,multi_pred,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.010254223830997944,0.0004844717914238572
+S1_Character,multi_pred,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.0032533323392271996,2.279992440890055e-05
+S1_Character,multi_pred,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.004051189869642258,0.00014641635061707348
+S1_Character,multi_pred,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.01801406405866146,-0.0018006458412855864
+S1_Character,multi_pred,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.012366145849227905,-0.0014794905437156558
+S1_Character,multi_pred,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.012044142000377178,-0.00291100493632257
+S1_Character,multi_pred,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.01209587138146162,-0.0001255341776413843
+S1_Character,multi_pred,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0026173207443207502,0.00022945769887883216
+S1_Character,multi_pred,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.01106193196028471,-0.000777534965891391
+S1_Character,multi_pred,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.005433137994259596,-0.0012943906476721168
+S1_Character,multi_pred,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.004348292481154203,7.400538015644997e-05
+S1_Character,multi_pred,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.013381962664425373,-0.0010197835508733988
+S1_Character,multi_pred,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.007898335345089436,-0.00165075296536088
+S1_Character,multi_pred,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.002202266128733754,-0.00046371022472158074
+S1_Character,multi_pred,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0015081745805218816,-0.00021397392265498638
+BS_Character,multi_pred,A::NAtoms,A,NAtoms,Counts / topology,0.01514865830540657,0.004946965258568525
+BS_Character,multi_pred,A::NBonds,A,NBonds,Counts / topology,0.016549455001950264,0.004321157932281494
+BS_Character,multi_pred,A::MolWt,A,MolWt,Counts / topology,0.10237564146518707,-0.0035025491379201412
+BS_Character,multi_pred,A::LogP,A,LogP,Counts / topology,0.012522157281637192,0.0004951595910824835
+BS_Character,multi_pred,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.016715114936232567,0.0006518857553601265
+BS_Character,multi_pred,A::NumHDonors,A,NumHDonors,Counts / topology,0.013828448951244354,0.0005954024381935596
+BS_Character,multi_pred,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.007376516237854958,-0.001508514629676938
+BS_Character,multi_pred,A::RingCount,A,RingCount,Counts / topology,0.015288596041500568,0.002820450346916914
+BS_Character,multi_pred,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.006711395923048258,-0.0010239934781566262
+BS_Character,multi_pred,A::Asphericity,A,Asphericity,Global shape (RDKit),0.004942759405821562,0.0009246398112736642
+BS_Character,multi_pred,A::Prolateness,A,Prolateness,Global shape (RDKit),0.0026699560694396496,0.00041344124474562705
+BS_Character,multi_pred,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.014535988681018353,-0.002456344896927476
+BS_Character,multi_pred,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.002505740849301219,0.00035716808633878827
+BS_Character,multi_pred,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0008735581068322062,-0.0001150361931649968
+BS_Character,multi_pred,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.02509387582540512,-0.001098453882150352
+BS_Character,multi_pred,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.009354792535305023,-0.0002864687121473253
+BS_Character,multi_pred,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.04628937318921089,0.014535577036440372
+BS_Character,multi_pred,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.007054493296891451,0.0005899951793253422
+BS_Character,multi_pred,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.013969860039651394,0.0035681365989148617
+BS_Character,multi_pred,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.05190892890095711,0.016613949090242386
+BS_Character,multi_pred,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.009906331077218056,-0.000567365437746048
+BS_Character,multi_pred,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.01592397131025791,0.0048788851127028465
+BS_Character,multi_pred,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.011462428607046604,0.0019813524559140205
+BS_Character,multi_pred,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.004141052253544331,0.0003276325296610594
+BS_Character,multi_pred,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.004234269727021456,-0.00012413169315550476
+BS_Character,multi_pred,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.009869234636425972,-0.0007811661926098168
+BS_Character,multi_pred,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.003135236445814371,0.0002595640253275633
+BS_Character,multi_pred,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.0021288457792252302,-0.0003368627221789211
+BS_Character,multi_pred,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.06116649508476257,-0.00775459548458457
+BS_Character,multi_pred,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.009500949643552303,0.0011103666620329022
+BS_Character,multi_pred,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.03000258468091488,0.010835226625204086
+BS_Character,multi_pred,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.009296839125454426,0.0005687389057129622
+BS_Character,multi_pred,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.0027046522591263056,0.0007688738405704498
+BS_Character,multi_pred,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.021945172920823097,0.0031227231957018375
+BS_Character,multi_pred,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.010536203160881996,0.0010600173845887184
+BS_Character,multi_pred,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0022013187408447266,-0.0004975573974661529
+BS_Character,multi_pred,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.029544325545430183,0.004744862671941519
+BS_Character,multi_pred,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.011099916882812977,0.001536731724627316
+BS_Character,multi_pred,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0011062915436923504,-0.00011157445987919345
+BS_Character,multi_pred,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0018542297184467316,-0.00017804800882004201
+BS_Character,multi_pred,B::NAtoms,B,NAtoms,Counts / topology,0.013799806125462055,0.002931874245405197
+BS_Character,multi_pred,B::NBonds,B,NBonds,Counts / topology,0.016800865530967712,0.004031744785606861
+BS_Character,multi_pred,B::MolWt,B,MolWt,Counts / topology,0.04702446609735489,0.003831247566267848
+BS_Character,multi_pred,B::LogP,B,LogP,Counts / topology,0.012687169946730137,0.0014678308507427573
+BS_Character,multi_pred,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.02265995927155018,-0.0010787062346935272
+BS_Character,multi_pred,B::NumHDonors,B,NumHDonors,Counts / topology,0.004216062370687723,-0.0007796979043632746
+BS_Character,multi_pred,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.010957232676446438,0.00023922121908981353
+BS_Character,multi_pred,B::RingCount,B,RingCount,Counts / topology,0.015366948209702969,0.0022056428715586662
+BS_Character,multi_pred,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.014895360916852951,0.0010899128392338753
+BS_Character,multi_pred,B::Asphericity,B,Asphericity,Global shape (RDKit),0.0076099964790046215,-0.0009433955419808626
+BS_Character,multi_pred,B::Prolateness,B,Prolateness,Global shape (RDKit),0.005132329650223255,-0.0007156582432799041
+BS_Character,multi_pred,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.017773928120732307,0.0008716273587197065
+BS_Character,multi_pred,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.00506793474778533,-0.0004570448072627187
+BS_Character,multi_pred,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.002960256766527891,4.749645813717507e-05
+BS_Character,multi_pred,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.02167903259396553,0.0008290850091725588
+BS_Character,multi_pred,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.010653158649802208,-0.0026324684731662273
+BS_Character,multi_pred,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.018445312976837158,7.307940541068092e-05
+BS_Character,multi_pred,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.009969627484679222,-0.002284824848175049
+BS_Character,multi_pred,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.01645016297698021,0.00043286048457957804
+BS_Character,multi_pred,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.018183620646595955,0.006174908019602299
+BS_Character,multi_pred,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.026423286646604538,0.002102167345583439
+BS_Character,multi_pred,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.02560414746403694,0.003949844278395176
+BS_Character,multi_pred,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.01561679132282734,0.002730544889345765
+BS_Character,multi_pred,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.010113194584846497,0.0012001260183751583
+BS_Character,multi_pred,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.010722250677645206,0.0021152542904019356
+BS_Character,multi_pred,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.016569573432207108,0.0012975404970347881
+BS_Character,multi_pred,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.005276945419609547,-6.931541429366916e-05
+BS_Character,multi_pred,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.006172277964651585,0.0001270148641197011
+BS_Character,multi_pred,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.014500468969345093,-0.0014474655035883188
+BS_Character,multi_pred,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.015124103985726833,-0.003358786925673485
+BS_Character,multi_pred,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.017729345709085464,-0.0002626434143166989
+BS_Character,multi_pred,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.01310848817229271,-0.002577670384198427
+BS_Character,multi_pred,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.00380486692301929,0.0007725805044174194
+BS_Character,multi_pred,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.02000443823635578,0.003274260088801384
+BS_Character,multi_pred,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.012465429492294788,0.004072885494679213
+BS_Character,multi_pred,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0073604891076684,0.0010418460005894303
+BS_Character,multi_pred,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.028372865170240402,0.006621394772082567
+BS_Character,multi_pred,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.01565687358379364,0.002110806992277503
+BS_Character,multi_pred,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.0037270335014909506,-0.000497267406899482
+BS_Character,multi_pred,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.002182861091569066,0.00029988959431648254
+AB+AB_AA+BB,bin,A::NAtoms,A,NAtoms,Counts / topology,0.05481109395623207,0.006871359888464212
+AB+AB_AA+BB,bin,A::NBonds,A,NBonds,Counts / topology,0.06454930454492569,0.006931227631866932
+AB+AB_AA+BB,bin,A::MolWt,A,MolWt,Counts / topology,0.356313019990921,0.1225794106721878
+AB+AB_AA+BB,bin,A::LogP,A,LogP,Counts / topology,0.08443237841129303,-0.010104598477482796
+AB+AB_AA+BB,bin,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.0818786695599556,0.020192133262753487
+AB+AB_AA+BB,bin,A::NumHDonors,A,NumHDonors,Counts / topology,0.07533501088619232,-0.02074890024960041
+AB+AB_AA+BB,bin,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.04867611080408096,-0.006171943619847298
+AB+AB_AA+BB,bin,A::RingCount,A,RingCount,Counts / topology,0.09860148280858994,-0.027653807774186134
+AB+AB_AA+BB,bin,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.04453003406524658,0.010272334329783916
+AB+AB_AA+BB,bin,A::Asphericity,A,Asphericity,Global shape (RDKit),0.021731626242399216,0.0020639810245484114
+AB+AB_AA+BB,bin,A::Prolateness,A,Prolateness,Global shape (RDKit),0.012719894759356976,0.0016540074720978737
+AB+AB_AA+BB,bin,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.08969876915216446,0.03351123631000519
+AB+AB_AA+BB,bin,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.012373016215860844,0.001628889120183885
+AB+AB_AA+BB,bin,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.0070595573633909225,0.0001724338362691924
+AB+AB_AA+BB,bin,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.11268148571252823,-0.004628439899533987
+AB+AB_AA+BB,bin,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.05506439507007599,0.0090360501781106
+AB+AB_AA+BB,bin,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.23752252757549286,-0.011832226999104023
+AB+AB_AA+BB,bin,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.04564853385090828,0.013971502892673016
+AB+AB_AA+BB,bin,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.09926023334264755,0.04429519176483154
+AB+AB_AA+BB,bin,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.17190198600292206,0.005331376101821661
+AB+AB_AA+BB,bin,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.04910232871770859,0.00456067081540823
+AB+AB_AA+BB,bin,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.0811116099357605,0.0286781657487154
+AB+AB_AA+BB,bin,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.0528402104973793,0.009602371603250504
+AB+AB_AA+BB,bin,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.02074640616774559,-0.003019723342731595
+AB+AB_AA+BB,bin,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.026668086647987366,0.0023648811038583517
+AB+AB_AA+BB,bin,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.05942338705062866,0.021004002541303635
+AB+AB_AA+BB,bin,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.019748574122786522,0.0018943821778520942
+AB+AB_AA+BB,bin,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.016777880489826202,0.0003626854158937931
+AB+AB_AA+BB,bin,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.2026957869529724,0.06924892216920853
+AB+AB_AA+BB,bin,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.050643183290958405,0.006876504980027676
+AB+AB_AA+BB,bin,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.15600992739200592,8.32949299365282e-05
+AB+AB_AA+BB,bin,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.047643374651670456,0.004960291553288698
+AB+AB_AA+BB,bin,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.014604650437831879,-0.0029212902300059795
+AB+AB_AA+BB,bin,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.09581957757472992,0.0228755883872509
+AB+AB_AA+BB,bin,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.04974106326699257,0.005003889091312885
+AB+AB_AA+BB,bin,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.012793057598173618,0.003684869734570384
+AB+AB_AA+BB,bin,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.1307247132062912,0.036898624151945114
+AB+AB_AA+BB,bin,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.05331921949982643,0.015417016111314297
+AB+AB_AA+BB,bin,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.005717945285141468,-0.00046528730308637023
+AB+AB_AA+BB,bin,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.009925597347319126,-0.001893291831947863
+AB+AB_AA+BB,bin,B::NAtoms,B,NAtoms,Counts / topology,0.04574766755104065,-0.015017454512417316
+AB+AB_AA+BB,bin,B::NBonds,B,NBonds,Counts / topology,0.060039740055799484,-0.008509378880262375
+AB+AB_AA+BB,bin,B::MolWt,B,MolWt,Counts / topology,0.22571083903312683,0.09212473779916763
+AB+AB_AA+BB,bin,B::LogP,B,LogP,Counts / topology,0.06765783578157425,-0.01750071905553341
+AB+AB_AA+BB,bin,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.1254434734582901,-0.0661039650440216
+AB+AB_AA+BB,bin,B::NumHDonors,B,NumHDonors,Counts / topology,0.030047811567783356,-0.011389229446649551
+AB+AB_AA+BB,bin,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.07554378360509872,0.04179614409804344
+AB+AB_AA+BB,bin,B::RingCount,B,RingCount,Counts / topology,0.08585280179977417,0.005601389333605766
+AB+AB_AA+BB,bin,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.08623947948217392,0.01700090430676937
+AB+AB_AA+BB,bin,B::Asphericity,B,Asphericity,Global shape (RDKit),0.04061545804142952,0.01020097266882658
+AB+AB_AA+BB,bin,B::Prolateness,B,Prolateness,Global shape (RDKit),0.02665046975016594,0.006319519132375717
+AB+AB_AA+BB,bin,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.10113300383090973,0.01623796485364437
+AB+AB_AA+BB,bin,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.028358949348330498,0.008966081775724888
+AB+AB_AA+BB,bin,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.01802149787545204,0.004124224651604891
+AB+AB_AA+BB,bin,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.1377788931131363,-0.04968557879328728
+AB+AB_AA+BB,bin,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.07284923642873764,-0.03324715793132782
+AB+AB_AA+BB,bin,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.11614920943975449,-0.05020108073949814
+AB+AB_AA+BB,bin,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.06597227603197098,-0.03333749249577522
+AB+AB_AA+BB,bin,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.09890484809875488,-0.04171212017536163
+AB+AB_AA+BB,bin,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.08723817020654678,0.03810088336467743
+AB+AB_AA+BB,bin,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.1489948332309723,-0.052115343511104584
+AB+AB_AA+BB,bin,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.1367790549993515,-0.009169872850179672
+AB+AB_AA+BB,bin,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.08581256121397018,0.0026637925766408443
+AB+AB_AA+BB,bin,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.055474452674388885,0.004683094099164009
+AB+AB_AA+BB,bin,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.05993280187249184,0.030271699652075768
+AB+AB_AA+BB,bin,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.09495057165622711,0.0074116927571594715
+AB+AB_AA+BB,bin,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.032291755080223083,0.012938515283167362
+AB+AB_AA+BB,bin,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.03967132791876793,0.011589978821575642
+AB+AB_AA+BB,bin,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.10710697621107101,-0.03750188648700714
+AB+AB_AA+BB,bin,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.07750942558050156,-0.04290980100631714
+AB+AB_AA+BB,bin,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.10966922342777252,-0.05531449243426323
+AB+AB_AA+BB,bin,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.07629995793104172,-0.045288048684597015
+AB+AB_AA+BB,bin,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.02532040886580944,-0.001512816990725696
+AB+AB_AA+BB,bin,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.09301945567131042,0.010391096584498882
+AB+AB_AA+BB,bin,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.06720884889364243,0.029208043590188026
+AB+AB_AA+BB,bin,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.04236302897334099,0.005771824158728123
+AB+AB_AA+BB,bin,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.13165567815303802,0.0285837110131979
+AB+AB_AA+BB,bin,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.08528745174407959,-0.006020145490765572
+AB+AB_AA+BB,bin,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.02377890609204769,-0.008797758258879185
+AB+AB_AA+BB,bin,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.012583919800817966,-0.0028031696565449238
+AB+AB+A_AB+AA+B,bin,A::NAtoms,A,NAtoms,Counts / topology,0.09579967707395554,0.015714047476649284
+AB+AB+A_AB+AA+B,bin,A::NBonds,A,NBonds,Counts / topology,0.11376923322677612,0.02032344602048397
+AB+AB+A_AB+AA+B,bin,A::MolWt,A,MolWt,Counts / topology,0.5158070921897888,-0.0978824645280838
+AB+AB+A_AB+AA+B,bin,A::LogP,A,LogP,Counts / topology,0.1340179145336151,0.032933976501226425
+AB+AB+A_AB+AA+B,bin,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.14058800041675568,-0.04127009958028793
+AB+AB+A_AB+AA+B,bin,A::NumHDonors,A,NumHDonors,Counts / topology,0.11210573464632034,0.08905937522649765
+AB+AB+A_AB+AA+B,bin,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.08426760882139206,0.034604135900735855
+AB+AB+A_AB+AA+B,bin,A::RingCount,A,RingCount,Counts / topology,0.16201476752758026,0.0967692881822586
+AB+AB+A_AB+AA+B,bin,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.06894463300704956,-0.02228184975683689
+AB+AB+A_AB+AA+B,bin,A::Asphericity,A,Asphericity,Global shape (RDKit),0.03782815858721733,0.003562626428902149
+AB+AB+A_AB+AA+B,bin,A::Prolateness,A,Prolateness,Global shape (RDKit),0.022003160789608955,-0.0020978262182325125
+AB+AB+A_AB+AA+B,bin,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.15056288242340088,-0.08266657590866089
+AB+AB+A_AB+AA+B,bin,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.019563352689146996,0.0008038567029871047
+AB+AB+A_AB+AA+B,bin,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.009757939726114273,-0.001445629051886499
+AB+AB+A_AB+AA+B,bin,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.19620826840400696,0.012002287432551384
+AB+AB+A_AB+AA+B,bin,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.09082873165607452,-0.009841986931860447
+AB+AB+A_AB+AA+B,bin,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.41323521733283997,0.16526325047016144
+AB+AB+A_AB+AA+B,bin,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.07474016398191452,-0.002278113504871726
+AB+AB+A_AB+AA+B,bin,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.16452465951442719,-0.10382083803415298
+AB+AB+A_AB+AA+B,bin,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.2454182505607605,0.08517996966838837
+AB+AB+A_AB+AA+B,bin,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.08043410629034042,0.01840687356889248
+AB+AB+A_AB+AA+B,bin,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.12058715522289276,-0.045283664017915726
+AB+AB+A_AB+AA+B,bin,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.08135083317756653,0.01136512029916048
+AB+AB+A_AB+AA+B,bin,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.03851085528731346,0.0154139194637537
+AB+AB+A_AB+AA+B,bin,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.037677012383937836,0.006827897857874632
+AB+AB+A_AB+AA+B,bin,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.1029210165143013,-0.05286029353737831
+AB+AB+A_AB+AA+B,bin,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.02713320590555668,0.0005478636012412608
+AB+AB+A_AB+AA+B,bin,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.023291904479265213,-0.0026387961115688086
+AB+AB+A_AB+AA+B,bin,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.3434504568576813,-0.20487076044082642
+AB+AB+A_AB+AA+B,bin,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.078382708132267,0.0025503176730126143
+AB+AB+A_AB+AA+B,bin,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.2716594636440277,0.09325385838747025
+AB+AB+A_AB+AA+B,bin,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.07422396540641785,-0.005673926789313555
+AB+AB+A_AB+AA+B,bin,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.02566160075366497,0.004070851486176252
+AB+AB+A_AB+AA+B,bin,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.14436091482639313,0.04285481944680214
+AB+AB+A_AB+AA+B,bin,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.06581420451402664,0.02170303277671337
+AB+AB+A_AB+AA+B,bin,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.018541045486927032,-0.005417123436927795
+AB+AB+A_AB+AA+B,bin,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.18574701249599457,0.06344793736934662
+AB+AB+A_AB+AA+B,bin,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.07371530681848526,0.0048535289242863655
+AB+AB+A_AB+AA+B,bin,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.010167434811592102,0.002787216566503048
+AB+AB+A_AB+AA+B,bin,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.015429386869072914,0.0016454418655484915
+AB+AB+A_AB+AA+B,bin,B::NAtoms,B,NAtoms,Counts / topology,0.06045432388782501,-0.019601868465542793
+AB+AB+A_AB+AA+B,bin,B::NBonds,B,NBonds,Counts / topology,0.09131894260644913,-0.03630591556429863
+AB+AB+A_AB+AA+B,bin,B::MolWt,B,MolWt,Counts / topology,0.29258525371551514,-0.07130680233240128
+AB+AB+A_AB+AA+B,bin,B::LogP,B,LogP,Counts / topology,0.08255910873413086,-0.026225905865430832
+AB+AB+A_AB+AA+B,bin,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.14960721135139465,0.043396756052970886
+AB+AB+A_AB+AA+B,bin,B::NumHDonors,B,NumHDonors,Counts / topology,0.033222123980522156,-0.004039555788040161
+AB+AB+A_AB+AA+B,bin,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.09310951828956604,-0.05267511308193207
+AB+AB+A_AB+AA+B,bin,B::RingCount,B,RingCount,Counts / topology,0.11944680660963058,-0.038327693939208984
+AB+AB+A_AB+AA+B,bin,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.11615831404924393,0.002978801028802991
+AB+AB+A_AB+AA+B,bin,B::Asphericity,B,Asphericity,Global shape (RDKit),0.0583329014480114,-0.006704229861497879
+AB+AB+A_AB+AA+B,bin,B::Prolateness,B,Prolateness,Global shape (RDKit),0.039466917514801025,-0.001197042060084641
+AB+AB+A_AB+AA+B,bin,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.1354290246963501,0.016127970069646835
+AB+AB+A_AB+AA+B,bin,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.041002057492733,-0.00874149240553379
+AB+AB+A_AB+AA+B,bin,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.024198301136493683,-0.005463391542434692
+AB+AB+A_AB+AA+B,bin,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.17379213869571686,-0.004797717556357384
+AB+AB+A_AB+AA+B,bin,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.09261094033718109,0.0011412303429096937
+AB+AB+A_AB+AA+B,bin,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.13344350457191467,-0.038607269525527954
+AB+AB+A_AB+AA+B,bin,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.0768624022603035,-0.01060892827808857
+AB+AB+A_AB+AA+B,bin,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.13749828934669495,0.0553288459777832
+AB+AB+A_AB+AA+B,bin,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.12530730664730072,-0.08812370896339417
+AB+AB+A_AB+AA+B,bin,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.1958177238702774,0.027211511507630348
+AB+AB+A_AB+AA+B,bin,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.18711118400096893,0.010971277952194214
+AB+AB+A_AB+AA+B,bin,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.12225112318992615,-0.037229832261800766
+AB+AB+A_AB+AA+B,bin,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.07859694957733154,-0.01832524500787258
+AB+AB+A_AB+AA+B,bin,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.08496850728988647,-0.04006229713559151
+AB+AB+A_AB+AA+B,bin,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.13053792715072632,0.018041299656033516
+AB+AB+A_AB+AA+B,bin,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.04430472478270531,-0.016506917774677277
+AB+AB+A_AB+AA+B,bin,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.05313130095601082,-0.014972731471061707
+AB+AB+A_AB+AA+B,bin,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.14253278076648712,0.01521141268312931
+AB+AB+A_AB+AA+B,bin,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.09189821779727936,-0.02220950461924076
+AB+AB+A_AB+AA+B,bin,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.1224970892071724,-0.025337928906083107
+AB+AB+A_AB+AA+B,bin,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.08144068717956543,-0.02222372777760029
+AB+AB+A_AB+AA+B,bin,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.033818911761045456,-0.00038383249193429947
+AB+AB+A_AB+AA+B,bin,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.14488345384597778,-0.06363892555236816
+AB+AB+A_AB+AA+B,bin,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.09352487325668335,-0.05338938534259796
+AB+AB+A_AB+AA+B,bin,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.0575559027493,-0.004418550059199333
+AB+AB+A_AB+AA+B,bin,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.20011505484580994,-0.09200359880924225
+AB+AB+A_AB+AA+B,bin,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.12250077724456787,-0.023363322019577026
+AB+AB+A_AB+AA+B,bin,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.03314455971121788,0.005024314858019352
+AB+AB+A_AB+AA+B,bin,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.018441053107380867,-0.010265872813761234
+AB+AB+B_AB+BB+A,bin,A::NAtoms,A,NAtoms,Counts / topology,0.06867094337940216,-0.034801214933395386
+AB+AB+B_AB+BB+A,bin,A::NBonds,A,NBonds,Counts / topology,0.08071953058242798,-0.039968330413103104
+AB+AB+B_AB+BB+A,bin,A::MolWt,A,MolWt,Counts / topology,0.40534675121307373,-0.1603248417377472
+AB+AB+B_AB+BB+A,bin,A::LogP,A,LogP,Counts / topology,0.08076106756925583,-0.013951445929706097
+AB+AB+B_AB+BB+A,bin,A::NumRotBonds,A,NumRotBonds,Counts / topology,0.10695292055606842,0.0001363854098599404
+AB+AB+B_AB+BB+A,bin,A::NumHDonors,A,NumHDonors,Counts / topology,0.10710660368204117,-0.05460372194647789
+AB+AB+B_AB+BB+A,bin,A::NumHAcceptors,A,NumHAcceptors,Counts / topology,0.05761529877781868,-0.02037929929792881
+AB+AB+B_AB+BB+A,bin,A::RingCount,A,RingCount,Counts / topology,0.100690558552742,-0.04794609174132347
+AB+AB+B_AB+BB+A,bin,A::RadiusOfGyration,A,RadiusOfGyration,Global shape (RDKit),0.04606524482369423,0.002286402741447091
+AB+AB+B_AB+BB+A,bin,A::Asphericity,A,Asphericity,Global shape (RDKit),0.02998366951942444,-0.008692949078977108
+AB+AB+B_AB+BB+A,bin,A::Prolateness,A,Prolateness,Global shape (RDKit),0.016318483278155327,-0.001486473367549479
+AB+AB+B_AB+BB+A,bin,"A::RadiusOfGyration(QM,vac)",A,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.0896138921380043,0.017059313133358955
+AB+AB+B_AB+BB+A,bin,"A::Asphericity(QM,vac)",A,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.01516666915267706,-0.004456029739230871
+AB+AB+B_AB+BB+A,bin,"A::Prolateness(QM,vac)",A,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.008288792334496975,0.0013003848725929856
+AB+AB+B_AB+BB+A,bin,"A::HOMO(QM,vac)",A,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.14643657207489014,-0.000367706292308867
+AB+AB+B_AB+BB+A,bin,"A::LUMO(QM,vac)",A,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.07305729389190674,-0.006922276224941015
+AB+AB+B_AB+BB+A,bin,"A::IP(QM,vac)",A,"IP(QM,vac)",Orbital / energetics (vacuum),0.2834257483482361,-0.15122871100902557
+AB+AB+B_AB+BB+A,bin,"A::EA(QM,vac)",A,"EA(QM,vac)",Orbital / energetics (vacuum),0.05741529539227486,-0.026517067104578018
+AB+AB+B_AB+BB+A,bin,"A::S1_Excitation_energy(QM,vac)",A,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.09334742277860641,0.018260275945067406
+AB+AB+B_AB+BB+A,bin,"A::S1_Oscillator_Strength(QM,vac)",A,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.21329157054424286,-0.11493773758411407
+AB+AB+B_AB+BB+A,bin,"A::S1_Is_HOMO-LUMO(QM,vac)",A,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.06118731573224068,-0.027861105278134346
+AB+AB+B_AB+BB+A,bin,"A::BS_Excitation_energy(QM,vac)",A,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.0966453030705452,-0.008672365918755531
+AB+AB+B_AB+BB+A,bin,"A::BS_Oscillator_Strength(QM,vac)",A,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.06858460605144501,-0.03675014525651932
+AB+AB+B_AB+BB+A,bin,"A::BS_State_Number(QM,vac)",A,"BS_State_Number(QM,vac)",Excited states (vacuum),0.026532063260674477,-0.009712351486086845
+AB+AB+B_AB+BB+A,bin,"A::BS_Is_HOMO-LUMO(QM,vac)",A,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.030652720481157303,-0.012538352981209755
+AB+AB+B_AB+BB+A,bin,"A::RadiusOfGyration(QM,dcm)",A,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.0655425488948822,0.011000347323715687
+AB+AB+B_AB+BB+A,bin,"A::Asphericity(QM,dcm)",A,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.02107044868171215,-0.004661937244236469
+AB+AB+B_AB+BB+A,bin,"A::Prolateness(QM,dcm)",A,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.019121915102005005,0.0023639239370822906
+AB+AB+B_AB+BB+A,bin,"A::HOMO(QM,dcm)",A,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.21807973086833954,0.07045120000839233
+AB+AB+B_AB+BB+A,bin,"A::LUMO(QM,dcm)",A,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.06835947930812836,-0.02033618837594986
+AB+AB+B_AB+BB+A,bin,"A::IP(QM,dcm)",A,"IP(QM,dcm)",Orbital / energetics (solvent),0.21614281833171844,-0.10210534185171127
+AB+AB+B_AB+BB+A,bin,"A::EA(QM,dcm)",A,"EA(QM,dcm)",Orbital / energetics (solvent),0.055630963295698166,-0.007471197284758091
+AB+AB+B_AB+BB+A,bin,"A::Solvation_energy(QM,dcm)",A,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.02031875029206276,-0.00019744089513551444
+AB+AB+B_AB+BB+A,bin,"A::S1_Excitation_energy(QM,dcm)",A,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.13923779129981995,-0.09792276471853256
+AB+AB+B_AB+BB+A,bin,"A::S1_Oscillator_Strength(QM,dcm)",A,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.0637035146355629,-0.03703457489609718
+AB+AB+B_AB+BB+A,bin,"A::S1_Is_HOMO-LUMO(QM,dcm)",A,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.014428645372390747,-0.001927900011651218
+AB+AB+B_AB+BB+A,bin,"A::BS_Excitation_energy(QM,dcm)",A,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.20469404757022858,-0.15129713714122772
+AB+AB+B_AB+BB+A,bin,"A::BS_Oscillator_Strength(QM,dcm)",A,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.07296118140220642,-0.0417364202439785
+AB+AB+B_AB+BB+A,bin,"A::BS_State_Number(QM,dcm)",A,"BS_State_Number(QM,dcm)",Excited states (solvent),0.006497426424175501,-0.0021839176770299673
+AB+AB+B_AB+BB+A,bin,"A::BS_Is_HOMO-LUMO(QM,dcm)",A,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.01138921920210123,0.001406144700013101
+AB+AB+B_AB+BB+A,bin,B::NAtoms,B,NAtoms,Counts / topology,0.07061240822076797,0.04412036016583443
+AB+AB+B_AB+BB+A,bin,B::NBonds,B,NBonds,Counts / topology,0.09150707721710205,0.04566197097301483
+AB+AB+B_AB+BB+A,bin,B::MolWt,B,MolWt,Counts / topology,0.30432644486427307,-0.11704699695110321
+AB+AB+B_AB+BB+A,bin,B::LogP,B,LogP,Counts / topology,0.10117234289646149,0.05973518639802933
+AB+AB+B_AB+BB+A,bin,B::NumRotBonds,B,NumRotBonds,Counts / topology,0.2035321295261383,0.08228520303964615
+AB+AB+B_AB+BB+A,bin,B::NumHDonors,B,NumHDonors,Counts / topology,0.04601307958364487,0.028751511126756668
+AB+AB+B_AB+BB+A,bin,B::NumHAcceptors,B,NumHAcceptors,Counts / topology,0.1004718691110611,-0.029788626357913017
+AB+AB+B_AB+BB+A,bin,B::RingCount,B,RingCount,Counts / topology,0.09563984721899033,0.029019679874181747
+AB+AB+B_AB+BB+A,bin,B::RadiusOfGyration,B,RadiusOfGyration,Global shape (RDKit),0.10221268236637115,-0.04063079506158829
+AB+AB+B_AB+BB+A,bin,B::Asphericity,B,Asphericity,Global shape (RDKit),0.059057265520095825,-0.01154252514243126
+AB+AB+B_AB+BB+A,bin,B::Prolateness,B,Prolateness,Global shape (RDKit),0.03747744858264923,-0.010083155706524849
+AB+AB+B_AB+BB+A,bin,"B::RadiusOfGyration(QM,vac)",B,"RadiusOfGyration(QM,vac)",Orbital / energetics (vacuum),0.12250291556119919,-0.052585918456315994
+AB+AB+B_AB+BB+A,bin,"B::Asphericity(QM,vac)",B,"Asphericity(QM,vac)",Orbital / energetics (vacuum),0.031655892729759216,-0.00764387147501111
+AB+AB+B_AB+BB+A,bin,"B::Prolateness(QM,vac)",B,"Prolateness(QM,vac)",Orbital / energetics (vacuum),0.02139793336391449,-0.002280217595398426
+AB+AB+B_AB+BB+A,bin,"B::HOMO(QM,vac)",B,"HOMO(QM,vac)",Orbital / energetics (vacuum),0.21080826222896576,0.10028557479381561
+AB+AB+B_AB+BB+A,bin,"B::LUMO(QM,vac)",B,"LUMO(QM,vac)",Orbital / energetics (vacuum),0.10693484544754028,0.06422359496355057
+AB+AB+B_AB+BB+A,bin,"B::IP(QM,vac)",B,"IP(QM,vac)",Orbital / energetics (vacuum),0.19295457005500793,0.13985580205917358
+AB+AB+B_AB+BB+A,bin,"B::EA(QM,vac)",B,"EA(QM,vac)",Orbital / energetics (vacuum),0.1061667948961258,0.07711493223905563
+AB+AB+B_AB+BB+A,bin,"B::S1_Excitation_energy(QM,vac)",B,"S1_Excitation_energy(QM,vac)",Excited states (vacuum),0.14178085327148438,0.02807268314063549
+AB+AB+B_AB+BB+A,bin,"B::S1_Oscillator_Strength(QM,vac)",B,"S1_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.11210315674543381,0.010287451557815075
+AB+AB+B_AB+BB+A,bin,"B::S1_Is_HOMO-LUMO(QM,vac)",B,"S1_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.20165377855300903,0.07211077213287354
+AB+AB+B_AB+BB+A,bin,"B::BS_Excitation_energy(QM,vac)",B,"BS_Excitation_energy(QM,vac)",Excited states (vacuum),0.18474656343460083,0.008455926552414894
+AB+AB+B_AB+BB+A,bin,"B::BS_Oscillator_Strength(QM,vac)",B,"BS_Oscillator_Strength(QM,vac)",Excited states (vacuum),0.1028115525841713,0.031237216666340828
+AB+AB+B_AB+BB+A,bin,"B::BS_State_Number(QM,vac)",B,"BS_State_Number(QM,vac)",Excited states (vacuum),0.08122190088033676,0.007939359173178673
+AB+AB+B_AB+BB+A,bin,"B::BS_Is_HOMO-LUMO(QM,vac)",B,"BS_Is_HOMO-LUMO(QM,vac)",Excited states (vacuum),0.06976927071809769,-0.01829800382256508
+AB+AB+B_AB+BB+A,bin,"B::RadiusOfGyration(QM,dcm)",B,"RadiusOfGyration(QM,dcm)",Orbital / energetics (solvent),0.11908020824193954,-0.03843725845217705
+AB+AB+B_AB+BB+A,bin,"B::Asphericity(QM,dcm)",B,"Asphericity(QM,dcm)",Orbital / energetics (solvent),0.0341319777071476,-0.007839594036340714
+AB+AB+B_AB+BB+A,bin,"B::Prolateness(QM,dcm)",B,"Prolateness(QM,dcm)",Orbital / energetics (solvent),0.04503284767270088,-0.00706028426066041
+AB+AB+B_AB+BB+A,bin,"B::HOMO(QM,dcm)",B,"HOMO(QM,dcm)",Orbital / energetics (solvent),0.1652437150478363,0.05576019734144211
+AB+AB+B_AB+BB+A,bin,"B::LUMO(QM,dcm)",B,"LUMO(QM,dcm)",Orbital / energetics (solvent),0.13273020088672638,0.10749544203281403
+AB+AB+B_AB+BB+A,bin,"B::IP(QM,dcm)",B,"IP(QM,dcm)",Orbital / energetics (solvent),0.17811056971549988,0.1358775645494461
+AB+AB+B_AB+BB+A,bin,"B::EA(QM,dcm)",B,"EA(QM,dcm)",Orbital / energetics (solvent),0.13152453303337097,0.11221502721309662
+AB+AB+B_AB+BB+A,bin,"B::Solvation_energy(QM,dcm)",B,"Solvation_energy(QM,dcm)",Orbital / energetics (solvent),0.03874940797686577,0.0024489632342010736
+AB+AB+B_AB+BB+A,bin,"B::S1_Excitation_energy(QM,dcm)",B,"S1_Excitation_energy(QM,dcm)",Excited states (solvent),0.1168525367975235,0.04534854739904404
+AB+AB+B_AB+BB+A,bin,"B::S1_Oscillator_Strength(QM,dcm)",B,"S1_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.07384286820888519,-0.007087705656886101
+AB+AB+B_AB+BB+A,bin,"B::S1_Is_HOMO-LUMO(QM,dcm)",B,"S1_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.04735405370593071,-0.0077263591811060905
+AB+AB+B_AB+BB+A,bin,"B::BS_Excitation_energy(QM,dcm)",B,"BS_Excitation_energy(QM,dcm)",Excited states (solvent),0.16007141768932343,0.039001256227493286
+AB+AB+B_AB+BB+A,bin,"B::BS_Oscillator_Strength(QM,dcm)",B,"BS_Oscillator_Strength(QM,dcm)",Excited states (solvent),0.10265737026929855,0.034212078899145126
+AB+AB+B_AB+BB+A,bin,"B::BS_State_Number(QM,dcm)",B,"BS_State_Number(QM,dcm)",Excited states (solvent),0.025679325684905052,0.012427352368831635
+AB+AB+B_AB+BB+A,bin,"B::BS_Is_HOMO-LUMO(QM,dcm)",B,"BS_Is_HOMO-LUMO(QM,dcm)",Excited states (solvent),0.023920530453324318,0.015650104731321335

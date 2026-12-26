@@ -1,0 +1,33 @@
+validation n 943 lowest-quarter limit 0.0180 good pairs 202 base rate 0.214
+test n 126 lowest-quarter limit 0.0253 good pairs 28 base rate 0.222
+      part                                              rule  hit@5  osc@5  hit@10  osc@10  hit@20  osc@20  hit@50  osc@50
+validation                         all pairs (random choice)  0.214  0.091   0.214   0.091   0.214   0.091   0.214   0.091
+validation               framework (front, compromise score)  0.400  0.037   0.310   0.047   0.345   0.046   0.308   0.044
+validation                    compromise score without front  0.400  0.037   0.310   0.047   0.235   0.050   0.290   0.048
+validation                          oscillator strength only  0.000  0.016   0.200   0.015   0.250   0.025   0.360   0.024
+validation       class 2 predicted, then oscillator strength  0.200  0.038   0.200   0.040   0.300   0.040   0.400   0.035
+validation     property Pareto (2 objectives), equal weights  0.200  0.040   0.200   0.053   0.300   0.045   0.400   0.039
+validation           properties + dropout uncertainty Pareto  0.340  0.041   0.330   0.043   0.340   0.043   0.366   0.045
+validation              weighted geometric mean (properties)  0.200  0.038   0.200   0.041   0.350   0.037   0.420   0.035
+validation weighted geometric mean (properties + confidence)  0.400  0.037   0.330   0.046   0.275   0.050   0.316   0.053
+validation                                   confidence only  0.400  0.043   0.240   0.069   0.255   0.087   0.230   0.097
+      test                         all pairs (random choice)  0.222  0.081   0.222   0.081   0.222   0.081   0.222   0.081
+      test               framework (front, compromise score)  0.160  0.051   0.240   0.043   0.245   0.044   0.284   0.046
+      test                    compromise score without front  0.040  0.058   0.300   0.042   0.235   0.047   0.292   0.045
+      test                          oscillator strength only  0.000  0.064   0.300   0.048   0.250   0.044   0.340   0.039
+      test       class 2 predicted, then oscillator strength  0.200  0.046   0.300   0.042   0.350   0.039   0.360   0.040
+      test     property Pareto (2 objectives), equal weights  0.200  0.045   0.100   0.048   0.300   0.041   0.360   0.042
+      test           properties + dropout uncertainty Pareto  0.280  0.051   0.410   0.044   0.340   0.043   0.346   0.045
+      test              weighted geometric mean (properties)  0.200  0.046   0.300   0.042   0.350   0.039   0.360   0.041
+      test weighted geometric mean (properties + confidence)  0.280  0.048   0.310   0.041   0.235   0.049   0.286   0.046
+      test                                   confidence only  0.200  0.053   0.260   0.049   0.185   0.056   0.198   0.060
+validation monomers 17
+hit@20, framework minus rule, random 11 of the validation monomers (median, 5-95%)
+   compromise score without front [0.15, 0.0, 0.25]
+   oscillator strength only [0.1, -0.05, 0.2]
+   class 2 predicted, then oscillator strength [0.0, -0.2, 0.15]
+   property Pareto (2 objectives), equal weights [0.05, -0.15, 0.15]
+   properties + dropout uncertainty Pareto [0.05, -0.1, 0.2]
+   weighted geometric mean (properties) [-0.05, -0.2, 0.1]
+   weighted geometric mean (properties + confidence) [0.1, -0.15, 0.25]
+   confidence only [0.1, -0.05, 0.2]

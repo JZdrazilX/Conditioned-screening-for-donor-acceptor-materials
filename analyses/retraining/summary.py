@@ -12,7 +12,7 @@ class Run:
         s.name = name; Z = s.Z = dict(np.load(O / f"eval/{name}.npz")); nm = [str(x) for x in Z["names"]]; bf = np.array([str(f).split("::", 1)[1] for f in Z["feats"]])
         s.pairs = np.array([f"d{int(a)}_a{int(b)}" for a, b in Z["pair"]]); s.core = [nm.index(t) for t in CORE_N]; s.io = nm.index("S1_Oscillator_Strength"); ic = nm[8:10].index("S1_Character")
         s.osc = Z["reg"][:, s.io]; pm = Z["pm"][:, ic]; s.pc = pm.argmax(1) == 1; s.P2 = .85 * s.pc + .15 * pm[:, 1]; s.yo = Z["yr"][:, s.io]; s.yc = Z["ym"][:, ic] == 2
-        A = np.abs(Z["ig"]); L = np.argsort(-A, 2, kind="stable")[:, :, :3]; G = np.argsort(-A.mean(0), 1, kind="stable")[:, :3]
+        A = np.abs(Z["ig"]); L = np.argsort(-A, 2, kind="stable")[:, :, :3]; G = np.argsort(-A[Z["split"] == "val"].mean(0), 1, kind="stable")[:, :3]      # global background: validation pairs only
         s.ov = np.array([[len(set(bf[L[i, t]]) & set(bf[G[t]])) / len(set(bf[L[i, t]])) for t in range(13)] for i in range(len(L))])
         s.ood = np.exp(-np.maximum(0, Z["ood"][:, 0] / Z["ood"][:, 1] - 1) / .75); s.MC = Z["mcstd"]; s.sel = {"val": Z["split"] == "val", "test": Z["split"] == "test"}
         s.mae = {p: np.abs(Z["reg"] - Z["yr"])[m].mean() for p, m in s.sel.items()}

@@ -1,0 +1,157 @@
+audit_group,target_name,mean_abs_prediction_delta
+remove graph branch,S1_Excitation_Energy,0.6927043858161028
+remove graph branch,S1_Oscillator_Strength,0.46174213008941295
+remove graph branch,S1_Dominant_Omega,0.5654774500987436
+remove graph branch,BS_Excitation_Energy,0.5981693591444515
+remove graph branch,BS_Oscillator_Strength,0.2657683869055448
+remove graph branch,BS_Dominant_Omega,0.5153301922665674
+remove graph branch,EA,0.7189337628264443
+remove graph branch,IP,0.7126354003129557
+remove graph branch,S1_Character__pred_conf,0.6535280779841596
+remove graph branch,BS_Character__pred_conf,0.5178416950958026
+remove graph branch,AB+AB_AA+BB,0.3374283083676028
+remove graph branch,AB+AB+A_AB+AA+B,0.45121553164145345
+remove graph branch,AB+AB+B_AB+BB+A,0.4149481327384552
+tabular signal -> mean baseline,S1_Excitation_Energy,0.6219817411355982
+tabular signal -> mean baseline,S1_Oscillator_Strength,0.4093565773989211
+tabular signal -> mean baseline,S1_Dominant_Omega,0.45226054024721635
+tabular signal -> mean baseline,BS_Excitation_Energy,0.7065318401898963
+tabular signal -> mean baseline,BS_Oscillator_Strength,0.2622401013986177
+tabular signal -> mean baseline,BS_Dominant_Omega,0.4765099680183548
+tabular signal -> mean baseline,EA,0.37227950394469633
+tabular signal -> mean baseline,IP,0.8673946910546668
+tabular signal -> mean baseline,S1_Character__pred_conf,0.08497757876285945
+tabular signal -> mean baseline,BS_Character__pred_conf,0.17943960131162803
+tabular signal -> mean baseline,AB+AB_AA+BB,0.22516679308700158
+tabular signal -> mean baseline,AB+AB+A_AB+AA+B,0.15713017869223214
+tabular signal -> mean baseline,AB+AB+B_AB+BB+A,0.17450688221548166
+mask A descriptors,S1_Excitation_Energy,0.5722382445350558
+mask A descriptors,S1_Oscillator_Strength,0.43164492513063984
+mask A descriptors,S1_Dominant_Omega,0.428107695513793
+mask A descriptors,BS_Excitation_Energy,0.4964840788856417
+mask A descriptors,BS_Oscillator_Strength,0.2185074693956911
+mask A descriptors,BS_Dominant_Omega,0.39709196970546234
+mask A descriptors,EA,0.15055622250505368
+mask A descriptors,IP,0.674628345736264
+mask A descriptors,S1_Character__pred_conf,0.0931446772238609
+mask A descriptors,BS_Character__pred_conf,0.1473892470811862
+mask A descriptors,AB+AB_AA+BB,0.14839178431198427
+mask A descriptors,AB+AB+A_AB+AA+B,0.1266778680957135
+mask A descriptors,AB+AB+B_AB+BB+A,0.12193131269857461
+mask B descriptors,S1_Excitation_Energy,0.2726787949417454
+mask B descriptors,S1_Oscillator_Strength,0.2790594606611913
+mask B descriptors,S1_Dominant_Omega,0.3233633456022843
+mask B descriptors,BS_Excitation_Energy,0.30038830381941567
+mask B descriptors,BS_Oscillator_Strength,0.15993904485935118
+mask B descriptors,BS_Dominant_Omega,0.3505294269873254
+mask B descriptors,EA,0.29115166466916226
+mask B descriptors,IP,0.15296140935742084
+mask B descriptors,S1_Character__pred_conf,0.06617686503259652
+mask B descriptors,BS_Character__pred_conf,0.11776743536915785
+mask B descriptors,AB+AB_AA+BB,0.14139223806678552
+mask B descriptors,AB+AB+A_AB+AA+B,0.08020846082701537
+mask B descriptors,AB+AB+B_AB+BB+A,0.1301628342362502
+Atom identity / valence (nodes),S1_Excitation_Energy,0.22133555619612985
+Atom identity / valence (nodes),S1_Oscillator_Strength,0.24567364887872659
+Atom identity / valence (nodes),S1_Dominant_Omega,0.2240797469623521
+Atom identity / valence (nodes),BS_Excitation_Energy,0.20791968611619127
+Atom identity / valence (nodes),BS_Oscillator_Strength,0.12470091539627674
+Atom identity / valence (nodes),BS_Dominant_Omega,0.2272719092991041
+Atom identity / valence (nodes),EA,0.18789649793477226
+Atom identity / valence (nodes),IP,0.1612087514721576
+Atom identity / valence (nodes),S1_Character__pred_conf,0.07078694968562364
+Atom identity / valence (nodes),BS_Character__pred_conf,0.10670299064822314
+Atom identity / valence (nodes),AB+AB_AA+BB,0.15064907326804491
+Atom identity / valence (nodes),AB+AB+A_AB+AA+B,0.12055784874731006
+Atom identity / valence (nodes),AB+AB+B_AB+BB+A,0.12892890962538006
+Atom MMFF / geometry (nodes),S1_Excitation_Energy,0.608047602664628
+Atom MMFF / geometry (nodes),S1_Oscillator_Strength,0.45284289646249815
+Atom MMFF / geometry (nodes),S1_Dominant_Omega,0.4966324060870886
+Atom MMFF / geometry (nodes),BS_Excitation_Energy,0.40841098150291727
+Atom MMFF / geometry (nodes),BS_Oscillator_Strength,0.21331737756981956
+Atom MMFF / geometry (nodes),BS_Dominant_Omega,0.43923958892660453
+Atom MMFF / geometry (nodes),EA,0.6389045634426469
+Atom MMFF / geometry (nodes),IP,0.30327616820026937
+Atom MMFF / geometry (nodes),S1_Character__pred_conf,0.08228626509107183
+Atom MMFF / geometry (nodes),BS_Character__pred_conf,0.15531274344483717
+Atom MMFF / geometry (nodes),AB+AB_AA+BB,0.20923694396195963
+Atom MMFF / geometry (nodes),AB+AB+A_AB+AA+B,0.1918485596981433
+Atom MMFF / geometry (nodes),AB+AB+B_AB+BB+A,0.2429344970120605
+Atom QM (vacuum) (nodes),S1_Excitation_Energy,0.12774390860807353
+Atom QM (vacuum) (nodes),S1_Oscillator_Strength,0.14234811453146748
+Atom QM (vacuum) (nodes),S1_Dominant_Omega,0.13703921693253746
+Atom QM (vacuum) (nodes),BS_Excitation_Energy,0.13038654873505123
+Atom QM (vacuum) (nodes),BS_Oscillator_Strength,0.06387659398520865
+Atom QM (vacuum) (nodes),BS_Dominant_Omega,0.14141834882006032
+Atom QM (vacuum) (nodes),EA,0.12806545209025022
+Atom QM (vacuum) (nodes),IP,0.10681838979144617
+Atom QM (vacuum) (nodes),S1_Character__pred_conf,0.054798629731413924
+Atom QM (vacuum) (nodes),BS_Character__pred_conf,0.08300843319736129
+Atom QM (vacuum) (nodes),AB+AB_AA+BB,0.08974878608485168
+Atom QM (vacuum) (nodes),AB+AB+A_AB+AA+B,0.06502807329972754
+Atom QM (vacuum) (nodes),AB+AB+B_AB+BB+A,0.08539782349150608
+Atom other (nodes),S1_Excitation_Energy,0.2045219771303276
+Atom other (nodes),S1_Oscillator_Strength,0.28404436081110607
+Atom other (nodes),S1_Dominant_Omega,0.30011868198754804
+Atom other (nodes),BS_Excitation_Energy,0.22255277684232969
+Atom other (nodes),BS_Oscillator_Strength,0.14503792715224328
+Atom other (nodes),BS_Dominant_Omega,0.2843084628609812
+Atom other (nodes),EA,0.1765511372182933
+Atom other (nodes),IP,0.17478359946516892
+Atom other (nodes),S1_Character__pred_conf,0.07578235264168312
+Atom other (nodes),BS_Character__pred_conf,0.1413440421176235
+Atom other (nodes),AB+AB_AA+BB,0.20986147220162546
+Atom other (nodes),AB+AB+A_AB+AA+B,0.1701062921501799
+Atom other (nodes),AB+AB+B_AB+BB+A,0.2091576423523661
+Atom QM (solvent) (nodes),S1_Excitation_Energy,0.1386194107767633
+Atom QM (solvent) (nodes),S1_Oscillator_Strength,0.15515056824507162
+Atom QM (solvent) (nodes),S1_Dominant_Omega,0.1459462842405285
+Atom QM (solvent) (nodes),BS_Excitation_Energy,0.14016622349161612
+Atom QM (solvent) (nodes),BS_Oscillator_Strength,0.07148834806990396
+Atom QM (solvent) (nodes),BS_Dominant_Omega,0.1564032472709583
+Atom QM (solvent) (nodes),EA,0.1429297709136348
+Atom QM (solvent) (nodes),IP,0.11401557416703516
+Atom QM (solvent) (nodes),S1_Character__pred_conf,0.05963006555591636
+Atom QM (solvent) (nodes),BS_Character__pred_conf,0.08229763662069246
+Atom QM (solvent) (nodes),AB+AB_AA+BB,0.09233016148604618
+Atom QM (solvent) (nodes),AB+AB+A_AB+AA+B,0.07516393403612544
+Atom QM (solvent) (nodes),AB+AB+B_AB+BB+A,0.10305261965900311
+Bond topology (edges),S1_Excitation_Energy,0.03830978321751001
+Bond topology (edges),S1_Oscillator_Strength,0.04982256510098438
+Bond topology (edges),S1_Dominant_Omega,0.04947578717390528
+Bond topology (edges),BS_Excitation_Energy,0.047464160120247026
+Bond topology (edges),BS_Oscillator_Strength,0.0238819784728745
+Bond topology (edges),BS_Dominant_Omega,0.04975144380223587
+Bond topology (edges),EA,0.04001235456254298
+Bond topology (edges),IP,0.03642864293030691
+Bond topology (edges),S1_Character__pred_conf,0.022212307121948372
+Bond topology (edges),BS_Character__pred_conf,0.02986097993173124
+Bond topology (edges),AB+AB_AA+BB,0.033727125676540404
+Bond topology (edges),AB+AB+A_AB+AA+B,0.023536500281013336
+Bond topology (edges),AB+AB+B_AB+BB+A,0.025187490727211232
+Bond MMFF (edges),S1_Excitation_Energy,0.0048156717865237
+Bond MMFF (edges),S1_Oscillator_Strength,0.006051660848194822
+Bond MMFF (edges),S1_Dominant_Omega,0.006070033679711351
+Bond MMFF (edges),BS_Excitation_Energy,0.005008615877317346
+Bond MMFF (edges),BS_Oscillator_Strength,0.002973797923686775
+Bond MMFF (edges),BS_Dominant_Omega,0.005867523580694755
+Bond MMFF (edges),EA,0.00443689114278852
+Bond MMFF (edges),IP,0.0038562414185998295
+Bond MMFF (edges),S1_Character__pred_conf,0.003559630786879571
+Bond MMFF (edges),BS_Character__pred_conf,0.0038257884701135177
+Bond MMFF (edges),AB+AB_AA+BB,0.0029903141305656473
+Bond MMFF (edges),AB+AB+A_AB+AA+B,0.002389159341948156
+Bond MMFF (edges),AB+AB+B_AB+BB+A,0.003273388898258877
+Bond QM (edges),S1_Excitation_Energy,0.0187347801214564
+Bond QM (edges),S1_Oscillator_Strength,0.022574780412089407
+Bond QM (edges),S1_Dominant_Omega,0.01976064748248265
+Bond QM (edges),BS_Excitation_Energy,0.016982790268365047
+Bond QM (edges),BS_Oscillator_Strength,0.011384959880772224
+Bond QM (edges),BS_Dominant_Omega,0.019478029183340226
+Bond QM (edges),EA,0.015061815242625749
+Bond QM (edges),IP,0.014365143070544569
+Bond QM (edges),S1_Character__pred_conf,0.010663057119444345
+Bond QM (edges),BS_Character__pred_conf,0.012778834978065208
+Bond QM (edges),AB+AB_AA+BB,0.010406090213284133
+Bond QM (edges),AB+AB+A_AB+AA+B,0.00782264783298982
+Bond QM (edges),AB+AB+B_AB+BB+A,0.010664841971999135

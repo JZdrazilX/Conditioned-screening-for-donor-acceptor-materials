@@ -1,27 +1,23 @@
-"""Repeat the MC-dropout part of the screen with 50 seeds; all deterministic parts come from results/screen."""
+"""Repeat the MC-dropout part of the screen with new seeds (standard deviations from mc_sd.py); all deterministic parts come from the stored screen.
+The Pareto rule and compromise score are the unmodified project functions."""
 import copy, json, math, sys
 from pathlib import Path
-import numpy as np, torch, yaml
+import numpy as np
 P = Path(__file__).resolve().parents[1]; E = P / "e2e_pipeline"; C = E / "surrogate/codes"
 for p in (C.parent, C, E / "src", E / "scripts"): sys.path.insert(0, str(p))
-import xai_surrogate_utils as X, run_testset_recommendation as R
-out = P / "results/screen"; torch.set_num_threads(6); N = 50; M = 16
+import run_testset_recommendation as R
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else P / "main_results/screen"; N = 50; M = 16
 base = [R.CandidateEval(**c) for c in json.loads((out / "all_candidates.json").read_text())]
-s = yaml.safe_load((out / "config_used.yaml").read_text())["surrogate"]
-ctx = X.load_xai_context(codes_dir=C, monomer_dir=(out / s["monomer_dir"]).resolve(), output_path=(out / s["output_path"]).resolve(), ckpt_path=(out / s["ckpt_path"]).resolve(),
-    split="monomer_disjoint", val_frac=.23, test_frac=.02, seed=123, batch_size=126, num_workers=0, device=torch.device("cpu"))
-b = X.move_batch(ctx, next(iter(ctx.bundle.test_loader)), ctx.device)
-keys = [f"d{a}_a{c}" for a, c in b["pair_idx"].tolist()]; ix = {k: i for i, k in enumerate(keys)}; assert set(ix) == {c.pair_key for c in base}
-ctx.model.eval(); names = list(ctx.y_reg_cols); tstd = ctx.bundle.y_scaler.std_.numpy()
-with torch.no_grad(): pr = X.inverse_transform_reg(ctx, ctx.model(b["x"], b["A"], b["B"])["y_reg"]).numpy()
+Z = [np.load(f) for f in sorted((P / "main_results/screen").glob("dropout_sd_*.npz"), key=lambda f: int(f.stem.split("_")[-1]))]      # written by mc_sd.py
+SD = np.concatenate([z["sd"] for z in Z]); assert np.array_equal(np.concatenate([z["seeds"] for z in Z]), np.arange(N)); pr, names, tstd = Z[0]["pred"], [str(x) for x in Z[0]["names"]], Z[0]["tstd"]
+keys = [str(k) for k in Z[0]["keys"]]; ix = {k: i for i, k in enumerate(keys)}; assert set(ix) == {c.pair_key for c in base}
 print("prediction check, max diff %.1e" % max(abs(pr[ix[c.pair_key], j] - c.predictions[n]["value"]) for c in base for j, n in enumerate(names)))
 CORE = ["S1_Excitation_Energy", "BS_Excitation_Energy", "S1_Oscillator_Strength", "BS_Oscillator_Strength", "EA", "IP"]
 g = lambda t, k: t[k] if isinstance(t, dict) else getattr(t, k)
 chk = max(abs(np.mean([g(c.confidence[t], "score") for t in CORE]) - c.metrics["core_confidence_mean"]) for c in base); print("core mean check %.1e" % chk)
-X._set_dropout_train_only(ctx.model, True); fr, tops, rows = [], [], {c.pair_key: [] for c in base}; per = {c.pair_key: [] for c in base}
+fr, tops, rows = [], [], {c.pair_key: [] for c in base}; per = {c.pair_key: [] for c in base}
 for seed in range(N):
-    torch.manual_seed(1000 + seed)
-    with torch.no_grad(): sd = np.std(np.stack([X.inverse_transform_reg(ctx, ctx.model(b["x"], b["A"], b["B"])["y_reg"]).numpy() for _ in range(M)]), axis=0)
+    sd = SD[seed]
     cs = []
     for c0 in base:
         c = copy.copy(c0); c.metrics = dict(c0.metrics); c.pareto_objectives = dict(c0.pareto_objectives)

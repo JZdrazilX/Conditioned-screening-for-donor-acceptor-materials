@@ -1,0 +1,44 @@
+      part                     score  mean rho (8 reg)  mean selective gain  mean AUROC (5 cls)  pair-level rho (core)
+validation                 composite             0.075                0.060               0.634                 -0.160
+validation            base term only             0.223                0.284               0.674                  0.277
+validation              overlap only            -0.067               -0.125               0.516                 -0.332
+validation composite without overlap             0.223                0.284               0.674                  0.277
+validation     latent distance (raw)             0.090                0.098               0.569                  0.161
+      test                 composite             0.272                0.338               0.670                  0.342
+      test            base term only             0.198                0.275               0.700                  0.162
+      test              overlap only             0.199                0.241               0.536                  0.277
+      test composite without overlap             0.198                0.275               0.700                  0.162
+      test     latent distance (raw)             0.138                0.182               0.574                  0.276
+part                        validation      validation       test            test
+score                        composite  base term only  composite  base term only
+rho S1_Excitation_Energy         -0.16            0.15       0.29            0.14
+rho S1_Oscillator_Strength        0.35            0.49       0.35             0.4
+rho S1_Dominant_Omega             0.37            0.47       0.48            0.43
+rho BS_Excitation_Energy         -0.05            0.18       0.04           -0.04
+rho BS_Oscillator_Strength       -0.03            0.11       0.04            0.02
+rho BS_Dominant_Omega             0.11            0.16       0.13            0.19
+rho EA                             0.1            0.08       0.21            0.23
+rho IP                           -0.09            0.14       0.63            0.22
+auc S1_Character                  0.66            0.75       0.64            0.75
+auc BS_Character                  0.66            0.69       0.64            0.66
+auc AB+AB_AA+BB                   0.59            0.59       0.61            0.58
+auc AB+AB+A_AB+AA+B               0.63            0.65       0.74            0.75
+auc AB+AB+B_AB+BB+A               0.63            0.69       0.72            0.76
+
+Bands (composite): error in training-SD units and accuracy
+      part   band  n reg  mean |err|/SD  n cls  accuracy
+validation    low   1647          0.547    482     0.515
+validation medium   5897          0.462   2305     0.614
+validation   high      0            NaN   1928     0.805
+      test    low    253          0.627     90     0.478
+      test medium    754          0.352    342     0.626
+      test   high      1          0.735    198     0.874
+validation low vs medium+high within endpoint, reg: [('S1_Excitation_Energy', 0.32, 0.43, 154), ('S1_Oscillator_Strength', 0.92, 0.38, 229), ('S1_Dominant_Omega', 0.85, 0.42, 175), ('BS_Excitation_Energy', 0.39, 0.48, 277), ('BS_Oscillator_Strength', 0.76, 0.66, 54), ('BS_Dominant_Omega', 0.78, 0.66, 210), ('EA', 0.28, 0.23, 301), ('IP', 0.39, 0.36, 247)]
+test low vs medium+high within endpoint, reg: [('S1_Excitation_Energy', 0.68, 0.29, 15), ('S1_Oscillator_Strength', 0.65, 0.23, 36), ('S1_Dominant_Omega', 0.75, 0.31, 39), ('BS_Excitation_Energy', 0.5, 0.33, 37), ('BS_Oscillator_Strength', 0.64, 0.57, 14), ('BS_Dominant_Omega', 0.79, 0.7, 56), ('EA', 0.22, 0.19, 30), ('IP', 0.67, 0.25, 26)]
+
+Calibration
+validation coverage of +-1.96 MC SD (nominal 0.95): 0.508 | per endpoint [0.56, 0.5, 0.48, 0.54, 0.27, 0.35, 0.76, 0.61]
+test coverage of +-1.96 MC SD (nominal 0.95): 0.502 | per endpoint [0.55, 0.52, 0.52, 0.49, 0.24, 0.32, 0.82, 0.57]
+factor on MC SD for 95% on validation: [6.8, 6.1, 7.3, 6.9, 20.3, 9.9, 3.7, 6.2] -> test coverage 0.958 per endpoint [0.98, 0.96, 0.97, 0.96, 0.96, 0.94, 0.96, 0.94]
+validation ECE and mean confidence vs accuracy: {'S1_Character': (0.178, 0.94, 0.76), 'BS_Character': (0.198, 0.8, 0.6), 'AB+AB_AA+BB': (0.243, 0.84, 0.6), 'AB+AB+A_AB+AA+B': (0.195, 0.95, 0.75), 'AB+AB+B_AB+BB+A': (0.221, 0.92, 0.7)}
+test ECE and mean confidence vs accuracy: {'S1_Character': (0.113, 0.93, 0.84), 'BS_Character': (0.215, 0.72, 0.52), 'AB+AB_AA+BB': (0.296, 0.83, 0.54), 'AB+AB+A_AB+AA+B': (0.176, 0.93, 0.75), 'AB+AB+B_AB+BB+A': (0.18, 0.93, 0.75)}
